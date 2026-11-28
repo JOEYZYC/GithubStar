@@ -1237,6 +1237,15 @@ OVERRIDES: dict[str, str] = {
     "atmarachchige0081/Tang-FPGA-Studio": "硬件设计与 EDA",
     # 嵌入式与单片机（电子纸墨水屏硬件设计 + 驱动代码，与其它电子纸件同口径）
     "MineralNaCl/InkLark-E-Paper": "嵌入式与单片机",
+    # 2026-11-29：待归类 2 条（电子纸件）+ 规则误判 2 条
+    # 嵌入式与单片机（彩色电子纸波形 LUT 逆向 + 驱动工具，电子纸口径）
+    "jonasniesner/epaper-lut-research": "嵌入式与单片机",
+    # 嵌入式与单片机（墨水屏日历相框整机，电子纸口径）
+    "XiaoCuan030117/remote-album": "嵌入式与单片机",
+    # 嵌入式与单片机（OB-12 合成器的 F2MC-16LX 单片机 + TMS57070 DSP 硬件级仿真，非电磁仿真）
+    "Tuth/ob12-emu": "嵌入式与单片机",
+    # AI 模型与视觉（SfM / 多视图几何三维重建，视觉件而非嵌入式）
+    "openMVG/openmvg-rs": "AI 模型与视觉",
 }
 
 UNCLASSIFIED = "待归类"

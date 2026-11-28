@@ -1,6 +1,6 @@
 # AI Agent 与 LLM 工具链
 
-> 共 175 个项目 · 数据更新时间 2026-11-29 · [返回总览](../README.md)
+> 共 176 个项目 · 数据更新时间 2026-11-29 · [返回总览](../README.md)
 
 ---
 
@@ -342,7 +342,7 @@ Lightpanda: the headless browser designed for AI and automation
 ---
 
 #### [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
-`★37,952 · Rust · ⭐ 已 star`
+`★37,953 · Rust · ⭐ 已 star`
 The headless browser for AI agents and web scraping
 > 收录日期：2026-09-13
 
@@ -676,6 +676,13 @@ LangChain 官方 RAG 从零实现系列，检索增强生成的原理到代码
 Reverse engineer anything with agents, from app behavior down to native binaries.
 > 热点推荐于 2026-10-07
 > 收录日期：2026-10-07
+
+---
+
+#### [anomalyco/hex](https://github.com/anomalyco/hex)
+`★9,033 · Rust · ⭐ 已 star`
+Local voice dictation for mac, windows and linux
+> 收录日期：2026-11-05
 
 ---
 
@@ -1303,8 +1310,9 @@ ASIC/FPGA 设计用的 AI 技能集
 ---
 
 #### [MikeWuPing/biosllm](https://github.com/MikeWuPing/biosllm)
-`★10 · 🔥 热点推荐`
+`★10 · ⭐🔥 已 star + 热点推荐`
 运行在 UEFI 固件里的大模型终端：开机即问、读硬件查配置，无需操作系统
+> 热点推荐于 2026-11-29
 > 收录日期：2026-11-29
 
 ---

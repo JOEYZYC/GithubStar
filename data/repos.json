@@ -6351,7 +6351,14 @@
    "added_at": "2026-11-29",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "egekonuk/ExBEMT--An-Extended-Blade-Element-Momentum-Theory-Solver",
@@ -6512,7 +6519,14 @@
    "added_at": "2026-11-29",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "trey-copeland/uavsim",
@@ -11221,20 +11235,6 @@
    "hot_dates": [
     "2026-10-15"
    ]
-  },
-  {
-   "full_name": "Tuth/ob12-emu",
-   "url": "https://github.com/Tuth/ob12-emu",
-   "description": "对 Oberheim OB-12 合成器的硬件级仿真（F2MC-16LX 单片机 + TMS57070 DSP），原厂固件可直接运行",
-   "language": "",
-   "stars": 25,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-29",
-   "category": "电磁仿真与超表面",
-   "applicable": "",
-   "note": ""
   },
   {
    "full_name": "adityarajIITj/adios",
@@ -18457,7 +18457,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "Seeed-Studio/ModelAssistant",
@@ -23738,20 +23745,6 @@
    ]
   },
   {
-   "full_name": "openMVG/openmvg-rs",
-   "url": "https://github.com/openMVG/openmvg-rs",
-   "description": "Rust 实现的运动恢复结构（SfM）与多视图几何推理库，计算机视觉三维重建方向",
-   "language": "",
-   "stars": 59,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-29",
-   "category": "嵌入式与单片机",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "podonoghue/usbdm-firmware",
    "url": "https://github.com/podonoghue/usbdm-firmware",
    "description": "USBDM 系列 BDM/SWD 调试器固件，用于飞思卡尔与 ARM 单片机的底层烧录与调试",
@@ -26368,7 +26361,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "jakehandy/h1",
@@ -26382,7 +26382,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "artfulbytes/i_kept_coding_until_an_rtos_was_inevitable",
@@ -26543,7 +26550,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "bqy12346/Fall-Detection",
@@ -27029,6 +27043,48 @@
    ]
   },
   {
+   "full_name": "jonasniesner/epaper-lut-research",
+   "url": "https://github.com/jonasniesner/epaper-lut-research",
+   "description": "逆向 Spectra 6 / BWRY 彩色电子纸的波形 LUT 与局部刷新模式，附墨水屏驱动工具",
+   "language": "",
+   "stars": 26,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-29",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
+  },
+  {
+   "full_name": "Tuth/ob12-emu",
+   "url": "https://github.com/Tuth/ob12-emu",
+   "description": "对 Oberheim OB-12 合成器的硬件级仿真（F2MC-16LX 单片机 + TMS57070 DSP），原厂固件可直接运行",
+   "language": "",
+   "stars": 25,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-29",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "full_name": "sipeed/M0sense_BL702_example",
    "url": "https://github.com/sipeed/M0sense_BL702_example",
    "description": "M0sense_BL702_example",
@@ -27494,7 +27550,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "JanLunge/jmk",
@@ -27508,7 +27571,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "MikeWuPing/UEFI_LVGL",
@@ -29392,6 +29462,27 @@
    ]
   },
   {
+   "full_name": "XiaoCuan030117/remote-album",
+   "url": "https://github.com/XiaoCuan030117/remote-album",
+   "description": "可自部署的电子纸日历相框：手机远程更新照片、待办与纪念日，墨水屏自动同步",
+   "language": "",
+   "stars": 16,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-29",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
+  },
+  {
    "full_name": "chibios-upstream/chibios",
    "url": "https://github.com/chibios-upstream/chibios",
    "description": "ChibiOS 的权威 git 源（RTOS + HAL）",
@@ -29760,7 +29851,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "yeahdef/charmera-print",
@@ -29774,7 +29872,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "cytstudiooo/cytstudio",
@@ -30095,7 +30200,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "sixblade325/WaterHand-Processor-Development-Skills",
@@ -31096,7 +31208,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "EIC-UESTC/aCoral",
@@ -31592,7 +31711,14 @@
    "added_at": "2026-11-29",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "caesar-empereur/esp32p4-2inch-amoled-lvgl",
@@ -42903,7 +43029,14 @@
    "added_at": "2026-11-29",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "Toytiny/milliFlow",
@@ -46268,7 +46401,7 @@
    "url": "https://github.com/h4ckf0r0day/obscura",
    "description": "The headless browser for AI agents and web scraping",
    "language": "Rust",
-   "stars": 37952,
+   "stars": 37953,
    "topics": [
     "antidetect",
     "antidetect-browser",
@@ -47193,6 +47326,35 @@
    "hot_dates": [
     "2026-10-07"
    ]
+  },
+  {
+   "full_name": "anomalyco/hex",
+   "url": "https://github.com/anomalyco/hex",
+   "description": "Local voice dictation for mac, windows and linux",
+   "language": "Rust",
+   "stars": 9033,
+   "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription",
+    "offline",
+    "open-source",
+    "parakeet",
+    "rust",
+    "speech-recognition",
+    "speech-to-text",
+    "voice-control",
+    "voice-dictation",
+    "whisper"
+   ],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-05",
+   "category": "AI Agent 与 LLM 工具链",
+   "note": ""
   },
   {
    "full_name": "JetBrains/thinkrail",
@@ -48938,7 +49100,14 @@
    "added_at": "2026-11-29",
    "category": "AI Agent 与 LLM 工具链",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "techmanual-ai/lablink-mcp",
@@ -49680,7 +49849,14 @@
    "added_at": "2026-11-29",
    "category": "知识管理与笔记",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
+   ]
   },
   {
    "full_name": "pavel-kirienko/ragrag",
@@ -49972,35 +50148,6 @@
    "archived": false,
    "source": "star",
    "added_at": "2026-09-13",
-   "category": "AI 模型与视觉",
-   "note": ""
-  },
-  {
-   "full_name": "anomalyco/hex",
-   "url": "https://github.com/anomalyco/hex",
-   "description": "Local voice dictation for mac, windows and linux",
-   "language": "Rust",
-   "stars": 9033,
-   "topics": [
-    "dictation",
-    "linux",
-    "local-first",
-    "macos",
-    "mcp",
-    "meeting-transcription",
-    "offline",
-    "open-source",
-    "parakeet",
-    "rust",
-    "speech-recognition",
-    "speech-to-text",
-    "voice-control",
-    "voice-dictation",
-    "whisper"
-   ],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-05",
    "category": "AI 模型与视觉",
    "note": ""
   },
@@ -51206,6 +51353,27 @@
    ],
    "hot_dates": [
     "2026-09-21"
+   ]
+  },
+  {
+   "full_name": "openMVG/openmvg-rs",
+   "url": "https://github.com/openMVG/openmvg-rs",
+   "description": "Rust 实现的运动恢复结构（SfM）与多视图几何推理库，计算机视觉三维重建方向",
+   "language": "",
+   "stars": 59,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-29",
+   "category": "AI 模型与视觉",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-29"
    ]
   },
   {
@@ -52745,34 +52913,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "jonasniesner/epaper-lut-research",
-   "url": "https://github.com/jonasniesner/epaper-lut-research",
-   "description": "逆向 Spectra 6 / BWRY 彩色电子纸的波形 LUT 与局部刷新模式，附墨水屏驱动工具",
-   "language": "",
-   "stars": 26,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-29",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "XiaoCuan030117/remote-album",
-   "url": "https://github.com/XiaoCuan030117/remote-album",
-   "description": "可自部署的电子纸日历相框：手机远程更新照片、待办与纪念日，墨水屏自动同步",
-   "language": "",
-   "stars": 16,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-29",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]
