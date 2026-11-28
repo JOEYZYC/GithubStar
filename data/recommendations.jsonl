@@ -2278,3 +2278,23 @@
 {"url": "https://github.com/home-controls/zigbee-bridge", "stars": 10, "desc": "ESP32-P4 以太网桥固件：把 Zigbee 协调器接入网络，带仪表盘，无线", "date": "2026-11-28"}
 {"url": "https://github.com/sayhellotojungle/esp32-ga100vfi", "stars": 10, "desc": "用 ESP32-S3 电压毛刺（glitch）解锁 NVIDIA CMP 170HX（GA100）：固件 + 熔丝烧写工具链，实卡验证", "date": "2026-11-28"}
 {"url": "https://github.com/hieuha/CardputerZero-Sondechase", "stars": 10, "desc": "M5Stack CardputerZero 上的 RS41 探空仪追踪器：RTL-SDR 接收解码、追逐罗盘与落点地图，业余无线电", "date": "2026-11-28"}
+{"url": "https://github.com/CroqueMr/libreelec-CB1", "stars": 451, "desc": "在 BPI-CB1（CM4 兼容 ARM 开发板）上运行的 LibreELEC 嵌入式影音固件，支持 Dolby Vision / HDR 渲染", "date": "2026-11-29"}
+{"url": "https://github.com/openMVG/openmvg-rs", "stars": 59, "desc": "Rust 实现的运动恢复结构（SfM）与多视图几何推理库，计算机视觉三维重建方向", "date": "2026-11-29"}
+{"url": "https://github.com/reform-dev-team/exam-rf-guard", "stars": 55, "desc": "考场 Android 应用：记录空教室的 WiFi / 蓝牙射频背景，考试中标记新出现的无线信号发射源", "date": "2026-11-29"}
+{"url": "https://github.com/Yiliiiiiiii/fujifilm-xt3-r6-firmware", "stars": 32, "desc": "富士 X-T3 相机固件的差分补丁工具，改写固化功能位，嵌入式相机固件改造", "date": "2026-11-29"}
+{"url": "https://github.com/jakehandy/h1", "stars": 32, "desc": "M-VAVE FM-1 合成器的开源固件，嵌入式音频硬件改造", "date": "2026-11-29"}
+{"url": "https://github.com/EslamEldeknawy/NaviGo-3D-Controller", "stars": 31, "desc": "免 PCB 的 6 自由度 3D 导航控制器，基于 RP2040 开发板的嵌入式输入设备，原生插件支持 8 款 CAD / 3D / 游戏引擎", "date": "2026-11-29"}
+{"url": "https://github.com/jonasniesner/epaper-lut-research", "stars": 26, "desc": "逆向 Spectra 6 / BWRY 彩色电子纸的波形 LUT 与局部刷新模式，附墨水屏驱动工具", "date": "2026-11-29"}
+{"url": "https://github.com/Tuth/ob12-emu", "stars": 25, "desc": "对 Oberheim OB-12 合成器的硬件级仿真（F2MC-16LX 单片机 + TMS57070 DSP），原厂固件可直接运行", "date": "2026-11-29"}
+{"url": "https://github.com/zhangjunhou/t2can-waveshare-s3-can-2ch", "stars": 23, "desc": "微雪 ESP32-S3-CAN-2CH 双路 CAN 总线固件，可在设备网页里直接刷写", "date": "2026-11-29"}
+{"url": "https://github.com/JanLunge/jmk", "stars": 23, "desc": "Rust 编写的键盘固件，刷写后用 POG v2 配置器改键，嵌入式 HID 设备", "date": "2026-11-29"}
+{"url": "https://github.com/starsholic/AeroRSI", "stars": 20, "desc": "无人机视觉语言导航（VLN）的递归自改进研究，含无人机仿真评测", "date": "2026-11-29"}
+{"url": "https://github.com/joeyheo/downrange", "stars": 16, "desc": "火箭、卫星、无人机与高空气球的开源任务控制与遥测系统，可离线运行，嵌入式地面测控", "date": "2026-11-29"}
+{"url": "https://github.com/XiaoCuan030117/remote-album", "stars": 16, "desc": "可自部署的电子纸日历相框：手机远程更新照片、待办与纪念日，墨水屏自动同步", "date": "2026-11-29"}
+{"url": "https://github.com/AADI-Diagnostics/openmvci", "stars": 15, "desc": "车厂级诊断接口（MVCI/J2534，走 CAN 总线）的 C++17 跨平台重写，用于车载嵌入式诊断", "date": "2026-11-29"}
+{"url": "https://github.com/yeahdef/charmera-print", "stars": 15, "desc": "M5Stack StickS3（ESP32-S3）蓝牙桥接口袋热敏打印机：柯达 Charmera 快门即出小票，嵌入式固件", "date": "2026-11-29"}
+{"url": "https://github.com/VictorHall6055/P4can-universal-noreboot-plus", "stars": 14, "desc": "ESP32-P4 特斯拉 CAN 总线网关固件（防重启 + Wi-Fi 中继 + ESP32-C5 5GHz/Wi-Fi 6）", "date": "2026-11-29"}
+{"url": "https://github.com/fangxiangbiaostudyhard/rk3588_100fps", "stars": 12, "desc": "在 RK3588 上高帧率运行 YOLO11 目标检测，嵌入式端侧推理", "date": "2026-11-29"}
+{"url": "https://github.com/brandon-tallent/microwave-xt-extended-firmware", "stars": 11, "desc": "Waldorf Microwave II / XT / XTk 合成器的非官方扩展固件，嵌入式音频硬件", "date": "2026-11-29"}
+{"url": "https://github.com/mkubi/FNIRSI-DPOS350P-Hack", "stars": 10, "desc": "FNIRSI DPOS350P 350MHz 示波器的自定义固件与逆向笔记，仪器固件改造", "date": "2026-11-29"}
+{"url": "https://github.com/MikeWuPing/biosllm", "stars": 10, "desc": "运行在 UEFI 固件里的大模型终端：开机即问、读硬件查配置，无需操作系统", "date": "2026-11-29"}

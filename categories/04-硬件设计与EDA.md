@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 322 个项目 · 数据更新时间 2026-11-28 · [返回总览](../README.md)
+> 共 322 个项目 · 数据更新时间 2026-11-29 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★35,836 · C++ · ⭐ 已 star`
+`★35,860 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★18,760 · Rust · ⭐ 已 star`
+`★18,946 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,313 · Rust · ⭐ 已 star`
+`★4,327 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,504 · Python · ⭐ 已 star`
+`★3,515 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,218 · C++ · ⭐ 已 star`
+`★3,222 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -652,7 +652,7 @@ KiCad 插件与资源精选清单
 ---
 
 #### [mercedes-benz/ardep](https://github.com/mercedes-benz/ardep)
-`★591 · C · ⭐ 已 star`
+`★592 · C · ⭐ 已 star`
 Software and Hardware Production Files of the Automotive Rapid DEvelopment Platform (ARDEP)
 > 收录日期：2026-09-13
 
@@ -787,7 +787,7 @@ KiCad 自动布线工具集，Python + Rust 实现
 ---
 
 #### [BackplaneWorks/kistack](https://github.com/BackplaneWorks/kistack)
-`★433 · Python · ⭐ 已 star`
+`★434 · Python · ⭐ 已 star`
 KiStack is a HUMAN WRITTEN bunch of skills for KiCad
 > 收录日期：2026-10-27
 
@@ -921,17 +921,17 @@ eFPGA 生成器与配套 CAD 工具链
 
 ---
 
+#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
+`★293 · C++ · ⭐ 已 star`
+> 收录日期：2026-09-13
+
+---
+
 #### [Xilinx/XilinxVirtualCable](https://github.com/Xilinx/XilinxVirtualCable)
 `★292 · ⭐🔥 已 star + 热点推荐`
 Xilinx 虚拟线缆 XVC 协议实现，用 TCP/IP 当 JTAG 线调试 FPGA/SoC
 > 热点推荐于 2026-10-18
 > 收录日期：2026-10-18
-
----
-
-#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
-`★291 · C++ · ⭐ 已 star`
-> 收录日期：2026-09-13
 
 ---
 
@@ -1149,18 +1149,18 @@ Nordic 全系列芯片 KiCad 元件库
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★185 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [wagiminator/CH32X035-USB-PD-Tester](https://github.com/wagiminator/CH32X035-USB-PD-Tester)
 `★184 · ⭐🔥 已 star + 热点推荐`
 基于国产 CH32X035（RISC-V）的 USB PD 协议测试设备兼可调电源
 > 热点推荐于 2026-09-25
 > 收录日期：2026-09-25
-
----
-
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★184 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
 
 ---
 
@@ -1380,18 +1380,18 @@ BLDC 无刷电机驱动板设计（兼容 ODrive 接口），含原理图与 PCB
 
 ---
 
+#### [sekigon-gonnoc/torabo-tsuki-lp](https://github.com/sekigon-gonnoc/torabo-tsuki-lp)
+`★112 · JavaScript · ⭐ 已 star`
+torabo-tsuki lp is low profile split keyboard with trackball(s)
+> 收录日期：2026-10-28
+
+---
+
 #### [tobychui/PD-Adjustable-DC-Power-Supply](https://github.com/tobychui/PD-Adjustable-DC-Power-Supply)
 `★111 · ⭐🔥 已 star + 热点推荐`
 USB PD 供电的口袋型可调直流电源，含固件、PCB 与外壳设计
 > 热点推荐于 2026-10-19
 > 收录日期：2026-10-19
-
----
-
-#### [sekigon-gonnoc/torabo-tsuki-lp](https://github.com/sekigon-gonnoc/torabo-tsuki-lp)
-`★111 · JavaScript · ⭐ 已 star`
-torabo-tsuki lp is low profile split keyboard with trackball(s)
-> 收录日期：2026-10-28
 
 ---
 
