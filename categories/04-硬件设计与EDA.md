@@ -1,6 +1,6 @@
 # 硬件设计与 EDA
 
-> 共 322 个项目 · 数据更新时间 2026-11-30 · [返回总览](../README.md)
+> 共 326 个项目 · 数据更新时间 2026-11-30 · [返回总览](../README.md)
 
 ---
 
@@ -1055,6 +1055,12 @@ CH341A EEPROM/FLASH 编程器的扩展烧录工具
 
 ---
 
+#### [DingoOz/TraceMaker](https://github.com/DingoOz/TraceMaker)
+`★226 · C++ · ⭐ 已 star`
+> 收录日期：2026-11-30
+
+---
+
 #### [zelea2/rigol_vendor_bin](https://github.com/zelea2/rigol_vendor_bin)
 `★225 · C · ⭐ 已 star`
 > 收录日期：2026-10-21
@@ -1241,6 +1247,14 @@ sigrok 生态的图形前端，支持电源、电子负载、万用表与 LCR �
 Rust 写的 EDA 编辑器，单窗口多标签、兼容 KiCad 文件格式，支持 MCP 供 AI 调用
 > 热点推荐于 2026-11-02
 > 收录日期：2026-11-02
+
+---
+
+#### [lhoyer/spectral-explorer](https://github.com/lhoyer/spectral-explorer)
+`★150 · ⭐🔥 已 star + 热点推荐`
+开源 USB 光谱仪仪器：400–650nm、1nm 分辨率，3D 打印结构 + 上位机软件
+> 热点推荐于 2026-11-30
+> 收录日期：2026-11-30
 
 ---
 
@@ -2104,6 +2118,14 @@ Sipeed SLogic16U3 USB3 逻辑分析仪的 LiteX FPGA gateware 与工具（仪器
 
 ---
 
+#### [Fyfar/openosc-panel](https://github.com/Fyfar/openosc-panel)
+`★20 · ⭐🔥 已 star + 热点推荐`
+ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波形、信号源与伯德图
+> 热点推荐于 2026-11-30
+> 收录日期：2026-11-30
+
+---
+
 #### [10-X-eng/KiChad](https://github.com/10-X-eng/KiChad)
 `★19 · ⭐🔥 已 star + 热点推荐`
 集成 Codex 的 KiCad 下游工具
@@ -2517,6 +2539,14 @@ KiCad 上约束驱动的 AI 原理图/PCB 工作流，覆盖 RF 与电源设计�
 嘉立创 EDA 专业版 AI 设计工作流：原理图/模块检查、PCB 制板规则核对、Gerber/BOM 导出与 G1–G5 评审门禁
 > 热点推荐于 2026-11-12
 > 收录日期：2026-11-12
+
+---
+
+#### [BekiryY/fire_core_nano](https://github.com/BekiryY/fire_core_nano)
+`★10 · ⭐🔥 已 star + 热点推荐`
+6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链
+> 热点推荐于 2026-11-30
+> 收录日期：2026-11-30
 
 ---
 

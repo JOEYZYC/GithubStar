@@ -10548,7 +10548,14 @@
    "added_at": "2026-11-30",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "LiZhuoRan0/RIS-AidedChannelEstandLocalization_THzHybridFieldBeamSquint",
@@ -12584,7 +12591,14 @@
    "added_at": "2026-11-30",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "hongwei1-c/RF-AIagent",
@@ -20136,7 +20150,14 @@
    "added_at": "2026-11-30",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "seamusc/papermono-shopping-list",
@@ -24063,7 +24084,14 @@
    "added_at": "2026-11-30",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "gcallipo/RadioDSP-DNR-Stm32f407",
@@ -24105,6 +24133,27 @@
    ],
    "hot_dates": [
     "2026-11-18"
+   ]
+  },
+  {
+   "full_name": "pity-zxcv/device-hub",
+   "url": "https://github.com/pity-zxcv/device-hub",
+   "description": "Windows 原生 USB HID 外设配置器：磁轴键盘、霍尔鼠标与 USB DAC 的固件参数调节",
+   "language": "",
+   "stars": 54,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -26300,7 +26349,14 @@
    "added_at": "2026-11-30",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "WangTingMan/Bluethread",
@@ -30300,7 +30356,14 @@
    "added_at": "2026-11-30",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "sixblade325/WaterHand-Processor-Development-Skills",
@@ -31814,6 +31877,48 @@
    ]
   },
   {
+   "full_name": "RyuYamamoto/ain_slam",
+   "url": "https://github.com/RyuYamamoto/ain_slam",
+   "description": "ROS 2 Jazzy 下的 LiDAR-惯性里程计与 3D SLAM，可直接接激光雷达做建图定位",
+   "language": "",
+   "stars": 11,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "full_name": "TheGammaSqueeze/rockchip_sd_tool",
+   "url": "https://github.com/TheGammaSqueeze/rockchip_sd_tool",
+   "description": "跨平台 Rockchip RKFW 固件 SD 启动卡制作工具，给瑞芯微开发板做引导介质",
+   "language": "",
+   "stars": 11,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "full_name": "caesar-empereur/esp32p4-2inch-amoled-lvgl",
    "url": "https://github.com/caesar-empereur/esp32p4-2inch-amoled-lvgl",
    "description": "ESP32-P4 + 2.1 寸 AMOLED 开发板示例工程：CO5300 MIPI-DSI 显示、LVGL 9 界面、CST9220 触摸，并带按键/蜂鸣器/TF 卡硬件自检页",
@@ -32550,7 +32655,35 @@
    "added_at": "2026-11-30",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
+  },
+  {
+   "full_name": "rolandinhobr/tela-eink-tocando-agora",
+   "url": "https://github.com/rolandinhobr/tela-eink-tocando-agora",
+   "description": "树莓派 Zero 2 W + 墨水屏的「正在播放」显示：听黑胶/CD 时在电子纸上显示封面",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "hqy123-git/rk3568-lvgl-project",
@@ -35764,6 +35897,19 @@
    ]
   },
   {
+   "full_name": "DingoOz/TraceMaker",
+   "url": "https://github.com/DingoOz/TraceMaker",
+   "description": "",
+   "language": "C++",
+   "stars": 226,
+   "topics": [],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-30",
+   "category": "硬件设计与 EDA",
+   "note": ""
+  },
+  {
    "full_name": "zelea2/rigol_vendor_bin",
    "url": "https://github.com/zelea2/rigol_vendor_bin",
    "description": "",
@@ -36254,6 +36400,27 @@
    ],
    "hot_dates": [
     "2026-11-02"
+   ]
+  },
+  {
+   "full_name": "lhoyer/spectral-explorer",
+   "url": "https://github.com/lhoyer/spectral-explorer",
+   "description": "开源 USB 光谱仪仪器：400–650nm、1nm 分辨率，3D 打印结构 + 上位机软件",
+   "language": "",
+   "stars": 150,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -38527,6 +38694,27 @@
    ]
   },
   {
+   "full_name": "Fyfar/openosc-panel",
+   "url": "https://github.com/Fyfar/openosc-panel",
+   "description": "ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波形、信号源与伯德图",
+   "language": "",
+   "stars": 20,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "full_name": "10-X-eng/KiChad",
    "url": "https://github.com/10-X-eng/KiChad",
    "description": "集成 Codex 的 KiCad 下游工具",
@@ -39616,6 +39804,27 @@
    ],
    "hot_dates": [
     "2026-11-12"
+   ]
+  },
+  {
+   "full_name": "BekiryY/fire_core_nano",
+   "url": "https://github.com/BekiryY/fire_core_nano",
+   "description": "6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
    ]
   },
   {
@@ -41577,7 +41786,14 @@
    "added_at": "2026-11-30",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "gvanem/Dump1090",
@@ -43255,7 +43471,14 @@
    "added_at": "2026-11-30",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "Sdr-Is-Fun/RTL_SDR_LBJ_RECEIVER",
@@ -44781,7 +45004,14 @@
    "added_at": "2026-11-30",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
   },
   {
    "full_name": "loganzarov-alt/D325f-SDR",
@@ -45267,6 +45497,27 @@
    ]
   },
   {
+   "full_name": "dc-voltage/airtel-nokia-311nk",
+   "url": "https://github.com/dc-voltage/airtel-nokia-311nk",
+   "description": "Nokia FastMile 5G 室外 CPE 工具集：APN 解锁、n78 频段锁定与射频参数读写",
+   "language": "",
+   "stars": 11,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-11-30",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-11-30"
+   ]
+  },
+  {
    "full_name": "John-ODell/esp32-p4-rtl-sdr",
    "url": "https://github.com/John-ODell/esp32-p4-rtl-sdr",
    "description": "手持 SDR 接收机固件：ESP-IDF 原生驱动 RTL-SDR V4，在 ESP32-P4 上做无线频谱/瀑布图、ADS-B 与 Wi-Fi/BLE 扫描",
@@ -45544,7 +45795,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 312972,
+   "stars": 312974,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -45595,7 +45846,7 @@
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "language": "TypeScript",
-   "stars": 288761,
+   "stars": 288762,
    "topics": [
     "ai-agents",
     "cordis",
@@ -45633,7 +45884,7 @@
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "language": "",
-   "stars": 237164,
+   "stars": 237167,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -45778,7 +46029,7 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 145040,
+   "stars": 145042,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -45812,7 +46063,7 @@
    "url": "https://github.com/garrytan/gstack",
    "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
    "language": "TypeScript",
-   "stars": 143027,
+   "stars": 143028,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -45906,7 +46157,7 @@
    "url": "https://github.com/D4Vinci/Scrapling",
    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
    "language": "Python",
-   "stars": 107057,
+   "stars": 107058,
    "topics": [
     "ai",
     "ai-scraping",
@@ -45940,7 +46191,7 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 101441,
+   "stars": 101442,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -46155,7 +46406,7 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 75000,
+   "stars": 75002,
    "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -46266,7 +46517,7 @@
    "url": "https://github.com/emilkowalski/skills",
    "description": "Skills for Designers and Engineers.",
    "language": "Markdown",
-   "stars": 61224,
+   "stars": 61225,
    "topics": [
     "agent-skills",
     "animation",
@@ -46550,7 +46801,7 @@
    "url": "https://github.com/h4ckf0r0day/obscura",
    "description": "The headless browser for AI agents and web scraping",
    "language": "Rust",
-   "stars": 38129,
+   "stars": 38130,
    "topics": [
     "antidetect",
     "antidetect-browser",
@@ -46984,7 +47235,7 @@
    "url": "https://github.com/ai-openshell/openshell",
    "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
    "language": "Rust",
-   "stars": 22042,
+   "stars": 22043,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47481,7 +47732,7 @@
    "url": "https://github.com/anomalyco/hex",
    "description": "Local voice dictation for mac, windows and linux",
    "language": "Rust",
-   "stars": 9124,
+   "stars": 9125,
    "topics": [
     "dictation",
     "linux",
@@ -49367,7 +49618,7 @@
    "url": "https://github.com/Egonex-AI/Understand-Anything",
    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
    "language": "TypeScript",
-   "stars": 94913,
+   "stars": 94914,
    "topics": [
     "antigravity-skills",
     "business-knowledge",
@@ -52167,7 +52418,7 @@
    "url": "https://github.com/521xueweihan/HelloGitHub",
    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
    "language": "Python",
-   "stars": 191958,
+   "stars": 191959,
    "topics": [
     "awesome",
     "github",
@@ -52202,7 +52453,7 @@
    "url": "https://github.com/zed-industries/zed",
    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
    "language": "Rust",
-   "stars": 95975,
+   "stars": 95976,
    "topics": [
     "gpui",
     "rust-lang",
@@ -52587,7 +52838,7 @@
    "url": "https://github.com/scriptscat/scriptcat",
    "description": "ScriptCat, a browser extension that can execute userscript; 脚本猫，一个可以执行用户脚本的浏览器扩展",
    "language": "TypeScript",
-   "stars": 5990,
+   "stars": 5991,
    "topics": [
     "chrome-extension",
     "greasemonkey-userscript",
@@ -53062,131 +53313,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "DingoOz/TraceMaker",
-   "url": "https://github.com/DingoOz/TraceMaker",
-   "description": "",
-   "language": "C++",
-   "stars": 226,
-   "topics": [],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "note": ""
-  },
-  {
-   "full_name": "lhoyer/spectral-explorer",
-   "url": "https://github.com/lhoyer/spectral-explorer",
-   "description": "开源 USB 光谱仪仪器：400–650nm、1nm 分辨率，3D 打印结构 + 上位机软件",
-   "language": "",
-   "stars": 150,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "pity-zxcv/device-hub",
-   "url": "https://github.com/pity-zxcv/device-hub",
-   "description": "Windows 原生 USB HID 外设配置器：磁轴键盘、霍尔鼠标与 USB DAC 的固件参数调节",
-   "language": "",
-   "stars": 54,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "Fyfar/openosc-panel",
-   "url": "https://github.com/Fyfar/openosc-panel",
-   "description": "ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波形、信号源与伯德图",
-   "language": "",
-   "stars": 20,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "RyuYamamoto/ain_slam",
-   "url": "https://github.com/RyuYamamoto/ain_slam",
-   "description": "ROS 2 Jazzy 下的 LiDAR-惯性里程计与 3D SLAM，可直接接激光雷达做建图定位",
-   "language": "",
-   "stars": 11,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "TheGammaSqueeze/rockchip_sd_tool",
-   "url": "https://github.com/TheGammaSqueeze/rockchip_sd_tool",
-   "description": "跨平台 Rockchip RKFW 固件 SD 启动卡制作工具，给瑞芯微开发板做引导介质",
-   "language": "",
-   "stars": 11,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "dc-voltage/airtel-nokia-311nk",
-   "url": "https://github.com/dc-voltage/airtel-nokia-311nk",
-   "description": "Nokia FastMile 5G 室外 CPE 工具集：APN 解锁、n78 频段锁定与射频参数读写",
-   "language": "",
-   "stars": 11,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "BekiryY/fire_core_nano",
-   "url": "https://github.com/BekiryY/fire_core_nano",
-   "description": "6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "rolandinhobr/tela-eink-tocando-agora",
-   "url": "https://github.com/rolandinhobr/tela-eink-tocando-agora",
-   "description": "树莓派 Zero 2 W + 墨水屏的「正在播放」显示：听黑胶/CD 时在电子纸上显示封面",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-11-30",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]

@@ -1246,6 +1246,25 @@ OVERRIDES: dict[str, str] = {
     "Tuth/ob12-emu": "嵌入式与单片机",
     # AI 模型与视觉（SfM / 多视图几何三维重建，视觉件而非嵌入式）
     "openMVG/openmvg-rs": "AI 模型与视觉",
+    # 2026-11-30：待归类 9 条（本轮 8 条 + 同日 star 带入的 KiCad 自动布线器 1 条）
+    # 硬件设计与 EDA（KiCad 9/10 的自动布线 + 元件布局器，板级设计工具口径）
+    "DingoOz/TraceMaker": "硬件设计与 EDA",
+    # 硬件设计与 EDA（USB 光谱仪整机：光学狭缝 + 3D 打印结构 + Qt 上位机，属仪器而非嵌入式固件）
+    "lhoyer/spectral-explorer": "硬件设计与 EDA",
+    # 硬件设计与 EDA（ZOYI ZT703S/ZT706S 示波器的浏览器上位机，仪器口径）
+    "Fyfar/openosc-panel": "硬件设计与 EDA",
+    # 硬件设计与 EDA（RV32E 处理器核的 FPGA + sky130 ASIC 双实现，数字设计口径）
+    "BekiryY/fire_core_nano": "硬件设计与 EDA",
+    # 嵌入式与单片机（Windows 原生 USB HID 外设配置器：磁轴键盘/霍尔鼠标/USB DAC 参数调节）
+    "pity-zxcv/device-hub": "嵌入式与单片机",
+    # 嵌入式与单片机（Rockchip RKFW 固件的 SD 启动卡制作，板级工具与 T100-LiDAR 同口径）
+    "TheGammaSqueeze/rockchip_sd_tool": "嵌入式与单片机",
+    # 嵌入式与单片机（ROS 2 的 LiDAR-惯性 SLAM，与 T100-LiDAR 同口径）
+    "RyuYamamoto/ain_slam": "嵌入式与单片机",
+    # 嵌入式与单片机（树莓派 Zero 2 W + 墨水屏整机，电子纸口径）
+    "rolandinhobr/tela-eink-tocando-agora": "嵌入式与单片机",
+    # 无线通信与感知（Nokia FastMile 5G CPE 的频段锁定与射频参数读写）
+    "dc-voltage/airtel-nokia-311nk": "无线通信与感知",
 }
 
 UNCLASSIFIED = "待归类"
