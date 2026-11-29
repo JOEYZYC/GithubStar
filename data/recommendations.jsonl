@@ -2298,3 +2298,21 @@
 {"url": "https://github.com/brandon-tallent/microwave-xt-extended-firmware", "stars": 11, "desc": "Waldorf Microwave II / XT / XTk 合成器的非官方扩展固件，嵌入式音频硬件", "date": "2026-11-29"}
 {"url": "https://github.com/mkubi/FNIRSI-DPOS350P-Hack", "stars": 10, "desc": "FNIRSI DPOS350P 350MHz 示波器的自定义固件与逆向笔记，仪器固件改造", "date": "2026-11-29"}
 {"url": "https://github.com/MikeWuPing/biosllm", "stars": 10, "desc": "运行在 UEFI 固件里的大模型终端：开机即问、读硬件查配置，无需操作系统", "date": "2026-11-29"}
+{"url": "https://github.com/elitehomeznoida20-blip/dma-firmware-customization", "stars": 213, "desc": "PCIe DMA 板卡固件改写与硬件指纹混淆指南，面向安全研究的固件/寄存器级实践", "date": "2026-11-30"}
+{"url": "https://github.com/ianhequn/agent-home-robot-hub", "stars": 173, "desc": "ROS 2 家用机器人具身反馈框架：传感器接入技能 + 机器人闭环，做家庭场景的机器人感知与控制", "date": "2026-11-30"}
+{"url": "https://github.com/lhoyer/spectral-explorer", "stars": 150, "desc": "开源 USB 光谱仪仪器：400–650nm、1nm 分辨率，3D 打印结构 + 上位机软件", "date": "2026-11-30"}
+{"url": "https://github.com/manoharpeddinti-embedded-engineer/embedded-systems-hub", "stars": 55, "desc": "嵌入式系统学习路线与 C 面试题库，含岗位地图与公司目录，偏单片机/固件基础", "date": "2026-11-30"}
+{"url": "https://github.com/pity-zxcv/device-hub", "stars": 54, "desc": "Windows 原生 USB HID 外设配置器：磁轴键盘、霍尔鼠标与 USB DAC 的固件参数调节", "date": "2026-11-30"}
+{"url": "https://github.com/tempus2016/z2m-device-tracker", "stars": 48, "desc": "Zigbee 设备追踪的 Home Assistant 应用与集成：在线历史、健康告警、网络拓扑与电池状态", "date": "2026-11-30"}
+{"url": "https://github.com/petabyt/clanker-rkqemu", "stars": 39, "desc": "用 Qemu 实现的 Rockchip RK3588 平台仿真，可在 PC 上跑瑞芯微 SoC 的启动与固件流程", "date": "2026-11-30"}
+{"url": "https://github.com/Kaiser-DMr/p4can-companion", "stars": 33, "desc": "ESP32-P4 三路 CAN 方案的 iOS/macOS 原生控制台，接 P4-CAN 硬件做车载总线调试", "date": "2026-11-30"}
+{"url": "https://github.com/Fyfar/openosc-panel", "stars": 20, "desc": "ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波形、信号源与伯德图", "date": "2026-11-30"}
+{"url": "https://github.com/Xsarius/zigbee-pulse-counter", "stars": 15, "desc": "nRF52840 + CR2450 电池供电双路 Zigbee 脉冲计数器，采水表/热表脉冲并接入 Home Assistant", "date": "2026-11-30"}
+{"url": "https://github.com/emwstudio/esp32-perch", "stars": 14, "desc": "ESP32-S3 鸟叫合成器固件：内置 2423 种鸟叫音色，中文界面 + 实机演示", "date": "2026-11-30"}
+{"url": "https://github.com/RyuYamamoto/ain_slam", "stars": 11, "desc": "ROS 2 Jazzy 下的 LiDAR-惯性里程计与 3D SLAM，可直接接激光雷达做建图定位", "date": "2026-11-30"}
+{"url": "https://github.com/TheGammaSqueeze/rockchip_sd_tool", "stars": 11, "desc": "跨平台 Rockchip RKFW 固件 SD 启动卡制作工具，给瑞芯微开发板做引导介质", "date": "2026-11-30"}
+{"url": "https://github.com/dc-voltage/airtel-nokia-311nk", "stars": 11, "desc": "Nokia FastMile 5G 室外 CPE 工具集：APN 解锁、n78 频段锁定与射频参数读写", "date": "2026-11-30"}
+{"url": "https://github.com/melihkarakelle/antenna-analyzer", "stars": 10, "desc": "Mac 上的天线设计与电磁仿真：线天线 MoM、贴片模型与 GPU FDTD 全波仿真，可读真实 PCB", "date": "2026-11-30"}
+{"url": "https://github.com/home-controls/zigbee-sniffer", "stars": 10, "desc": "用 ESP32 做 Zigbee 嗅探排障：固件 + Home Assistant 插件，抓无线报文定位掉线", "date": "2026-11-30"}
+{"url": "https://github.com/BekiryY/fire_core_nano", "stars": 10, "desc": "6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链", "date": "2026-11-30"}
+{"url": "https://github.com/rolandinhobr/tela-eink-tocando-agora", "stars": 10, "desc": "树莓派 Zero 2 W + 墨水屏的「正在播放」显示：听黑胶/CD 时在电子纸上显示封面", "date": "2026-11-30"}
