@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 326 个项目 · 数据更新时间 2026-11-30 · [返回总览](../README.md)
+> 共 327 个项目 · 数据更新时间 2026-12-01 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★35,874 · C++ · ⭐ 已 star`
+`★35,908 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,141 · Rust · ⭐ 已 star`
+`★19,315 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,342 · Rust · ⭐ 已 star`
+`★4,354 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,532 · Python · ⭐ 已 star`
+`★3,545 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,226 · C++ · ⭐ 已 star`
+`★3,228 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -889,6 +889,13 @@ Topdon TC001 热像仪在 Linux 与树莓派上的采集软件
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★301 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [FPGA-Research/FABulous](https://github.com/FPGA-Research/FABulous)
 `★300 · ⭐🔥 已 star + 热点推荐`
 eFPGA 生成器与配套 CAD 工具链
@@ -1062,15 +1069,8 @@ CH341A EEPROM/FLASH 编程器的扩展烧录工具
 ---
 
 #### [zelea2/rigol_vendor_bin](https://github.com/zelea2/rigol_vendor_bin)
-`★225 · C · ⭐ 已 star`
+`★226 · C · ⭐ 已 star`
 > 收录日期：2026-10-21
-
----
-
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★217 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
 
 ---
 
@@ -1566,6 +1566,13 @@ Olimex 官方 KiCad 元件符号与封装库，含其开发板常用器件与连
 开源中分辨率、宽带热成像相机（传感器到成像链路自研）
 > 热点推荐于 2026-09-13
 > 收录日期：2026-09-13
+
+---
+
+#### [SackOfHacks/ICS-PCAP-Challenges](https://github.com/SackOfHacks/ICS-PCAP-Challenges)
+`★80 · 🔥 热点推荐`
+261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议
+> 收录日期：2026-12-01
 
 ---
 

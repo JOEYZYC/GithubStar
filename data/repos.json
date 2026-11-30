@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30",
+ "updated_at": "2026-12-01",
  "repos": [
   {
    "full_name": "microsoft/AirSim",
@@ -27,7 +27,7 @@
    "url": "https://github.com/ArduPilot/ardupilot",
    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
    "language": "C++",
-   "stars": 16449,
+   "stars": 16462,
    "topics": [
     "arducopter",
     "ardupilot",
@@ -326,7 +326,7 @@
    "url": "https://github.com/dempfi/ayu",
    "description": "🎨🖌 Modern, bright color theme for Sublime Text",
    "language": "Jupyter Notebook",
-   "stars": 4433,
+   "stars": 4432,
    "topics": [
     "ayu",
     "dark-theme",
@@ -949,7 +949,7 @@
    "url": "https://github.com/bitcraze/crazyflie-firmware",
    "description": "The main firmware for the Crazyflie Nano Quadcopter, Crazyflie Bolt Quadcopter and Roadrunner Positioning Tag.",
    "language": "C",
-   "stars": 1583,
+   "stars": 1584,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -3714,7 +3714,7 @@
    "url": "https://github.com/Peize-Liu/Nxt-FC-Hardware",
    "description": "Hardware design for NxPX4",
    "language": "",
-   "stars": 137,
+   "stars": 138,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -5314,6 +5314,20 @@
    ]
   },
   {
+   "full_name": "Yeq6X/stackchan-strider",
+   "url": "https://github.com/Yeq6X/stackchan-strider",
+   "description": "给 M5Stack StackChan 桌宠做的 3D 打印四足底座，由头部 yaw 舵机（servo）驱动的机器人行走机构",
+   "language": "",
+   "stars": 41,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "飞控与无人机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "snstac/dronecot",
    "url": "https://github.com/snstac/dronecot",
    "description": "监测与分析无人机直接远程识别 DRI/RID/ODID 广播的软件",
@@ -5432,6 +5446,19 @@
    "note": ""
   },
   {
+   "full_name": "AkiyamaYukina/mid360_agras_t100_lidar_driver",
+   "url": "https://github.com/AkiyamaYukina/mid360_agras_t100_lidar_driver",
+   "description": "",
+   "language": "C++",
+   "stars": 37,
+   "topics": [],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-25",
+   "category": "飞控与无人机",
+   "note": ""
+  },
+  {
    "full_name": "Den41k92/crsf-link-tester",
    "url": "https://github.com/Den41k92/crsf-link-tester",
    "description": "用 ESP32 与 SPI 屏做的 CRSF/ExpressLRS 接收机链路测试仪",
@@ -5493,19 +5520,6 @@
    "hot_dates": [
     "2026-09-15"
    ]
-  },
-  {
-   "full_name": "AkiyamaYukina/mid360_agras_t100_lidar_driver",
-   "url": "https://github.com/AkiyamaYukina/mid360_agras_t100_lidar_driver",
-   "description": "",
-   "language": "C++",
-   "stars": 34,
-   "topics": [],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-25",
-   "category": "飞控与无人机",
-   "note": ""
   },
   {
    "full_name": "EspiroFares/Autonomous-UAV",
@@ -5884,6 +5898,20 @@
    "hot_dates": [
     "2026-09-26"
    ]
+  },
+  {
+   "full_name": "tteimour/gimbal-for-fun",
+   "url": "https://github.com/tteimour/gimbal-for-fun",
+   "description": "≤3 kg 小型无人机的双轴 EO/IR 稳定云台设计与仿真：动力学、稳定控制、可见光与长波红外渲染、跟踪估计",
+   "language": "",
+   "stars": 26,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "飞控与无人机",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "chadaewoon/virtual-fpv-flight-connector",
@@ -10054,6 +10082,20 @@
    ]
   },
   {
+   "full_name": "Open-Power-Electronics/OpenPE",
+   "url": "https://github.com/Open-Power-Electronics/OpenPE",
+   "description": "面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程",
+   "language": "",
+   "stars": 50,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "电磁仿真与超表面",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "AMReX-Microelectronics/artemis",
    "url": "https://github.com/AMReX-Microelectronics/artemis",
    "description": "ARTEMIS 时域电动力学求解器，用自适应网格（AMR）耦合 Maxwell 方程与半导体漂移扩散",
@@ -11109,6 +11151,20 @@
    "hot_dates": [
     "2026-10-09"
    ]
+  },
+  {
+   "full_name": "kodediy/kode-emu",
+   "url": "https://github.com/kodediy/kode-emu",
+   "description": "Kode Dot 开发板的 ESP32 仿真器，基于 esp-emu 与 ESP-IDF，没有硬件也能跑应用",
+   "language": "",
+   "stars": 27,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "电磁仿真与超表面",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "tinsever/m5-adv-emf-meter",
@@ -13110,7 +13166,7 @@
    "url": "https://github.com/seerge/g-helper",
    "description": "Lightweight Armoury Crate alternative for Asus laptops with nearly the same functionality. Works with ROG Zephyrus, Flow, TUF, Strix, Scar, ProArt, Vivobook, Zenbook, Expertbook, ROG Ally, and more.",
    "language": "C#",
-   "stars": 16249,
+   "stars": 16255,
    "topics": [
     "ally",
     "amd",
@@ -14426,7 +14482,7 @@
    "url": "https://github.com/renode/renode",
    "description": "Renode - Antmicro's open source simulation and virtual development framework for complex embedded systems",
    "language": "RobotFramework",
-   "stars": 3204,
+   "stars": 3209,
    "topics": [
     "arm",
     "embedded-systems",
@@ -16721,7 +16777,7 @@
    "url": "https://github.com/ndless-nspire/Ndless",
    "description": "The TI-Nspire calculator extension for native applications",
    "language": "C",
-   "stars": 1049,
+   "stars": 1050,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -18458,7 +18514,7 @@
    "url": "https://github.com/SuperPixelElectronics/Embedded_Core_Boards",
    "description": "",
    "language": "C",
-   "stars": 467,
+   "stars": 468,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -26212,6 +26268,20 @@
    ]
   },
   {
+   "full_name": "Slimohan/VRTX",
+   "url": "https://github.com/Slimohan/VRTX",
+   "description": "3D 打印机的多工具换头管理套件，基于 klipper-toolchanger，含坞位、偏移与设置迁移",
+   "language": "",
+   "stars": 34,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "lalitshankarch/rvcore",
    "url": "https://github.com/lalitshankarch/rvcore",
    "description": "能跑 DOOM 的极简 RISC-V 模拟器",
@@ -26357,6 +26427,20 @@
    "hot_dates": [
     "2026-11-30"
    ]
+  },
+  {
+   "full_name": "kily-smith/go2-motor-sdk",
+   "url": "https://github.com/kily-smith/go2-motor-sdk",
+   "description": "宇树 Go2 拆机电机独立 RS-485 控制 SDK，提供 Python、C++ 与 STM32 例程",
+   "language": "",
+   "stars": 33,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "WangTingMan/Bluethread",
@@ -26905,6 +26989,20 @@
    ]
   },
   {
+   "full_name": "djvalic/kiln-os",
+   "url": "https://github.com/djvalic/kiln-os",
+   "description": "FlashForge Adventurer 5X 的开源固件：主线 Klipper + Fluidd + 触摸屏，带恢复系统",
+   "language": "",
+   "stars": 29,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "Gao-Den/rkos",
    "url": "https://github.com/Gao-Den/rkos",
    "description": "带事件驱动框架的抢占式 RTOS（学习项目）",
@@ -27338,6 +27436,20 @@
    ]
   },
   {
+   "full_name": "erikb-lab/stadiacast-esp32",
+   "url": "https://github.com/erikb-lab/stadiacast-esp32",
+   "description": "Seeed XIAO ESP32-S3 做的 Stadia 手柄无线适配器固件：SoftAP + DTLS/SRTP + 48 kHz Opus 音频走 USB-C",
+   "language": "",
+   "stars": 25,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "ruvnet/rvcsi",
    "url": "https://github.com/ruvnet/rvcsi",
    "description": "边缘 RF 感知运行时，统一 Nexmon/ESP32/Intel/Atheros 的 CSI 格式",
@@ -27716,6 +27828,20 @@
    ]
   },
   {
+   "full_name": "FrankRamm/accel_homing",
+   "url": "https://github.com/FrankRamm/accel_homing",
+   "description": "把加速度计传感器当 X/Y 碰撞限位，给 Klipper / Kalico 做回零的实验性插件",
+   "language": "",
+   "stars": 23,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "MikeWuPing/UEFI_LVGL",
    "url": "https://github.com/MikeWuPing/UEFI_LVGL",
    "description": "把 LVGL v9 移植进 UEFI 固件环境（EDK2 包 + 完整 UEFI 移植层）",
@@ -27924,6 +28050,20 @@
    "hot_dates": [
     "2026-11-24"
    ]
+  },
+  {
+   "full_name": "lauden-io/PanelOS",
+   "url": "https://github.com/lauden-io/PanelOS",
+   "description": "智能家居墙面面板的开源嵌入式 Linux 固件，Buildroot 构建、自带界面直连 Home Assistant",
+   "language": "",
+   "stars": 22,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "Stevee87/Tactical-Radar-System-ESP32-P4",
@@ -28178,6 +28318,20 @@
    ]
   },
   {
+   "full_name": "HalfBilt/t2can-waveshare-2ch",
+   "url": "https://github.com/HalfBilt/t2can-waveshare-2ch",
+   "description": "Waveshare ESP32-S3-CAN-2CH 双路 CAN 总线固件：0x331 免重启、OTA 回滚、浏览器刷写",
+   "language": "",
+   "stars": 21,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
    "full_name": "gbroeckling/esphome-devices",
    "url": "https://github.com/gbroeckling/esphome-devices",
    "description": "ESP32-P4 语音助手/墨水屏/LVGL 即用配置集",
@@ -28399,6 +28553,20 @@
    "hot_dates": [
     "2026-11-28"
    ]
+  },
+  {
+   "full_name": "tjaworski997/whisli-sense",
+   "url": "https://github.com/tjaworski997/whisli-sense",
+   "description": "ESP32 存在传感器：毫米波雷达能感知静坐者的呼吸，另测温湿度与光照，网页配置",
+   "language": "",
+   "stars": 20,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "ArmstrongSubero/dabao-sdk",
@@ -28987,6 +29155,34 @@
    "hot_dates": [
     "2026-11-26"
    ]
+  },
+  {
+   "full_name": "whitedeerpro-arch/serdes_sky130",
+   "url": "https://github.com/whitedeerpro-arch/serdes_sky130",
+   "description": "SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图",
+   "language": "",
+   "stars": 18,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
+  },
+  {
+   "full_name": "NickStallman/Rewired-S",
+   "url": "https://github.com/NickStallman/Rewired-S",
+   "description": "Sungrow WiNet-S 采集棒的 ESP32 / ESPHome 固件，经 Modbus 本地接入 Home Assistant",
+   "language": "",
+   "stars": 18,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "alexex1993/mcu-skills",
@@ -33074,7 +33270,7 @@
    "url": "https://github.com/FreeCAD/FreeCAD",
    "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
    "language": "C++",
-   "stars": 35874,
+   "stars": 35908,
    "topics": [
     "3d",
     "3d-printing",
@@ -33104,7 +33300,7 @@
    "url": "https://github.com/tangency-labs/solidcraft",
    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
    "language": "Rust",
-   "stars": 19141,
+   "stars": 19315,
    "topics": [
     "3d-modeling",
     "brep",
@@ -33283,7 +33479,7 @@
    "url": "https://github.com/HakanSeven12/OpenCADStudio",
    "description": "A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering",
    "language": "Rust",
-   "stars": 4342,
+   "stars": 4354,
    "topics": [
     "cad",
     "dwg",
@@ -33469,7 +33665,7 @@
    "url": "https://github.com/neka-nat/freecad-mcp",
    "description": "FreeCAD MCP(Model Context Protocol) server",
    "language": "Python",
-   "stars": 3532,
+   "stars": 3545,
    "topics": [
     "claude",
     "freecad",
@@ -33486,7 +33682,7 @@
    "url": "https://github.com/Open-Cascade-SAS/OCCT",
    "description": "OCCT is an open-source software development platform for 3D CAD, CAM, CAE.",
    "language": "C++",
-   "stars": 3226,
+   "stars": 3228,
    "topics": [
     "3d",
     "3d-cad",
@@ -35464,6 +35660,24 @@
    ]
   },
   {
+   "full_name": "RemiFM/USB-LiDAR-VL53L9",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
+   "language": "C",
+   "stars": 301,
+   "topics": [
+    "kicad",
+    "lidar",
+    "vl53l9",
+    "vl53l9cx"
+   ],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-12",
+   "category": "硬件设计与 EDA",
+   "note": ""
+  },
+  {
    "full_name": "FPGA-Research/FABulous",
    "url": "https://github.com/FPGA-Research/FABulous",
    "description": "eFPGA 生成器与配套 CAD 工具链",
@@ -35914,29 +36128,11 @@
    "url": "https://github.com/zelea2/rigol_vendor_bin",
    "description": "",
    "language": "C",
-   "stars": 225,
+   "stars": 226,
    "topics": [],
    "archived": false,
    "source": "star",
    "added_at": "2026-10-21",
-   "category": "硬件设计与 EDA",
-   "note": ""
-  },
-  {
-   "full_name": "RemiFM/USB-LiDAR-VL53L9",
-   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-   "description": "USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU",
-   "language": "C",
-   "stars": 217,
-   "topics": [
-    "kicad",
-    "lidar",
-    "vl53l9",
-    "vl53l9cx"
-   ],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-12",
    "category": "硬件设计与 EDA",
    "note": ""
   },
@@ -37253,6 +37449,20 @@
    "hot_dates": [
     "2026-09-13"
    ]
+  },
+  {
+   "full_name": "SackOfHacks/ICS-PCAP-Challenges",
+   "url": "https://github.com/SackOfHacks/ICS-PCAP-Challenges",
+   "description": "261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议",
+   "language": "",
+   "stars": 80,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": ""
   },
   {
    "full_name": "T76-org/drpd",
@@ -39948,7 +40158,7 @@
    "url": "https://github.com/AprilNEA/OpenLogi",
    "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
    "language": "Rust",
-   "stars": 26341,
+   "stars": 26380,
    "topics": [
     "dpi",
     "gpui",
@@ -40206,7 +40416,7 @@
    "url": "https://github.com/Verlintas/NOIR",
    "description": "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.",
    "language": "Kotlin",
-   "stars": 3779,
+   "stars": 3787,
    "topics": [
     "adb",
     "android",
@@ -40261,7 +40471,7 @@
    "url": "https://github.com/tomojitakasu/RTKLIB",
    "description": "",
    "language": "C",
-   "stars": 3177,
+   "stars": 3179,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -40400,7 +40610,7 @@
    "url": "https://github.com/jankae/LibreVNA",
    "description": "100kHz to 6GHz 2 port USB based VNA",
    "language": "C++",
-   "stars": 1701,
+   "stars": 1704,
    "topics": [
     "rf",
     "vna"
@@ -40584,7 +40794,7 @@
    "url": "https://github.com/SlimeVR/SlimeVR-Server",
    "description": "Server app for SlimeVR ecosystem",
    "language": "Fluent",
-   "stars": 1059,
+   "stars": 1060,
    "topics": [
     "imu",
     "imu-sensor",
@@ -42922,6 +43132,19 @@
    ]
   },
   {
+   "full_name": "dino2048/ZV-E10-5GHz-WiFi-Unlock",
+   "url": "https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock",
+   "description": "Native 5 GHz Wi-Fi unlock for the first-generation Sony ZV-E10, with AI-agent installation guides.",
+   "language": "Python",
+   "stars": 73,
+   "topics": [],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-22",
+   "category": "无线通信与感知",
+   "note": ""
+  },
+  {
    "full_name": "persistentcache/Lora-Wideband-Decoder",
    "url": "https://github.com/persistentcache/Lora-Wideband-Decoder",
    "description": "自托管的宽带 LoRa 侦收解码器，从 SDR IQ 数据近实时解析 Meshtastic/LoRaWAN/MeshCore 报文",
@@ -42941,19 +43164,6 @@
    "hot_dates": [
     "2026-10-11"
    ]
-  },
-  {
-   "full_name": "dino2048/ZV-E10-5GHz-WiFi-Unlock",
-   "url": "https://github.com/dino2048/ZV-E10-5GHz-WiFi-Unlock",
-   "description": "Native 5 GHz Wi-Fi unlock for the first-generation Sony ZV-E10, with AI-agent installation guides.",
-   "language": "Python",
-   "stars": 71,
-   "topics": [],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-22",
-   "category": "无线通信与感知",
-   "note": ""
   },
   {
    "full_name": "pdselvam/ris-aided-fual-functional-radar-and-communications-beamforming-design",
@@ -45774,7 +45984,7 @@
    "url": "https://github.com/openclaw/openclaw",
    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
    "language": "TypeScript",
-   "stars": 395440,
+   "stars": 395485,
    "topics": [
     "ai",
     "assistant",
@@ -45795,7 +46005,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 312974,
+   "stars": 313655,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -45846,7 +46056,7 @@
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "language": "TypeScript",
-   "stars": 288762,
+   "stars": 289235,
    "topics": [
     "ai-agents",
     "cordis",
@@ -45884,7 +46094,7 @@
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "language": "",
-   "stars": 237167,
+   "stars": 237521,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -45897,7 +46107,7 @@
    "url": "https://github.com/anomalyco/opencode",
    "description": "The open source coding agent.",
    "language": "TypeScript",
-   "stars": 230009,
+   "stars": 230240,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -45910,7 +46120,7 @@
    "url": "https://github.com/msitarzewski/agency-agents",
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
    "language": "Shell",
-   "stars": 171724,
+   "stars": 172304,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -45923,7 +46133,7 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 155932,
+   "stars": 156355,
    "topics": [
     "ai-skills",
     "antigravity",
@@ -45956,7 +46166,7 @@
    "url": "https://github.com/github/spec-kit",
    "description": "💫 Toolkit to help you get started with SDD or any other process!",
    "language": "Python",
-   "stars": 152908,
+   "stars": 153136,
    "topics": [
     "ai",
     "copilot",
@@ -46004,32 +46214,11 @@
    ]
   },
   {
-   "full_name": "anthropics/claude-code",
-   "url": "https://github.com/anthropics/claude-code",
-   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-   "language": "TypeScript",
-   "stars": 146689,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-09-20",
-   "category": "AI Agent 与 LLM 工具链",
-   "applicable": "",
-   "note": "",
-   "sources": [
-    "hot",
-    "star"
-   ],
-   "hot_dates": [
-    "2026-09-20"
-   ]
-  },
-  {
    "full_name": "stablyai/orca",
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 145042,
+   "stars": 147240,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -46059,11 +46248,32 @@
    "note": ""
   },
   {
+   "full_name": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code",
+   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "language": "TypeScript",
+   "stars": 146689,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-09-20",
+   "category": "AI Agent 与 LLM 工具链",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-09-20"
+   ]
+  },
+  {
    "full_name": "garrytan/gstack",
    "url": "https://github.com/garrytan/gstack",
    "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
    "language": "TypeScript",
-   "stars": 143028,
+   "stars": 143114,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46097,7 +46307,7 @@
    "url": "https://github.com/pbakaus/impeccable",
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "language": "Rust",
-   "stars": 118962,
+   "stars": 119579,
    "topics": [
     "agent-skills",
     "ai",
@@ -46157,7 +46367,7 @@
    "url": "https://github.com/D4Vinci/Scrapling",
    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
    "language": "Python",
-   "stars": 107058,
+   "stars": 107268,
    "topics": [
     "ai",
     "ai-scraping",
@@ -46191,7 +46401,7 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 101442,
+   "stars": 101799,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -46406,7 +46616,7 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 75002,
+   "stars": 75413,
    "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -46433,7 +46643,7 @@
    "url": "https://github.com/cline/cline",
    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
    "language": "TypeScript",
-   "stars": 71990,
+   "stars": 72011,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46467,7 +46677,7 @@
    "url": "https://github.com/code-yeongyu/oh-my-openagent",
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
    "language": "TypeScript",
-   "stars": 71191,
+   "stars": 71230,
    "topics": [
     "ai",
     "ai-agents",
@@ -46517,7 +46727,7 @@
    "url": "https://github.com/emilkowalski/skills",
    "description": "Skills for Designers and Engineers.",
    "language": "Markdown",
-   "stars": 61225,
+   "stars": 61530,
    "topics": [
     "agent-skills",
     "animation",
@@ -46537,7 +46747,7 @@
    "url": "https://github.com/Yuan1z0825/nature-skills",
    "description": "符合nature论文学术表达和科研绘图的Skill",
    "language": "Python",
-   "stars": 55501,
+   "stars": 55623,
    "topics": [
     "codex-skills",
     "nature",
@@ -46554,7 +46764,7 @@
    "url": "https://github.com/tldraw/tldraw",
    "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
    "language": "TypeScript",
-   "stars": 51662,
+   "stars": 51676,
    "topics": [
     "canvas",
     "collaboration",
@@ -46600,7 +46810,7 @@
    "url": "https://github.com/langchain-ai/langgraph",
    "description": "Build resilient agents.",
    "language": "Python",
-   "stars": 45582,
+   "stars": 45625,
    "topics": [
     "agents",
     "ai",
@@ -46632,7 +46842,7 @@
    "url": "https://github.com/zhaoxuya520/reverse-skill",
    "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
    "language": "PowerShell",
-   "stars": 45449,
+   "stars": 45507,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46666,7 +46876,7 @@
    "url": "https://github.com/lightpanda-io/browser",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "language": "Zig",
-   "stars": 42740,
+   "stars": 42783,
    "topics": [
     "browser",
     "browser-automation",
@@ -46709,7 +46919,7 @@
    "url": "https://github.com/can1357/oh-my-pi",
    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
    "language": "TypeScript",
-   "stars": 40158,
+   "stars": 40225,
    "topics": [
     "ai-agent",
     "ai-coding-agent",
@@ -46776,6 +46986,29 @@
    ]
   },
   {
+   "full_name": "h4ckf0r0day/obscura",
+   "url": "https://github.com/h4ckf0r0day/obscura",
+   "description": "The headless browser for AI agents and web scraping",
+   "language": "Rust",
+   "stars": 38371,
+   "topics": [
+    "antidetect",
+    "antidetect-browser",
+    "browser",
+    "browser-automation",
+    "cdp",
+    "headless",
+    "playwright",
+    "puppeteer",
+    "rust"
+   ],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-09-13",
+   "category": "AI Agent 与 LLM 工具链",
+   "note": ""
+  },
+  {
    "full_name": "volcengine/OpenViking",
    "url": "https://github.com/volcengine/OpenViking",
    "description": "自进化上下文数据库，把 agent 记忆、知识 RAG 与技能统一为一条数据面",
@@ -46797,34 +47030,11 @@
    ]
   },
   {
-   "full_name": "h4ckf0r0day/obscura",
-   "url": "https://github.com/h4ckf0r0day/obscura",
-   "description": "The headless browser for AI agents and web scraping",
-   "language": "Rust",
-   "stars": 38130,
-   "topics": [
-    "antidetect",
-    "antidetect-browser",
-    "browser",
-    "browser-automation",
-    "cdp",
-    "headless",
-    "playwright",
-    "puppeteer",
-    "rust"
-   ],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-09-13",
-   "category": "AI Agent 与 LLM 工具链",
-   "note": ""
-  },
-  {
    "full_name": "VoltAgent/awesome-agent-skills",
    "url": "https://github.com/VoltAgent/awesome-agent-skills",
    "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
    "language": "",
-   "stars": 37644,
+   "stars": 37670,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -46904,7 +47114,7 @@
    "url": "https://github.com/iOfficeAI/OfficeCLI",
    "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
    "language": "C#",
-   "stars": 33667,
+   "stars": 33699,
    "topics": [
     "agent",
     "ai",
@@ -46928,32 +47138,11 @@
    "note": ""
   },
   {
-   "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
-   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-   "description": "817 条结构化网络安全 agent 技能，对齐 MITRE ATT&CK / NIST CSF 等六套框架",
-   "language": "",
-   "stars": 33281,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-09-24",
-   "category": "AI Agent 与 LLM 工具链",
-   "applicable": "",
-   "note": "",
-   "sources": [
-    "hot",
-    "star"
-   ],
-   "hot_dates": [
-    "2026-09-24"
-   ]
-  },
-  {
    "full_name": "trycua/cua",
    "url": "https://github.com/trycua/cua",
    "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
    "language": "Rust",
-   "stars": 33266,
+   "stars": 33412,
    "topics": [
     "agent",
     "ai-agent",
@@ -46981,6 +47170,27 @@
    "note": ""
   },
   {
+   "full_name": "mukul975/Anthropic-Cybersecurity-Skills",
+   "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+   "description": "817 条结构化网络安全 agent 技能，对齐 MITRE ATT&CK / NIST CSF 等六套框架",
+   "language": "",
+   "stars": 33281,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-09-24",
+   "category": "AI Agent 与 LLM 工具链",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-09-24"
+   ]
+  },
+  {
    "full_name": "datawhalechina/self-llm",
    "url": "https://github.com/datawhalechina/self-llm",
    "description": "开源大模型食用指南：Linux 下微调与部署 LLM/MLLM 的中文实操教程",
@@ -47006,7 +47216,7 @@
    "url": "https://github.com/QwenLM/qwen-code",
    "description": "An open-source AI coding agent that lives in your terminal.",
    "language": "TypeScript",
-   "stars": 31038,
+   "stars": 31058,
    "topics": [
     "agentic",
     "ai",
@@ -47108,7 +47318,7 @@
    "url": "https://github.com/humanlayer/12-factor-agents",
    "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
    "language": "TypeScript",
-   "stars": 27486,
+   "stars": 27500,
    "topics": [
     "12-factor",
     "12-factor-agents",
@@ -47175,7 +47385,7 @@
    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
    "description": "Towards a More Autonomous Agent System",
    "language": "TypeScript",
-   "stars": 24823,
+   "stars": 24876,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47188,7 +47398,7 @@
    "url": "https://github.com/browser-use/jev-ultrafast",
    "description": "Fastest and cheapest web agent",
    "language": "Python",
-   "stars": 24799,
+   "stars": 24809,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47222,7 +47432,7 @@
    "url": "https://github.com/op7418/Humanizer-zh",
    "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
    "language": "Python",
-   "stars": 24020,
+   "stars": 24093,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47235,7 +47445,7 @@
    "url": "https://github.com/ai-openshell/openshell",
    "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
    "language": "Rust",
-   "stars": 22043,
+   "stars": 22074,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47324,7 +47534,7 @@
    "url": "https://github.com/openai/math",
    "description": "",
    "language": "Lean",
-   "stars": 18633,
+   "stars": 18680,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47396,6 +47606,24 @@
    ]
   },
   {
+   "full_name": "yc-software/qm",
+   "url": "https://github.com/yc-software/qm",
+   "description": "Multiplayer agent harness for teams",
+   "language": "TypeScript",
+   "stars": 16120,
+   "topics": [
+    "ai",
+    "assistant",
+    "harness",
+    "qm"
+   ],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-09-13",
+   "category": "AI Agent 与 LLM 工具链",
+   "note": ""
+  },
+  {
    "full_name": "alibaba/zvec",
    "url": "https://github.com/alibaba/zvec",
    "description": "阿里开源的进程内轻量向量数据库，面向端侧与本地 RAG 检索场景",
@@ -47415,24 +47643,6 @@
    "hot_dates": [
     "2026-10-08"
    ]
-  },
-  {
-   "full_name": "yc-software/qm",
-   "url": "https://github.com/yc-software/qm",
-   "description": "Multiplayer agent harness for teams",
-   "language": "TypeScript",
-   "stars": 16049,
-   "topics": [
-    "ai",
-    "assistant",
-    "harness",
-    "qm"
-   ],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-09-13",
-   "category": "AI Agent 与 LLM 工具链",
-   "note": ""
   },
   {
    "full_name": "YishenTu/claudian",
@@ -47502,7 +47712,7 @@
    "url": "https://github.com/openchamber/openchamber",
    "description": "Agentic Development Environment based on OpenCode AI agent",
    "language": "TypeScript",
-   "stars": 13394,
+   "stars": 13423,
    "topics": [
     "agentic-engineering",
     "agents",
@@ -47521,11 +47731,24 @@
    "url": "https://github.com/langchain-ai/open_deep_research",
    "description": "",
    "language": "Python",
-   "stars": 12679,
+   "stars": 12678,
    "topics": [],
    "archived": true,
    "source": "star",
    "added_at": "2026-09-13",
+   "category": "AI Agent 与 LLM 工具链",
+   "note": ""
+  },
+  {
+   "full_name": "awesome-opencode/awesome-opencode",
+   "url": "https://github.com/awesome-opencode/awesome-opencode",
+   "description": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
+   "language": "JavaScript",
+   "stars": 11165,
+   "topics": [],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-12-01",
    "category": "AI Agent 与 LLM 工具链",
    "note": ""
   },
@@ -47576,7 +47799,7 @@
    "url": "https://github.com/alvinunreal/oh-my-opencode-slim",
    "description": "Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks",
    "language": "TypeScript",
-   "stars": 10402,
+   "stars": 10417,
    "topics": [
     "opencode"
    ],
@@ -47612,7 +47835,7 @@
    "url": "https://github.com/SWE-agent/mini-swe-agent",
    "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
    "language": "Python",
-   "stars": 10179,
+   "stars": 10212,
    "topics": [
     "agent",
     "agentic-ai",
@@ -47632,7 +47855,7 @@
    "url": "https://github.com/cloudflare/computer",
    "description": "Give your agent a computer 👾",
    "language": "TypeScript",
-   "stars": 9979,
+   "stars": 9983,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -47645,7 +47868,7 @@
    "url": "https://github.com/modem-dev/hunk",
    "description": "Review-first terminal diff viewer for agentic coders",
    "language": "TypeScript",
-   "stars": 9930,
+   "stars": 9932,
    "topics": [
     "agents",
     "cli",
@@ -47684,6 +47907,35 @@
    "hot_dates": [
     "2026-09-21"
    ]
+  },
+  {
+   "full_name": "anomalyco/hex",
+   "url": "https://github.com/anomalyco/hex",
+   "description": "Local voice dictation for mac, windows and linux",
+   "language": "Rust",
+   "stars": 9251,
+   "topics": [
+    "dictation",
+    "linux",
+    "local-first",
+    "macos",
+    "mcp",
+    "meeting-transcription",
+    "offline",
+    "open-source",
+    "parakeet",
+    "rust",
+    "speech-recognition",
+    "speech-to-text",
+    "voice-control",
+    "voice-dictation",
+    "whisper"
+   ],
+   "archived": false,
+   "source": "star",
+   "added_at": "2026-11-05",
+   "category": "AI Agent 与 LLM 工具链",
+   "note": ""
   },
   {
    "full_name": "morluto/rea",
@@ -47728,40 +47980,11 @@
    ]
   },
   {
-   "full_name": "anomalyco/hex",
-   "url": "https://github.com/anomalyco/hex",
-   "description": "Local voice dictation for mac, windows and linux",
-   "language": "Rust",
-   "stars": 9125,
-   "topics": [
-    "dictation",
-    "linux",
-    "local-first",
-    "macos",
-    "mcp",
-    "meeting-transcription",
-    "offline",
-    "open-source",
-    "parakeet",
-    "rust",
-    "speech-recognition",
-    "speech-to-text",
-    "voice-control",
-    "voice-dictation",
-    "whisper"
-   ],
-   "archived": false,
-   "source": "star",
-   "added_at": "2026-11-05",
-   "category": "AI Agent 与 LLM 工具链",
-   "note": ""
-  },
-  {
    "full_name": "JetBrains/thinkrail",
    "url": "https://github.com/JetBrains/thinkrail",
    "description": "ThinkRail is the agentic IDE that gets better every time you use it",
    "language": "TypeScript",
-   "stars": 8497,
+   "stars": 8506,
    "topics": [
     "agent",
     "agent-skills",
@@ -47788,7 +48011,7 @@
    "url": "https://github.com/bojieli/ai-infra-book",
    "description": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
    "language": "Python",
-   "stars": 8423,
+   "stars": 8472,
    "topics": [
     "accelerator",
     "ai-infra",
@@ -47859,7 +48082,7 @@
    "url": "https://github.com/apurvsinghgautam/robin",
    "description": "AI-Powered Dark Web OSINT Tool",
    "language": "Python",
-   "stars": 8139,
+   "stars": 8167,
    "topics": [
     "ai-tool",
     "darkweb",
@@ -48274,7 +48497,7 @@
    "url": "https://github.com/nullmoth/nvidia-macos-driver",
    "description": "Metal driver for NVIDIA GeForce cards on macOS Sequoia",
    "language": "Rust",
-   "stars": 4567,
+   "stars": 4587,
    "topics": [
     "kext",
     "macos",
@@ -48294,7 +48517,7 @@
    "url": "https://github.com/Tarquinen/opencode-dynamic-context-pruning",
    "description": "Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage",
    "language": "TypeScript",
-   "stars": 4546,
+   "stars": 4548,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -48320,7 +48543,7 @@
    "url": "https://github.com/bostrot/wslmanager",
    "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
    "language": "Dart",
-   "stars": 4077,
+   "stars": 4078,
    "topics": [
     "ai",
     "developer-tools",
@@ -48426,7 +48649,7 @@
    "url": "https://github.com/Tiger3807861189/J-Space-Cognition-Suite",
    "description": "J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-horizon work, verification, and recovery. Based on Anthropic's J-space global workspace research.",
    "language": "Python",
-   "stars": 2955,
+   "stars": 2954,
    "topics": [
     "agent-skills",
     "ai",
@@ -48480,7 +48703,7 @@
    "url": "https://github.com/duty1g/x64dbg-mcp-server",
    "description": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros",
    "language": "Zig",
-   "stars": 2901,
+   "stars": 2925,
    "topics": [
     "ai-agents",
     "ai-debugging",
@@ -48639,7 +48862,7 @@
    "url": "https://github.com/HexRaysSA/ida-mcp",
    "description": "Official Hex-Rays IDA MCP Server.",
    "language": "Python",
-   "stars": 1702,
+   "stars": 1713,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -48742,7 +48965,7 @@
    "url": "https://github.com/skillsgate/skillsgate",
    "description": "",
    "language": "TypeScript",
-   "stars": 1464,
+   "stars": 1463,
    "topics": [
     "ai",
     "ai-tools",
@@ -48761,7 +48984,7 @@
    "url": "https://github.com/Gen-Verse/RSI-Anything",
    "description": "RSI-Anything: Unlocking Recursive Self-Improvement with World Models",
    "language": "HTML",
-   "stars": 1219,
+   "stars": 1220,
    "topics": [
     "jepa",
     "llm-agents",
@@ -49117,7 +49340,7 @@
    "url": "https://github.com/EdwinZhanCN/obsidian-icap-agent",
    "description": "Learn inside your Obsidian notes — contextual explanations, recall with feedback and in-document requests, powered by your own Pi agent.",
    "language": "TypeScript",
-   "stars": 110,
+   "stars": 111,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49584,7 +49807,7 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "language": "Python",
-   "stars": 154979,
+   "stars": 155428,
    "topics": [
     "ai-agents",
     "antigravity",
@@ -49618,7 +49841,7 @@
    "url": "https://github.com/Egonex-AI/Understand-Anything",
    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
    "language": "TypeScript",
-   "stars": 94914,
+   "stars": 95010,
    "topics": [
     "antigravity-skills",
     "business-knowledge",
@@ -49649,7 +49872,7 @@
    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
    "language": "Python",
-   "stars": 81167,
+   "stars": 81266,
    "topics": [
     "agents",
     "ai",
@@ -49683,7 +49906,7 @@
    "url": "https://github.com/eternity4719/HowToLiveBetter",
    "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
    "language": "HTML",
-   "stars": 77991,
+   "stars": 78089,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49696,7 +49919,7 @@
    "url": "https://github.com/byoungd/up",
    "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
    "language": "JavaScript",
-   "stars": 71091,
+   "stars": 71126,
    "topics": [
     "ai-literacy",
     "chinese",
@@ -49717,7 +49940,7 @@
    "url": "https://github.com/Mintplex-Labs/anything-llm",
    "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience",
    "language": "JavaScript",
-   "stars": 68758,
+   "stars": 68795,
    "topics": [
     "agent-computer",
     "agent-harness",
@@ -49746,7 +49969,7 @@
    "url": "https://github.com/HKUDS/DeepTutor",
    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
    "language": "Python",
-   "stars": 64273,
+   "stars": 64557,
    "topics": [
     "ai-agents",
     "ai-tutor",
@@ -49769,7 +49992,7 @@
    "url": "https://github.com/bojieli/ai-agent-book",
    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
    "language": "Python",
-   "stars": 60237,
+   "stars": 60428,
    "topics": [
     "agent",
     "agent-memory",
@@ -49817,7 +50040,7 @@
    "url": "https://github.com/firecrawl/anydoc",
    "description": "Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.",
    "language": "Rust",
-   "stars": 23764,
+   "stars": 23779,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49830,7 +50053,7 @@
    "url": "https://github.com/rossant/awesome-math",
    "description": "A curated list of awesome mathematics resources",
    "language": "Python",
-   "stars": 17024,
+   "stars": 17025,
    "topics": [
     "awesome",
     "awesome-list",
@@ -49849,7 +50072,7 @@
    "url": "https://github.com/vrtmrz/obsidian-livesync",
    "description": "",
    "language": "TypeScript",
-   "stars": 13105,
+   "stars": 13110,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49862,7 +50085,7 @@
    "url": "https://github.com/hoochanlon/fq-book",
    "description": "📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明",
    "language": "Shell",
-   "stars": 9340,
+   "stars": 9349,
    "topics": [
     "deep-web",
     "digital-certificate",
@@ -49912,7 +50135,7 @@
    "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
    "description": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
    "language": "Python",
-   "stars": 6569,
+   "stars": 6575,
    "topics": [
     "automation",
     "claude",
@@ -49973,7 +50196,7 @@
    "url": "https://github.com/buchidonggua/dg-ai-notes",
    "description": "",
    "language": "MDX",
-   "stars": 3773,
+   "stars": 3781,
    "topics": [
     "ai-agent",
     "learning-notes",
@@ -49993,7 +50216,7 @@
    "url": "https://github.com/hahhforest/pi-textbook",
    "description": "《动手学 Pi》：沿 15 个真实 checkpoint 从零构建 Pi-style Agent",
    "language": "TypeScript",
-   "stars": 1437,
+   "stars": 1491,
    "topics": [
     "agent-engineering",
     "ai-agent",
@@ -50013,7 +50236,7 @@
    "url": "https://github.com/Gonzalo-D-Sales/obsidian-velocity",
    "description": "A radically modern theme for Obsidian.",
    "language": "SCSS",
-   "stars": 1162,
+   "stars": 1161,
    "topics": [
     "dark-theme",
     "light-theme",
@@ -50034,7 +50257,7 @@
    "url": "https://github.com/dongyubin/Awesome-Zlibrary",
    "description": "2026年11月更新，Z站官方网站，Z-library，官方Z-lib镜像网址及入口Z-library，官方Z-lib镜像网址及入口",
    "language": "HTML",
-   "stars": 1016,
+   "stars": 1026,
    "topics": [
     "zlib",
     "zlibrary"
@@ -50159,6 +50382,20 @@
    "source": "star",
    "added_at": "2026-09-13",
    "category": "知识管理与笔记",
+   "note": ""
+  },
+  {
+   "full_name": "reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
+   "url": "https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
+   "description": "用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计",
+   "language": "",
+   "stars": 49,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "知识管理与笔记",
+   "applicable": "",
    "note": ""
   },
   {
@@ -50345,7 +50582,7 @@
    "url": "https://github.com/jingyaogong/minimind",
    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
    "language": "Python",
-   "stars": 72956,
+   "stars": 73653,
    "topics": [
     "artificial-intelligence",
     "large-language-model"
@@ -50445,7 +50682,7 @@
    "url": "https://github.com/IDEA-Research/Grounded-Segment-Anything",
    "description": "Grounded SAM: Marrying Grounding DINO with Segment Anything & Stable Diffusion & Recognize Anything - Automatically Detect , Segment and Generate Anything",
    "language": "Jupyter Notebook",
-   "stars": 17801,
+   "stars": 17800,
    "topics": [
     "3d-whole-body-pose-estimation",
     "automatic-labeling-system",
@@ -50488,7 +50725,7 @@
    "url": "https://github.com/MakazhanAlpamys/Soup",
    "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
    "language": "Python",
-   "stars": 10956,
+   "stars": 10981,
    "topics": [
     "cli",
     "consumer-gpu",
@@ -50543,7 +50780,7 @@
    "url": "https://github.com/apple-aiml-research/ml-sharp",
    "description": "Sharp Monocular View Synthesis in Less Than a Second",
    "language": "Python",
-   "stars": 9337,
+   "stars": 9364,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -50598,7 +50835,7 @@
    "url": "https://github.com/PufferAI/PufferLib",
    "description": "Puffing up reinforcement learning",
    "language": "C",
-   "stars": 6980,
+   "stars": 7021,
    "topics": [
     "reinforcement-learning"
    ],
@@ -50634,7 +50871,7 @@
    "url": "https://github.com/Michael-A-Kuykendall/shimmy",
    "description": "⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary.",
    "language": "Rust",
-   "stars": 6035,
+   "stars": 6036,
    "topics": [
     "api-server",
     "command-line-tool",
@@ -50668,7 +50905,7 @@
    "url": "https://github.com/superlinked/sie",
    "description": "Open-source inference server and production cluster for all the models your agent needs.",
    "language": "Python",
-   "stars": 3571,
+   "stars": 3575,
    "topics": [
     "bge",
     "colbert",
@@ -52391,7 +52628,7 @@
    "url": "https://github.com/public-apis/public-apis",
    "description": "A collective list of free APIs",
    "language": "Python",
-   "stars": 502095,
+   "stars": 502275,
    "topics": [
     "api",
     "apis",
@@ -52418,7 +52655,7 @@
    "url": "https://github.com/521xueweihan/HelloGitHub",
    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
    "language": "Python",
-   "stars": 191959,
+   "stars": 192172,
    "topics": [
     "awesome",
     "github",
@@ -52436,7 +52673,7 @@
    "url": "https://github.com/NationalSecurityAgency/ghidra",
    "description": "Ghidra is a software reverse engineering (SRE) framework",
    "language": "Java",
-   "stars": 101704,
+   "stars": 101810,
    "topics": [
     "disassembler",
     "reverse-engineering",
@@ -52453,7 +52690,7 @@
    "url": "https://github.com/zed-industries/zed",
    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
    "language": "Rust",
-   "stars": 95976,
+   "stars": 96072,
    "topics": [
     "gpui",
     "rust-lang",
@@ -52471,7 +52708,7 @@
    "url": "https://github.com/apple/container",
    "description": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
    "language": "Swift",
-   "stars": 52160,
+   "stars": 52177,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52484,7 +52721,7 @@
    "url": "https://github.com/hmjz100/LinkSwift",
    "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
    "language": "JavaScript",
-   "stars": 41767,
+   "stars": 41889,
    "topics": [
     "123pan",
     "aliyun-drive",
@@ -52518,7 +52755,7 @@
    "url": "https://github.com/opendataloader-project/opendataloader-pdf",
    "description": "PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.",
    "language": "Java",
-   "stars": 30380,
+   "stars": 30378,
    "topics": [
     "a11y",
     "accessibility",
@@ -52552,7 +52789,7 @@
    "url": "https://github.com/subframe7536/maple-font",
    "description": "Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项",
    "language": "Python",
-   "stars": 29953,
+   "stars": 29972,
    "topics": [
     "coding-font",
     "font",
@@ -52577,7 +52814,7 @@
    "url": "https://github.com/thingsboard/thingsboard",
    "description": "All-in-one IoT Platform - Device management, data collection, processing and visualization.",
    "language": "Java",
-   "stars": 22741,
+   "stars": 22746,
    "topics": [
     "big-data",
     "cloud",
@@ -52609,7 +52846,7 @@
    "url": "https://github.com/Free-TV/IPTV",
    "description": "M3U Playlist for free TV channels",
    "language": "Python",
-   "stars": 22362,
+   "stars": 22374,
    "topics": [
     "help-wanted",
     "looking-for-contributors"
@@ -52625,7 +52862,7 @@
    "url": "https://github.com/iDvel/rime-ice",
    "description": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
    "language": "Lua",
-   "stars": 20435,
+   "stars": 20456,
    "topics": [
     "rime",
     "rime-config",
@@ -52645,7 +52882,7 @@
    "url": "https://github.com/firecrawl/pdf-inspector",
    "description": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
    "language": "Rust",
-   "stars": 20155,
+   "stars": 20164,
    "topics": [
     "markdown",
     "nodejs",
@@ -52669,7 +52906,7 @@
    "url": "https://github.com/playcanvas/engine",
    "description": "Open-source web graphics engine built on WebGPU and WebGL2",
    "language": "JavaScript",
-   "stars": 17408,
+   "stars": 17411,
    "topics": [
     "3d-gaussian-splatting",
     "3dgs",
@@ -52700,7 +52937,7 @@
    "url": "https://github.com/DustinBrett/daedalOS",
    "description": "Desktop environment in the browser",
    "language": "JavaScript",
-   "stars": 13120,
+   "stars": 13118,
    "topics": [
     "desktop-environment",
     "javascript",
@@ -52718,7 +52955,7 @@
    "url": "https://github.com/MoonTechLab/LunaTV",
    "description": "本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源",
    "language": "TypeScript",
-   "stars": 11032,
+   "stars": 11030,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52731,7 +52968,7 @@
    "url": "https://github.com/vbskycn/iptv",
    "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。",
    "language": "HTML",
-   "stars": 10885,
+   "stars": 10909,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52765,7 +53002,7 @@
    "url": "https://github.com/Nutlope/logocreator",
    "description": "A free + OSS logo generator powered by Flux on Together AI",
    "language": "TypeScript",
-   "stars": 9008,
+   "stars": 9012,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52778,7 +53015,7 @@
    "url": "https://github.com/bwya77/vscode-dark-islands",
    "description": "VSCode theme based off the easemate IDE and Jetbrains islands theme",
    "language": "Shell",
-   "stars": 8495,
+   "stars": 8491,
    "topics": [
     "easemate",
     "jetbrains",
@@ -52797,7 +53034,7 @@
    "url": "https://github.com/qingjian-team/qingjian",
    "description": "青简 Qingjian：用 Rust 写的拼音输入法，候选词旁多一条正在学的语言的译词",
    "language": "Rust",
-   "stars": 8206,
+   "stars": 8225,
    "topics": [
     "chinese",
     "chinese-input-method",
@@ -52825,7 +53062,7 @@
    "url": "https://github.com/garinasset/leak-check",
    "description": "厘查 API © 嘉林数据",
    "language": "Python",
-   "stars": 7140,
+   "stars": 7368,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52838,7 +53075,7 @@
    "url": "https://github.com/scriptscat/scriptcat",
    "description": "ScriptCat, a browser extension that can execute userscript; 脚本猫，一个可以执行用户脚本的浏览器扩展",
    "language": "TypeScript",
-   "stars": 5991,
+   "stars": 5997,
    "topics": [
     "chrome-extension",
     "greasemonkey-userscript",
@@ -52857,7 +53094,7 @@
    "url": "https://github.com/TakWolf/ark-pixel-font",
    "description": "开源的泛拉丁与泛中日韩像素字体，黑体风格",
    "language": "Python",
-   "stars": 5028,
+   "stars": 5044,
    "topics": [
     "bitmap",
     "bitmap-font",
@@ -52887,7 +53124,7 @@
    "url": "https://github.com/Kyant0/AndroidLiquidGlass",
    "description": "Compose Multiplatform Liquid Glass effect",
    "language": "Kotlin",
-   "stars": 4882,
+   "stars": 4894,
    "topics": [
     "compose-multiplatform",
     "jetpack-compose",
@@ -52904,7 +53141,7 @@
    "url": "https://github.com/nanomsg/nng",
    "description": "nanomsg-next-generation -- light-weight brokerless messaging",
    "language": "C",
-   "stars": 4708,
+   "stars": 4710,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52917,7 +53154,7 @@
    "url": "https://github.com/hafrey1/LunaTV-config",
    "description": "MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！",
    "language": "JavaScript",
-   "stars": 4638,
+   "stars": 4640,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52930,7 +53167,7 @@
    "url": "https://github.com/microsoft/WindowsDeveloperConfig",
    "description": "Automate the setup and configuration of your Windows development environment.",
    "language": "PowerShell",
-   "stars": 3621,
+   "stars": 3626,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -52943,7 +53180,7 @@
    "url": "https://github.com/UniXNU/UniXNU",
    "description": "Run iOS and macOS on non-Apple ARM64 hardware through UEFI.",
    "language": "Python",
-   "stars": 3194,
+   "stars": 3213,
    "topics": [
     "unixnu"
    ],
@@ -52958,7 +53195,7 @@
    "url": "https://github.com/Taiizor/Sucrose",
    "description": "Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.",
    "language": "C#",
-   "stars": 1631,
+   "stars": 1632,
    "topics": [
     "desktop",
     "desktop-wallpaper",
@@ -53059,7 +53296,7 @@
    "url": "https://github.com/andyhuo520/MacCheck",
    "description": "MacCheck 验机宝：本地 Mac 硬件检测、交互验机与 PDF/PNG 报告导出工具",
    "language": "Swift",
-   "stars": 942,
+   "stars": 943,
    "topics": [
     "hardware-diagnostics",
     "mac-check",
@@ -53313,6 +53550,62 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
+   "note": ""
+  },
+  {
+   "full_name": "1337isnot1337/DOPPLERGEIST",
+   "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
+   "description": "用历史 ADS-B 接收机航迹与多普勒音频反推飞机位置的射频定位工具，输出可回放的定位结果",
+   "language": "",
+   "stars": 808,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "待归类",
+   "applicable": "",
+   "note": ""
+  },
+  {
+   "full_name": "mjshiggins/dopplertrack",
+   "url": "https://github.com/mjshiggins/dopplertrack",
+   "description": "从室外录音里螺旋桨飞机的多普勒曲线做声学定位，并用 ADS-B 接收机航迹校验真值",
+   "language": "",
+   "stars": 298,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "待归类",
+   "applicable": "",
+   "note": ""
+  },
+  {
+   "full_name": "HetaoLu-Creater/uwb-localisation",
+   "url": "https://github.com/HetaoLu-Creater/uwb-localisation",
+   "description": "桌面小型机器人的实时 UWB 定位：三锚点一标签测距，Python 上位机做浏览器可视化与回放",
+   "language": "",
+   "stars": 102,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "待归类",
+   "applicable": "",
+   "note": ""
+  },
+  {
+   "full_name": "vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
+   "url": "https://github.com/vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
+   "description": "交叉悬臂结构的 DIY 3D 打印机整机方案，含机械结构与运动控制固件",
+   "language": "",
+   "stars": 26,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "待归类",
+   "applicable": "",
    "note": ""
   }
  ]

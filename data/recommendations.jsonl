@@ -2316,3 +2316,23 @@
 {"url": "https://github.com/home-controls/zigbee-sniffer", "stars": 10, "desc": "用 ESP32 做 Zigbee 嗅探排障：固件 + Home Assistant 插件，抓无线报文定位掉线", "date": "2026-11-30"}
 {"url": "https://github.com/BekiryY/fire_core_nano", "stars": 10, "desc": "6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链", "date": "2026-11-30"}
 {"url": "https://github.com/rolandinhobr/tela-eink-tocando-agora", "stars": 10, "desc": "树莓派 Zero 2 W + 墨水屏的「正在播放」显示：听黑胶/CD 时在电子纸上显示封面", "date": "2026-11-30"}
+{"url": "https://github.com/1337isnot1337/DOPPLERGEIST", "stars": 808, "desc": "用历史 ADS-B 接收机航迹与多普勒音频反推飞机位置的射频定位工具，输出可回放的定位结果", "date": "2026-12-01"}
+{"url": "https://github.com/mjshiggins/dopplertrack", "stars": 298, "desc": "从室外录音里螺旋桨飞机的多普勒曲线做声学定位，并用 ADS-B 接收机航迹校验真值", "date": "2026-12-01"}
+{"url": "https://github.com/HetaoLu-Creater/uwb-localisation", "stars": 102, "desc": "桌面小型机器人的实时 UWB 定位：三锚点一标签测距，Python 上位机做浏览器可视化与回放", "date": "2026-12-01"}
+{"url": "https://github.com/SackOfHacks/ICS-PCAP-Challenges", "stars": 80, "desc": "261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议", "date": "2026-12-01"}
+{"url": "https://github.com/Open-Power-Electronics/OpenPE", "stars": 50, "desc": "面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程", "date": "2026-12-01"}
+{"url": "https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach", "stars": 49, "desc": "用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计", "date": "2026-12-01"}
+{"url": "https://github.com/Yeq6X/stackchan-strider", "stars": 41, "desc": "给 M5Stack StackChan 桌宠做的 3D 打印四足底座，由头部 yaw 舵机（servo）驱动的机器人行走机构", "date": "2026-12-01"}
+{"url": "https://github.com/Slimohan/VRTX", "stars": 34, "desc": "3D 打印机的多工具换头管理套件，基于 klipper-toolchanger，含坞位、偏移与设置迁移", "date": "2026-12-01"}
+{"url": "https://github.com/kily-smith/go2-motor-sdk", "stars": 33, "desc": "宇树 Go2 拆机电机独立 RS-485 控制 SDK，提供 Python、C++ 与 STM32 例程", "date": "2026-12-01"}
+{"url": "https://github.com/djvalic/kiln-os", "stars": 29, "desc": "FlashForge Adventurer 5X 的开源固件：主线 Klipper + Fluidd + 触摸屏，带恢复系统", "date": "2026-12-01"}
+{"url": "https://github.com/kodediy/kode-emu", "stars": 27, "desc": "Kode Dot 开发板的 ESP32 仿真器，基于 esp-emu 与 ESP-IDF，没有硬件也能跑应用", "date": "2026-12-01"}
+{"url": "https://github.com/vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer", "stars": 26, "desc": "交叉悬臂结构的 DIY 3D 打印机整机方案，含机械结构与运动控制固件", "date": "2026-12-01"}
+{"url": "https://github.com/tteimour/gimbal-for-fun", "stars": 26, "desc": "≤3 kg 小型无人机的双轴 EO/IR 稳定云台设计与仿真：动力学、稳定控制、可见光与长波红外渲染、跟踪估计", "date": "2026-12-01"}
+{"url": "https://github.com/erikb-lab/stadiacast-esp32", "stars": 25, "desc": "Seeed XIAO ESP32-S3 做的 Stadia 手柄无线适配器固件：SoftAP + DTLS/SRTP + 48 kHz Opus 音频走 USB-C", "date": "2026-12-01"}
+{"url": "https://github.com/FrankRamm/accel_homing", "stars": 23, "desc": "把加速度计传感器当 X/Y 碰撞限位，给 Klipper / Kalico 做回零的实验性插件", "date": "2026-12-01"}
+{"url": "https://github.com/lauden-io/PanelOS", "stars": 22, "desc": "智能家居墙面面板的开源嵌入式 Linux 固件，Buildroot 构建、自带界面直连 Home Assistant", "date": "2026-12-01"}
+{"url": "https://github.com/HalfBilt/t2can-waveshare-2ch", "stars": 21, "desc": "Waveshare ESP32-S3-CAN-2CH 双路 CAN 总线固件：0x331 免重启、OTA 回滚、浏览器刷写", "date": "2026-12-01"}
+{"url": "https://github.com/tjaworski997/whisli-sense", "stars": 20, "desc": "ESP32 存在传感器：毫米波雷达能感知静坐者的呼吸，另测温湿度与光照，网页配置", "date": "2026-12-01"}
+{"url": "https://github.com/whitedeerpro-arch/serdes_sky130", "stars": 18, "desc": "SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图", "date": "2026-12-01"}
+{"url": "https://github.com/NickStallman/Rewired-S", "stars": 18, "desc": "Sungrow WiNet-S 采集棒的 ESP32 / ESPHome 固件，经 Modbus 本地接入 Home Assistant", "date": "2026-12-01"}
