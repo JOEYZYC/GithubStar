@@ -1,6 +1,6 @@
 # 硬件设计与 EDA
 
-> 共 327 个项目 · 数据更新时间 2026-12-01 · [返回总览](../README.md)
+> 共 329 个项目 · 数据更新时间 2026-12-01 · [返回总览](../README.md)
 
 ---
 
@@ -12,7 +12,7 @@ Official source code of FreeCAD, a free and opensource multiplatform 3D parametr
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,315 · Rust · ⭐ 已 star`
+`★19,316 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -1569,13 +1569,6 @@ Olimex 官方 KiCad 元件符号与封装库，含其开发板常用器件与连
 
 ---
 
-#### [SackOfHacks/ICS-PCAP-Challenges](https://github.com/SackOfHacks/ICS-PCAP-Challenges)
-`★80 · 🔥 热点推荐`
-261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议
-> 收录日期：2026-12-01
-
----
-
 #### [T76-org/drpd](https://github.com/T76-org/drpd)
 `★76 · ⭐🔥 已 star + 热点推荐`
 开源 USB-PD 分析仪兼可编程 sink：解码 PD 报文、实测 VBUS 电压电流，支持 PD 3.2 EPR/PPS
@@ -1718,6 +1711,14 @@ Alientek DM40 万用表/示波器/信号发生器的开源固件与仪器工具�
 
 ---
 
+#### [Open-Power-Electronics/OpenPE](https://github.com/Open-Power-Electronics/OpenPE)
+`★50 · ⭐🔥 已 star + 热点推荐`
+面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程
+> 热点推荐于 2026-12-01
+> 收录日期：2026-12-01
+
+---
+
 #### [drewsum/KiPI](https://github.com/drewsum/KiPI)
 `★50 · ⭐🔥 已 star + 热点推荐`
 开源电源完整性（PI）分析工具：配合 KiCad 检查板级供电网络，硬件设计验证环节
@@ -1731,6 +1732,14 @@ Alientek DM40 万用表/示波器/信号发生器的开源固件与仪器工具�
 把你的 KiCad PCB 变成一段 12 秒影片，展示真实铜箔走线与元件布局
 > 热点推荐于 2026-11-14
 > 收录日期：2026-11-14
+
+---
+
+#### [reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach](https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach)
+`★49 · ⭐🔥 已 star + 热点推荐`
+用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计
+> 热点推荐于 2026-12-01
+> 收录日期：2026-12-01
 
 ---
 
@@ -2162,6 +2171,14 @@ ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波�
 100MSPS 高速 ADC 采样板：硬件电路设计 + FPGA 固件 + 开源性能测试脚本（本科创新项目）
 > 热点推荐于 2026-10-13
 > 收录日期：2026-10-13
+
+---
+
+#### [whitedeerpro-arch/serdes_sky130](https://github.com/whitedeerpro-arch/serdes_sky130)
+`★18 · ⭐🔥 已 star + 热点推荐`
+SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图
+> 热点推荐于 2026-12-01
+> 收录日期：2026-12-01
 
 ---
 

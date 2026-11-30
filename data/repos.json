@@ -27,7 +27,7 @@
    "url": "https://github.com/ArduPilot/ardupilot",
    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
    "language": "C++",
-   "stars": 16462,
+   "stars": 16463,
    "topics": [
     "arducopter",
     "ardupilot",
@@ -5325,7 +5325,14 @@
    "added_at": "2026-12-01",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "snstac/dronecot",
@@ -5911,7 +5918,14 @@
    "added_at": "2026-12-01",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "chadaewoon/virtual-fpv-flight-connector",
@@ -10082,20 +10096,6 @@
    ]
   },
   {
-   "full_name": "Open-Power-Electronics/OpenPE",
-   "url": "https://github.com/Open-Power-Electronics/OpenPE",
-   "description": "面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程",
-   "language": "",
-   "stars": 50,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "电磁仿真与超表面",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "AMReX-Microelectronics/artemis",
    "url": "https://github.com/AMReX-Microelectronics/artemis",
    "description": "ARTEMIS 时域电动力学求解器，用自适应网格（AMR）耦合 Maxwell 方程与半导体漂移扩散",
@@ -11151,20 +11151,6 @@
    "hot_dates": [
     "2026-10-09"
    ]
-  },
-  {
-   "full_name": "kodediy/kode-emu",
-   "url": "https://github.com/kodediy/kode-emu",
-   "description": "Kode Dot 开发板的 ESP32 仿真器，基于 esp-emu 与 ESP-IDF，没有硬件也能跑应用",
-   "language": "",
-   "stars": 27,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "电磁仿真与超表面",
-   "applicable": "",
-   "note": ""
   },
   {
    "full_name": "tinsever/m5-adv-emf-meter",
@@ -26279,7 +26265,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "lalitshankarch/rvcore",
@@ -26440,7 +26433,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "WangTingMan/Bluethread",
@@ -27000,7 +27000,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "Gao-Den/rkos",
@@ -27084,6 +27091,27 @@
    ],
    "hot_dates": [
     "2026-11-20"
+   ]
+  },
+  {
+   "full_name": "kodediy/kode-emu",
+   "url": "https://github.com/kodediy/kode-emu",
+   "description": "Kode Dot 开发板的 ESP32 仿真器，基于 esp-emu 与 ESP-IDF，没有硬件也能跑应用",
+   "language": "",
+   "stars": 27,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -27297,6 +27325,27 @@
    ]
   },
   {
+   "full_name": "vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
+   "url": "https://github.com/vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
+   "description": "交叉悬臂结构的 DIY 3D 打印机整机方案，含机械结构与运动控制固件",
+   "language": "",
+   "stars": 26,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "full_name": "Tuth/ob12-emu",
    "url": "https://github.com/Tuth/ob12-emu",
    "description": "对 Oberheim OB-12 合成器的硬件级仿真（F2MC-16LX 单片机 + TMS57070 DSP），原厂固件可直接运行",
@@ -27447,7 +27496,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "ruvnet/rvcsi",
@@ -27839,7 +27895,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "MikeWuPing/UEFI_LVGL",
@@ -28063,7 +28126,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "Stevee87/Tactical-Radar-System-ESP32-P4",
@@ -28329,7 +28399,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "gbroeckling/esphome-devices",
@@ -28566,7 +28643,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "ArmstrongSubero/dabao-sdk",
@@ -29157,20 +29241,6 @@
    ]
   },
   {
-   "full_name": "whitedeerpro-arch/serdes_sky130",
-   "url": "https://github.com/whitedeerpro-arch/serdes_sky130",
-   "description": "SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图",
-   "language": "",
-   "stars": 18,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "嵌入式与单片机",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "NickStallman/Rewired-S",
    "url": "https://github.com/NickStallman/Rewired-S",
    "description": "Sungrow WiNet-S 采集棒的 ESP32 / ESPHome 固件，经 Modbus 本地接入 Home Assistant",
@@ -29182,7 +29252,14 @@
    "added_at": "2026-12-01",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "alexex1993/mcu-skills",
@@ -33300,7 +33377,7 @@
    "url": "https://github.com/tangency-labs/solidcraft",
    "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
    "language": "Rust",
-   "stars": 19315,
+   "stars": 19316,
    "topics": [
     "3d-modeling",
     "brep",
@@ -37451,20 +37528,6 @@
    ]
   },
   {
-   "full_name": "SackOfHacks/ICS-PCAP-Challenges",
-   "url": "https://github.com/SackOfHacks/ICS-PCAP-Challenges",
-   "description": "261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议",
-   "language": "",
-   "stars": 80,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "硬件设计与 EDA",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "T76-org/drpd",
    "url": "https://github.com/T76-org/drpd",
    "description": "开源 USB-PD 分析仪兼可编程 sink：解码 PD 报文、实测 VBUS 电压电流，支持 PD 3.2 EPR/PPS",
@@ -37841,6 +37904,27 @@
    ]
   },
   {
+   "full_name": "Open-Power-Electronics/OpenPE",
+   "url": "https://github.com/Open-Power-Electronics/OpenPE",
+   "description": "面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程",
+   "language": "",
+   "stars": 50,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "full_name": "drewsum/KiPI",
    "url": "https://github.com/drewsum/KiPI",
    "description": "开源电源完整性（PI）分析工具：配合 KiCad 检查板级供电网络，硬件设计验证环节",
@@ -37880,6 +37964,27 @@
    ],
    "hot_dates": [
     "2026-11-14"
+   ]
+  },
+  {
+   "full_name": "reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
+   "url": "https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
+   "description": "用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计",
+   "language": "",
+   "stars": 49,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -39006,6 +39111,27 @@
    ],
    "hot_dates": [
     "2026-10-13"
+   ]
+  },
+  {
+   "full_name": "whitedeerpro-arch/serdes_sky130",
+   "url": "https://github.com/whitedeerpro-arch/serdes_sky130",
+   "description": "SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图",
+   "language": "",
+   "stars": 18,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -40158,7 +40284,7 @@
    "url": "https://github.com/AprilNEA/OpenLogi",
    "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
    "language": "Rust",
-   "stars": 26380,
+   "stars": 26381,
    "topics": [
     "dpi",
     "gpui",
@@ -40935,6 +41061,27 @@
    ]
   },
   {
+   "full_name": "1337isnot1337/DOPPLERGEIST",
+   "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
+   "description": "用历史 ADS-B 接收机航迹与多普勒音频反推飞机位置的射频定位工具，输出可回放的定位结果",
+   "language": "",
+   "stars": 808,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
+  },
+  {
    "full_name": "Stefal/rtkbase",
    "url": "https://github.com/Stefal/rtkbase",
    "description": "自建 GNSS 基准站软件，Web GUI 管理并对外输出 RTCM 改正数，为 RTK 流动站提供厘米级定位",
@@ -41604,6 +41751,27 @@
    ],
    "hot_dates": [
     "2026-09-16"
+   ]
+  },
+  {
+   "full_name": "mjshiggins/dopplertrack",
+   "url": "https://github.com/mjshiggins/dopplertrack",
+   "description": "从室外录音里螺旋桨飞机的多普勒曲线做声学定位，并用 ADS-B 接收机航迹校验真值",
+   "language": "",
+   "stars": 298,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -42486,6 +42654,27 @@
    ],
    "hot_dates": [
     "2026-11-16"
+   ]
+  },
+  {
+   "full_name": "HetaoLu-Creater/uwb-localisation",
+   "url": "https://github.com/HetaoLu-Creater/uwb-localisation",
+   "description": "桌面小型机器人的实时 UWB 定位：三锚点一标签测距，Python 上位机做浏览器可视化与回放",
+   "language": "",
+   "stars": 102,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
    ]
   },
   {
@@ -46005,7 +46194,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 313655,
+   "stars": 313659,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -46056,7 +46245,7 @@
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "language": "TypeScript",
-   "stars": 289235,
+   "stars": 289236,
    "topics": [
     "ai-agents",
     "cordis",
@@ -46094,7 +46283,7 @@
    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
    "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
    "language": "",
-   "stars": 237521,
+   "stars": 237522,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46120,7 +46309,7 @@
    "url": "https://github.com/msitarzewski/agency-agents",
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
    "language": "Shell",
-   "stars": 172304,
+   "stars": 172305,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46133,7 +46322,7 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 156355,
+   "stars": 156356,
    "topics": [
     "ai-skills",
     "antigravity",
@@ -46166,7 +46355,7 @@
    "url": "https://github.com/github/spec-kit",
    "description": "💫 Toolkit to help you get started with SDD or any other process!",
    "language": "Python",
-   "stars": 153136,
+   "stars": 153137,
    "topics": [
     "ai",
     "copilot",
@@ -46218,7 +46407,7 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 147240,
+   "stars": 147245,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -46616,7 +46805,7 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 75413,
+   "stars": 75416,
    "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -46764,7 +46953,7 @@
    "url": "https://github.com/tldraw/tldraw",
    "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
    "language": "TypeScript",
-   "stars": 51676,
+   "stars": 51677,
    "topics": [
     "canvas",
     "collaboration",
@@ -46876,7 +47065,7 @@
    "url": "https://github.com/lightpanda-io/browser",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "language": "Zig",
-   "stars": 42783,
+   "stars": 42784,
    "topics": [
     "browser",
     "browser-automation",
@@ -49807,7 +49996,7 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "language": "Python",
-   "stars": 155428,
+   "stars": 155430,
    "topics": [
     "ai-agents",
     "antigravity",
@@ -49841,7 +50030,7 @@
    "url": "https://github.com/Egonex-AI/Understand-Anything",
    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
    "language": "TypeScript",
-   "stars": 95010,
+   "stars": 95011,
    "topics": [
     "antigravity-skills",
     "business-knowledge",
@@ -49872,7 +50061,7 @@
    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
    "language": "Python",
-   "stars": 81266,
+   "stars": 81267,
    "topics": [
     "agents",
     "ai",
@@ -50385,20 +50574,6 @@
    "note": ""
   },
   {
-   "full_name": "reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
-   "url": "https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
-   "description": "用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计",
-   "language": "",
-   "stars": 49,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "知识管理与笔记",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "miaoziguan/obsidian-chinese-plugin-market",
    "url": "https://github.com/miaoziguan/obsidian-chinese-plugin-market",
    "description": "面向中文用户的 Obsidian 社区插件搜索工具：输入关键词即可检索并展示翻译后的插件卡片，支持 AI 语义 / 名称 / 作者搜索。",
@@ -50582,7 +50757,7 @@
    "url": "https://github.com/jingyaogong/minimind",
    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
    "language": "Python",
-   "stars": 73653,
+   "stars": 73656,
    "topics": [
     "artificial-intelligence",
     "large-language-model"
@@ -52655,7 +52830,7 @@
    "url": "https://github.com/521xueweihan/HelloGitHub",
    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
    "language": "Python",
-   "stars": 192172,
+   "stars": 192174,
    "topics": [
     "awesome",
     "github",
@@ -52721,7 +52896,7 @@
    "url": "https://github.com/hmjz100/LinkSwift",
    "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
    "language": "JavaScript",
-   "stars": 41889,
+   "stars": 41890,
    "topics": [
     "123pan",
     "aliyun-drive",
@@ -53062,7 +53237,7 @@
    "url": "https://github.com/garinasset/leak-check",
    "description": "厘查 API © 嘉林数据",
    "language": "Python",
-   "stars": 7368,
+   "stars": 7370,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -53154,7 +53329,7 @@
    "url": "https://github.com/hafrey1/LunaTV-config",
    "description": "MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！",
    "language": "JavaScript",
-   "stars": 4640,
+   "stars": 4641,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -53322,6 +53497,27 @@
    "added_at": "2026-09-29",
    "category": "开发工具与系统资源",
    "note": ""
+  },
+  {
+   "full_name": "SackOfHacks/ICS-PCAP-Challenges",
+   "url": "https://github.com/SackOfHacks/ICS-PCAP-Challenges",
+   "description": "261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议",
+   "language": "",
+   "stars": 80,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-01",
+   "category": "开发工具与系统资源",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-01"
+   ]
   },
   {
    "full_name": "rerun-io/examples-monorepo",
@@ -53550,62 +53746,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "1337isnot1337/DOPPLERGEIST",
-   "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
-   "description": "用历史 ADS-B 接收机航迹与多普勒音频反推飞机位置的射频定位工具，输出可回放的定位结果",
-   "language": "",
-   "stars": 808,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "mjshiggins/dopplertrack",
-   "url": "https://github.com/mjshiggins/dopplertrack",
-   "description": "从室外录音里螺旋桨飞机的多普勒曲线做声学定位，并用 ADS-B 接收机航迹校验真值",
-   "language": "",
-   "stars": 298,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "HetaoLu-Creater/uwb-localisation",
-   "url": "https://github.com/HetaoLu-Creater/uwb-localisation",
-   "description": "桌面小型机器人的实时 UWB 定位：三锚点一标签测距，Python 上位机做浏览器可视化与回放",
-   "language": "",
-   "stars": 102,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
-   "url": "https://github.com/vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
-   "description": "交叉悬臂结构的 DIY 3D 打印机整机方案，含机械结构与运动控制固件",
-   "language": "",
-   "stars": 26,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-01",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]

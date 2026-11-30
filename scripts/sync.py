@@ -1265,6 +1265,25 @@ OVERRIDES: dict[str, str] = {
     "rolandinhobr/tela-eink-tocando-agora": "嵌入式与单片机",
     # 无线通信与感知（Nokia FastMile 5G CPE 的频段锁定与射频参数读写）
     "dc-voltage/airtel-nokia-311nk": "无线通信与感知",
+    # ---- 2026-12-01：本轮 20 条，预判/修正 9 条 ----
+    # 无线通信与感知（ADS-B 航迹 + 多普勒音频做飞机被动定位，射频反问题口径）
+    "1337isnot1337/DOPPLERGEIST": "无线通信与感知",
+    # 无线通信与感知（螺旋桨叶片通过频率的多普勒声学定位，同上口径）
+    "mjshiggins/dopplertrack": "无线通信与感知",
+    # 无线通信与感知（UWB 锚点测距 + 平面定位，无线定位口径）
+    "HetaoLu-Creater/uwb-localisation": "无线通信与感知",
+    # 嵌入式与单片机（交叉悬臂 DIY 3D 打印机整机，打印机口径同 kiln-os）
+    "vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer": "嵌入式与单片机",
+    # 硬件设计与 EDA（电力电子工作台：拓扑设计 + 仿真，被「仿真」误抓进电磁）
+    "Open-Power-Electronics/OpenPE": "硬件设计与 EDA",
+    # 嵌入式与单片机（ESP32 开发板仿真器，被「仿真」误抓进电磁仿真与超表面）
+    "kodediy/kode-emu": "嵌入式与单片机",
+    # 硬件设计与 EDA（教材体系结构的 SystemVerilog/VHDL 实现，被误判为知识管理）
+    "reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach": "硬件设计与 EDA",
+    # 硬件设计与 EDA（SKY130A 上的 SerDes 物理设计，与 fire_core_nano 同口径）
+    "whitedeerpro-arch/serdes_sky130": "硬件设计与 EDA",
+    # 开发工具与系统资源（ICS/OT/SCADA 网络取证 PCAP 练习集，不是硬件设计）
+    "SackOfHacks/ICS-PCAP-Challenges": "开发工具与系统资源",
 }
 
 UNCLASSIFIED = "待归类"
