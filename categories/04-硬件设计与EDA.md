@@ -1,6 +1,6 @@
 # 硬件设计与 EDA
 
-> 共 331 个项目 · 数据更新时间 2026-12-02 · [返回总览](../README.md)
+> 共 333 个项目 · 数据更新时间 2026-12-02 · [返回总览](../README.md)
 
 ---
 
@@ -1911,8 +1911,17 @@ Claude Code/Codex 配合 KiCad 10 设计 PCB 并交 JLCPCB 打样的工作流，
 ---
 
 #### [vjg28/diy-reachy-mini](https://github.com/vjg28/diy-reachy-mini)
-`★33 · 🔥 热点推荐`
+`★33 · ⭐🔥 已 star + 热点推荐`
 用通用零件 DIY Reachy Mini 桌面机器人（约 93 美元），无需定制 PCB，舵机 servo 装配与结构全开源
+> 热点推荐于 2026-12-02
+> 收录日期：2026-12-02
+
+---
+
+#### [neat-symposium/neat-open-hardware-challenge](https://github.com/neat-symposium/neat-open-hardware-challenge)
+`★33 · ⭐🔥 已 star + 热点推荐`
+sky130 工艺上 10µW 以内的实时脑电信号解码器：开源 ASIC 芯片设计挑战，含 RTL 与流片参考流程
+> 热点推荐于 2026-12-02
 > 收录日期：2026-12-02
 
 ---
@@ -2453,6 +2462,14 @@ M-VAVE FM-1 的 microSD 扩展小板：不对琴体做焊接的插接方案（CC
 
 ---
 
+#### [nand2mario/z86_pc](https://github.com/nand2mario/z86_pc)
+`★13 · ⭐🔥 已 star + 热点推荐`
+在 FPGA 上实现的 PC，性能达 Pentium Pro 级别，Verilog 源码全开放，可综合到开发板
+> 热点推荐于 2026-12-02
+> 收录日期：2026-12-02
+
+---
+
 #### [serjster/neowon](https://github.com/serjster/neowon)
 `★12 · ⭐🔥 已 star + 热点推荐`
 用 Rust + Bevy 为 OWON VDS1022 写的示波器级上位机应用
@@ -2582,8 +2599,9 @@ KiCad 上约束驱动的 AI 原理图/PCB 工作流，覆盖 RF 与电源设计�
 ---
 
 #### [Tomosawa/MYNOVA-RFC-V2](https://github.com/Tomosawa/MYNOVA-RFC-V2)
-`★10 · 🔥 热点推荐`
+`★10 · ⭐🔥 已 star + 热点推荐`
 开源手持射频硬件：分析、复制与发射 RF 信号，含固件与原理图，业余无线电与遥控器研究用
+> 热点推荐于 2026-12-02
 > 收录日期：2026-12-02
 
 ---

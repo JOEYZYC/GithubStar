@@ -4752,7 +4752,14 @@
    "added_at": "2026-12-02",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "JackJu-HIT/OctoPlanner3D-ROS2",
@@ -5478,7 +5485,14 @@
    "added_at": "2026-12-02",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "LGQWakkk/Quadrotor-F405",
@@ -5841,7 +5855,14 @@
    "added_at": "2026-12-02",
    "category": "飞控与无人机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "dbloemhard/ESP32_Transmitter_for_ELRS",
@@ -12696,7 +12717,14 @@
    "added_at": "2026-12-02",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "hongwei1-c/RF-AIagent",
@@ -24959,7 +24987,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "php-baremetal/php-esp32",
@@ -28490,7 +28525,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "gbroeckling/esphome-devices",
@@ -29357,7 +29399,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "alexex1993/mcu-skills",
@@ -29727,7 +29776,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "DangLamTung/ESP32_OSM_NAV",
@@ -31770,7 +31826,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "EIC-UESTC/aCoral",
@@ -33096,7 +33159,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "sozden/QMXPan",
@@ -33110,7 +33180,14 @@
    "added_at": "2026-12-02",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "hqy123-git/rk3568-lvgl-project",
@@ -38586,7 +38663,35 @@
    "added_at": "2026-12-02",
    "category": "硬件设计与 EDA",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
+  },
+  {
+   "full_name": "neat-symposium/neat-open-hardware-challenge",
+   "url": "https://github.com/neat-symposium/neat-open-hardware-challenge",
+   "description": "sky130 工艺上 10µW 以内的实时脑电信号解码器：开源 ASIC 芯片设计挑战，含 RTL 与流片参考流程",
+   "language": "",
+   "stars": 33,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-02",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "RoboJackets/robocup-pcb",
@@ -39996,6 +40101,27 @@
    ]
   },
   {
+   "full_name": "nand2mario/z86_pc",
+   "url": "https://github.com/nand2mario/z86_pc",
+   "description": "在 FPGA 上实现的 PC，性能达 Pentium Pro 级别，Verilog 源码全开放，可综合到开发板",
+   "language": "",
+   "stars": 13,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-02",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
+  },
+  {
    "full_name": "serjster/neowon",
    "url": "https://github.com/serjster/neowon",
    "description": "用 Rust + Bevy 为 OWON VDS1022 写的示波器级上位机应用",
@@ -40343,7 +40469,14 @@
    "added_at": "2026-12-02",
    "category": "硬件设计与 EDA",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "uchan-nos/prepare-ai-review-for-kicad",
@@ -44724,7 +44857,14 @@
    "added_at": "2026-12-02",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "ruvnet/wifi-veil",
@@ -44906,7 +45046,14 @@
    "added_at": "2026-12-02",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "DandongExpress/PPPR",
@@ -45676,7 +45823,14 @@
    "added_at": "2026-12-02",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "sq6emm/icom-custom-firmware",
@@ -45921,7 +46075,14 @@
    "added_at": "2026-12-02",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "tientruongminh/rf-worldpose",
@@ -46411,7 +46572,7 @@
    "url": "https://github.com/openclaw/openclaw",
    "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
    "language": "TypeScript",
-   "stars": 395529,
+   "stars": 395530,
    "topics": [
     "ai",
     "assistant",
@@ -46432,7 +46593,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 314522,
+   "stars": 314525,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -46547,7 +46708,7 @@
    "url": "https://github.com/msitarzewski/agency-agents",
    "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
    "language": "Shell",
-   "stars": 172562,
+   "stars": 172565,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -46560,7 +46721,7 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 156939,
+   "stars": 156942,
    "topics": [
     "ai-skills",
     "antigravity",
@@ -46740,7 +46901,7 @@
    "url": "https://github.com/pbakaus/impeccable",
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "language": "Rust",
-   "stars": 120295,
+   "stars": 120297,
    "topics": [
     "agent-skills",
     "ai",
@@ -47132,7 +47293,7 @@
    "url": "https://github.com/code-yeongyu/oh-my-openagent",
    "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
    "language": "TypeScript",
-   "stars": 71255,
+   "stars": 71256,
    "topics": [
     "ai",
     "ai-agents",
@@ -47202,7 +47363,7 @@
    "url": "https://github.com/Yuan1z0825/nature-skills",
    "description": "符合nature论文学术表达和科研绘图的Skill",
    "language": "Python",
-   "stars": 55755,
+   "stars": 55754,
    "topics": [
     "codex-skills",
     "nature",
@@ -47331,7 +47492,7 @@
    "url": "https://github.com/lightpanda-io/browser",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "language": "Zig",
-   "stars": 42814,
+   "stars": 42815,
    "topics": [
     "browser",
     "browser-automation",
@@ -47374,7 +47535,7 @@
    "url": "https://github.com/can1357/oh-my-pi",
    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
    "language": "TypeScript",
-   "stars": 40311,
+   "stars": 40312,
    "topics": [
     "ai-agent",
     "ai-coding-agent",
@@ -47989,7 +48150,7 @@
    "url": "https://github.com/openai/math",
    "description": "",
    "language": "Lean",
-   "stars": 18727,
+   "stars": 18728,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49338,7 +49499,7 @@
    "url": "https://github.com/HexRaysSA/ida-mcp",
    "description": "Official Hex-Rays IDA MCP Server.",
    "language": "Python",
-   "stars": 1717,
+   "stars": 1718,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -50157,7 +50318,14 @@
    "added_at": "2026-12-02",
    "category": "AI Agent 与 LLM 工具链",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-02"
+   ]
   },
   {
    "full_name": "prasetyarobert205-jpg/codex-fpga-engineering-workflow",
@@ -50396,7 +50564,7 @@
    "url": "https://github.com/eternity4719/HowToLiveBetter",
    "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
    "language": "HTML",
-   "stars": 78202,
+   "stars": 78203,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -50625,7 +50793,7 @@
    "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
    "description": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
    "language": "Python",
-   "stars": 6577,
+   "stars": 6578,
    "topics": [
     "automation",
     "claude",
@@ -53772,7 +53940,7 @@
    "url": "https://github.com/andyhuo520/MacCheck",
    "description": "MacCheck 验机宝：本地 Mac 硬件检测、交互验机与 PDF/PNG 报告导出工具",
    "language": "Swift",
-   "stars": 947,
+   "stars": 948,
    "topics": [
     "hardware-diagnostics",
     "mac-check",
@@ -54047,34 +54215,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "neat-symposium/neat-open-hardware-challenge",
-   "url": "https://github.com/neat-symposium/neat-open-hardware-challenge",
-   "description": "sky130 工艺上 10µW 以内的实时脑电信号解码器：开源 ASIC 芯片设计挑战，含 RTL 与流片参考流程",
-   "language": "",
-   "stars": 33,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-02",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "nand2mario/z86_pc",
-   "url": "https://github.com/nand2mario/z86_pc",
-   "description": "在 FPGA 上实现的 PC，性能达 Pentium Pro 级别，Verilog 源码全开放，可综合到开发板",
-   "language": "",
-   "stars": 13,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-02",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]

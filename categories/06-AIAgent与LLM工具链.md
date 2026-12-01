@@ -5,14 +5,14 @@
 ---
 
 #### [openclaw/openclaw](https://github.com/openclaw/openclaw)
-`★395,529 · TypeScript · ⭐ 已 star`
+`★395,530 · TypeScript · ⭐ 已 star`
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 > 收录日期：2026-09-13
 
 ---
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-`★314,522 · JavaScript · ⭐ 已 star`
+`★314,525 · JavaScript · ⭐ 已 star`
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 > 收录日期：2026-09-13
 
@@ -56,14 +56,14 @@ The open source coding agent.
 ---
 
 #### [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-`★172,562 · Shell · ⭐ 已 star`
+`★172,565 · Shell · ⭐ 已 star`
 A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 > 收录日期：2026-09-13
 
 ---
 
 #### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-`★156,939 · Python · ⭐ 已 star`
+`★156,942 · Python · ⭐ 已 star`
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 > 收录日期：2026-09-13
 
@@ -115,7 +115,7 @@ OpenAI 官方终端编码 agent，Rust 实现，当日涨星 172★
 ---
 
 #### [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-`★120,295 · Rust · ⭐ 已 star`
+`★120,297 · Rust · ⭐ 已 star`
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 > 收录日期：2026-09-13
 
@@ -237,7 +237,7 @@ Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 ---
 
 #### [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-`★71,255 · TypeScript · ⭐ 已 star`
+`★71,256 · TypeScript · ⭐ 已 star`
 OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 > 收录日期：2026-09-13
 
@@ -259,7 +259,7 @@ Skills for Designers and Engineers.
 ---
 
 #### [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
-`★55,755 · Python · ⭐ 已 star`
+`★55,754 · Python · ⭐ 已 star`
 符合nature论文学术表达和科研绘图的Skill
 > 收录日期：2026-09-13
 
@@ -303,7 +303,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 ---
 
 #### [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
-`★42,814 · Zig · ⭐ 已 star`
+`★42,815 · Zig · ⭐ 已 star`
 Lightpanda: the headless browser designed for AI and automation
 > 收录日期：2026-09-13
 
@@ -318,7 +318,7 @@ Lightpanda: the headless browser designed for AI and automation
 ---
 
 #### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-`★40,311 · TypeScript · ⭐ 已 star`
+`★40,312 · TypeScript · ⭐ 已 star`
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 > 收录日期：2026-09-13
 
@@ -537,7 +537,7 @@ Allen AI 的 PDF 线性化工具包，把文档转成适合 LLM 数据集与训�
 ---
 
 #### [openai/math](https://github.com/openai/math)
-`★18,727 · Lean · ⭐ 已 star`
+`★18,728 · Lean · ⭐ 已 star`
 > 收录日期：2026-10-08
 
 ---
@@ -1009,7 +1009,7 @@ Uber 开源的企业级 AI agent 安全框架，含可观测性、安全基准�
 ---
 
 #### [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp)
-`★1,717 · Python · ⭐ 已 star`
+`★1,718 · Python · ⭐ 已 star`
 Official Hex-Rays IDA MCP Server.
 > 收录日期：2026-11-01
 
@@ -1315,8 +1315,9 @@ ASIC/FPGA 设计用的 AI 技能集
 ---
 
 #### [Pneutronic/ptc-xae-mcp](https://github.com/Pneutronic/ptc-xae-mcp)
-`★21 · 🔥 热点推荐`
+`★21 · ⭐🔥 已 star + 热点推荐`
 让 Claude 通过 MCP 驱动 Beckhoff TwinCAT 3：写和编译 PLC 代码、接 EtherCAT 工业总线 I/O、读日志
+> 热点推荐于 2026-12-02
 > 收录日期：2026-12-02
 
 ---

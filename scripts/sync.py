@@ -1284,6 +1284,11 @@ OVERRIDES: dict[str, str] = {
     "whitedeerpro-arch/serdes_sky130": "硬件设计与 EDA",
     # 开发工具与系统资源（ICS/OT/SCADA 网络取证 PCAP 练习集，不是硬件设计）
     "SackOfHacks/ICS-PCAP-Challenges": "开发工具与系统资源",
+    # ---- 2026-12-02 ----
+    # 硬件设计与 EDA（sky130 上的神经解码 ASIC 设计挑战，Verilog → LibreLane → PDK，与 serdes_sky130 同口径）
+    "neat-symposium/neat-open-hardware-challenge": "硬件设计与 EDA",
+    # 硬件设计与 EDA（FPGA 上的 IA-32 PC 平台，Verilog/FPGA 整机，与 fire_core_nano 同口径）
+    "nand2mario/z86_pc": "硬件设计与 EDA",
 }
 
 UNCLASSIFIED = "待归类"
