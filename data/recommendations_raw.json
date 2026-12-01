@@ -1,102 +1,102 @@
 [
  {
-  "url": "https://github.com/1337isnot1337/DOPPLERGEIST",
-  "stars": 808,
-  "desc": "用历史 ADS-B 接收机航迹与多普勒音频反推飞机位置的射频定位工具，输出可回放的定位结果"
+  "url": "https://github.com/AndriiShramko/shramko-goggles-link",
+  "stars": 59,
+  "desc": "把 PC 画面经 USB 镜像进 DJI Goggles 3 眼镜，可在眼镜里飞任何 FPV 模拟器并带头部追踪，面向无人机飞手训练"
  },
  {
-  "url": "https://github.com/mjshiggins/dopplertrack",
-  "stars": 298,
-  "desc": "从室外录音里螺旋桨飞机的多普勒曲线做声学定位，并用 ADS-B 接收机航迹校验真值"
+  "url": "https://github.com/cyyself/esp32-euicc",
+  "stars": 46,
+  "desc": "把 ESP32 单片机变成一张 eSIM（SGP.26）：用固件实现 eUICC 卡，可被手机与蜂窝模组读取"
  },
  {
-  "url": "https://github.com/HetaoLu-Creater/uwb-localisation",
-  "stars": 102,
-  "desc": "桌面小型机器人的实时 UWB 定位：三锚点一标签测距，Python 上位机做浏览器可视化与回放"
+  "url": "https://github.com/hku-mars/DALIO",
+  "stars": 38,
+  "desc": "退化感知的高效 LiDAR-惯性里程计，自适应多分辨率建图，面向机器人 SLAM 与无人机定位"
  },
  {
-  "url": "https://github.com/SackOfHacks/ICS-PCAP-Challenges",
-  "stars": 80,
-  "desc": "261 个 ICS/OT/SCADA 网络取证练习，基于公开 PCAP 数据集，覆盖 Modbus 等工业总线协议"
- },
- {
-  "url": "https://github.com/Open-Power-Electronics/OpenPE",
-  "stars": 50,
-  "desc": "面向电力电子工程师的 AI 原生工作台，把电源拓扑设计、仿真与文档串成一条流程"
- },
- {
-  "url": "https://github.com/reverse-distill-computer-textbooks/computer_architecture_a_quantitative_approach",
-  "stars": 49,
-  "desc": "用 SystemVerilog / VHDL 实现《计算机体系结构：量化研究方法》里的处理器与存储层次设计"
- },
- {
-  "url": "https://github.com/Yeq6X/stackchan-strider",
-  "stars": 41,
-  "desc": "给 M5Stack StackChan 桌宠做的 3D 打印四足底座，由头部 yaw 舵机（servo）驱动的机器人行走机构"
- },
- {
-  "url": "https://github.com/Slimohan/VRTX",
-  "stars": 34,
-  "desc": "3D 打印机的多工具换头管理套件，基于 klipper-toolchanger，含坞位、偏移与设置迁移"
- },
- {
-  "url": "https://github.com/kily-smith/go2-motor-sdk",
+  "url": "https://github.com/vjg28/diy-reachy-mini",
   "stars": 33,
-  "desc": "宇树 Go2 拆机电机独立 RS-485 控制 SDK，提供 Python、C++ 与 STM32 例程"
+  "desc": "用通用零件 DIY Reachy Mini 桌面机器人（约 93 美元），无需定制 PCB，舵机 servo 装配与结构全开源"
  },
  {
-  "url": "https://github.com/djvalic/kiln-os",
-  "stars": 29,
-  "desc": "FlashForge Adventurer 5X 的开源固件：主线 Klipper + Fluidd + 触摸屏，带恢复系统"
+  "url": "https://github.com/neat-symposium/neat-open-hardware-challenge",
+  "stars": 33,
+  "desc": "sky130 工艺上 10µW 以内的实时脑电信号解码器：开源 ASIC 芯片设计挑战，含 RTL 与流片参考流程"
  },
  {
-  "url": "https://github.com/kodediy/kode-emu",
+  "url": "https://github.com/hku-mars/FAST-LIVO-RS",
+  "stars": 28,
+  "desc": "卷帘快门感知的 LiDAR-惯性-视觉里程计，面向机器人 SLAM 与无人机快速运动场景定位"
+ },
+ {
+  "url": "https://github.com/smlight-tech/zerostack",
   "stars": 27,
-  "desc": "Kode Dot 开发板的 ESP32 仿真器，基于 esp-emu 与 ESP-IDF，没有硬件也能跑应用"
+  "desc": "SMLIGHT Zigbee 协调器与路由器文档、IEEE 802.15.4 芯片勘误笔记，以及 Z2M/ZHA 日志分析工具"
  },
  {
-  "url": "https://github.com/vilmantasbaranauskas/n3d-crossed-cantilever-3d-printer",
-  "stars": 26,
-  "desc": "交叉悬臂结构的 DIY 3D 打印机整机方案，含机械结构与运动控制固件"
- },
- {
-  "url": "https://github.com/tteimour/gimbal-for-fun",
-  "stars": 26,
-  "desc": "≤3 kg 小型无人机的双轴 EO/IR 稳定云台设计与仿真：动力学、稳定控制、可见光与长波红外渲染、跟踪估计"
- },
- {
-  "url": "https://github.com/erikb-lab/stadiacast-esp32",
-  "stars": 25,
-  "desc": "Seeed XIAO ESP32-S3 做的 Stadia 手柄无线适配器固件：SoftAP + DTLS/SRTP + 48 kHz Opus 音频走 USB-C"
- },
- {
-  "url": "https://github.com/FrankRamm/accel_homing",
+  "url": "https://github.com/anascs12/spyguard",
   "stars": 23,
-  "desc": "把加速度计传感器当 X/Y 碰撞限位，给 Klipper / Kalico 做回零的实验性插件"
+  "desc": "排查酒店与民宿里的隐藏摄像头和追踪器：Android 应用加笔记本扫描，走 WiFi、蓝牙与射频信号"
  },
  {
-  "url": "https://github.com/lauden-io/PanelOS",
-  "stars": 22,
-  "desc": "智能家居墙面面板的开源嵌入式 Linux 固件，Buildroot 构建、自带界面直连 Home Assistant"
- },
- {
-  "url": "https://github.com/HalfBilt/t2can-waveshare-2ch",
+  "url": "https://github.com/Pneutronic/ptc-xae-mcp",
   "stars": 21,
-  "desc": "Waveshare ESP32-S3-CAN-2CH 双路 CAN 总线固件：0x331 免重启、OTA 回滚、浏览器刷写"
+  "desc": "让 Claude 通过 MCP 驱动 Beckhoff TwinCAT 3：写和编译 PLC 代码、接 EtherCAT 工业总线 I/O、读日志"
  },
  {
-  "url": "https://github.com/tjaworski997/whisli-sense",
-  "stars": 20,
-  "desc": "ESP32 存在传感器：毫米波雷达能感知静坐者的呼吸，另测温湿度与光照，网页配置"
+  "url": "https://github.com/joakimeriksson/sbc-emu",
+  "stars": 21,
+  "desc": "纯 Rust 写的单板计算机模拟器，可跑树莓派 4、Orange Pi、Tinker Board 与 RISC-V 开发板的原厂系统，连 GPU 都模拟"
  },
  {
-  "url": "https://github.com/whitedeerpro-arch/serdes_sky130",
+  "url": "https://github.com/xuanzhi194/REPPO_OPEN",
   "stars": 18,
-  "desc": "SKY130A 上的开源 4/5 Gb/s NRZ SerDes 芯片设计，用 ngspice/Magic/KLayout/OpenROAD/Yosys 收敛到可流片版图"
+  "desc": "purazone REPPO R2 项目开源：ESP32-S3 固件、LVGL 界面与完整硬件原理图，一份可抄的整机电路"
  },
  {
-  "url": "https://github.com/NickStallman/Rewired-S",
-  "stars": 18,
-  "desc": "Sungrow WiNet-S 采集棒的 ESP32 / ESPHome 固件，经 Modbus 本地接入 Home Assistant"
+  "url": "https://github.com/tankey33/ESP32-C5-display-epd-3.7inch-480x720",
+  "stars": 17,
+  "desc": "ESP32-C5 六色墨水屏社区固件：离线日历、天气缓存、SD 相册、待办与行程，3.7 寸 480x720 面板"
+ },
+ {
+  "url": "https://github.com/ethz-asl/COIN-BIEVR",
+  "stars": 14,
+  "desc": "面向 LiDAR-IMU 里程计的 3D 强度建图，提升退化环境下的鲁棒性，来自 ETH ASL 机器人 SLAM 组"
+ },
+ {
+  "url": "https://github.com/nand2mario/z86_pc",
+  "stars": 13,
+  "desc": "在 FPGA 上实现的 PC，性能达 Pentium Pro 级别，Verilog 源码全开放，可综合到开发板"
+ },
+ {
+  "url": "https://github.com/iDifferent-studio/micro_lio",
+  "stars": 12,
+  "desc": "紧凑型 LiDAR-IMU 组合传感器模组：硬件设计与固件，服务于 LIO 里程计与机器人定位"
+ },
+ {
+  "url": "https://github.com/TruElysia02/epd-fast",
+  "stars": 12,
+  "desc": "在 XIAO ESP32-C6 与 2.9 寸 T94 墨水屏上做逐像素快速刷新实验，附可复现的测量数据与固件"
+ },
+ {
+  "url": "https://github.com/yes999zc/esp32-voice-entry",
+  "stars": 10,
+  "desc": "ESP32-S3 桌面语音终端：唤醒词、流式 ASR/LLM/TTS、打断、摄像头视觉与 MCP 设备工具"
+ },
+ {
+  "url": "https://github.com/Tomosawa/MYNOVA-RFC-V2",
+  "stars": 10,
+  "desc": "开源手持射频硬件：分析、复制与发射 RF 信号，含固件与原理图，业余无线电与遥控器研究用"
+ },
+ {
+  "url": "https://github.com/sozden/QMXPan",
+  "stars": 10,
+  "desc": "给 QRP Labs QMX/QMX+ 做的低成本频谱扩展板，跑在 Waveshare ESP32-S3 触摸屏上（Rust + ESP-IDF），业余无线电"
+ },
+ {
+  "url": "https://github.com/circuitlab-app/circuitlab",
+  "stars": 10,
+  "desc": "开源 3D 电子电路仿真器：支持 Arduino、ESP32、树莓派，搭好电路即可实时仿真运行"
  }
 ]

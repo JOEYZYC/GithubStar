@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 329 个项目 · 数据更新时间 2026-12-01 · [返回总览](../README.md)
+> 共 331 个项目 · 数据更新时间 2026-12-02 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★35,908 · C++ · ⭐ 已 star`
+`★35,950 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,316 · Rust · ⭐ 已 star`
+`★19,481 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,354 · Rust · ⭐ 已 star`
+`★4,375 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,545 · Python · ⭐ 已 star`
+`★3,561 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,228 · C++ · ⭐ 已 star`
+`★3,232 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -311,7 +311,7 @@ CHIPS Alliance 的 SystemVerilog 工具套件，含解析器、Linter、格式�
 ---
 
 #### [Bastardkb/Charybdis](https://github.com/Bastardkb/Charybdis)
-`★1,877 · ⭐ 已 star`
+`★1,878 · ⭐ 已 star`
 > 收录日期：2026-10-28
 
 ---
@@ -413,7 +413,7 @@ AI coding agent skills for KiCad electronics design. Works with Claude Code and 
 ---
 
 #### [GEIGEIGEIST/KLOR](https://github.com/GEIGEIGEIST/KLOR)
-`★1,213 · ⭐ 已 star`
+`★1,214 · ⭐ 已 star`
 KLOR is 36-42 keys column-staggered split keyboard. It supports a per key RGB matrix, encoders, OLED displays, haptic feedback, audio, a Pixart Paw3204 trackball and four different layouts, through brake off parts.
 > 收录日期：2026-10-28
 
@@ -762,6 +762,13 @@ Rust 写的 VHDL 语言服务器与分析库，提供跳转、补全与 lint
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★495 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [diodeinc/pcb](https://github.com/diodeinc/pcb)
 `★473 · ⭐🔥 已 star + 热点推荐`
 Diode 公司的 PCB 设计与制造工具链，提供版图、BOM 与打样流程的代码化支持
@@ -787,7 +794,7 @@ KiCad 自动布线工具集，Python + Rust 实现
 ---
 
 #### [BackplaneWorks/kistack](https://github.com/BackplaneWorks/kistack)
-`★434 · Python · ⭐ 已 star`
+`★435 · Python · ⭐ 已 star`
 KiStack is a HUMAN WRITTEN bunch of skills for KiCad
 > 收录日期：2026-10-27
 
@@ -889,13 +896,6 @@ Topdon TC001 热像仪在 Linux 与树莓派上的采集软件
 
 ---
 
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★301 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
-
----
-
 #### [FPGA-Research/FABulous](https://github.com/FPGA-Research/FABulous)
 `★300 · ⭐🔥 已 star + 热点推荐`
 eFPGA 生成器与配套 CAD 工具链
@@ -912,6 +912,12 @@ eFPGA 生成器与配套 CAD 工具链
 
 ---
 
+#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
+`★296 · C++ · ⭐ 已 star`
+> 收录日期：2026-09-13
+
+---
+
 #### [jsreynaud/kicad-action-scripts](https://github.com/jsreynaud/kicad-action-scripts)
 `★294 · ⭐🔥 已 star + 热点推荐`
 一批 KiCad Python 动作脚本，自动完成常见 PCB 处理任务
@@ -925,12 +931,6 @@ eFPGA 生成器与配套 CAD 工具链
 55nm CMOS 开源工艺设计套件（PDK），含器件模型与 DRC，扩展开源流片工艺选项
 > 热点推荐于 2026-10-07
 > 收录日期：2026-10-07
-
----
-
-#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
-`★293 · C++ · ⭐ 已 star`
-> 收录日期：2026-09-13
 
 ---
 
@@ -1910,6 +1910,13 @@ Claude Code/Codex 配合 KiCad 10 设计 PCB 并交 JLCPCB 打样的工作流，
 
 ---
 
+#### [vjg28/diy-reachy-mini](https://github.com/vjg28/diy-reachy-mini)
+`★33 · 🔥 热点推荐`
+用通用零件 DIY Reachy Mini 桌面机器人（约 93 美元），无需定制 PCB，舵机 servo 装配与结构全开源
+> 收录日期：2026-12-02
+
+---
+
 #### [RoboJackets/robocup-pcb](https://github.com/RoboJackets/robocup-pcb)
 `★32 · ⭐🔥 已 star + 热点推荐`
 RoboCup 小型组足球机器人的 KiCad 电路设计文件
@@ -2571,6 +2578,13 @@ KiCad 上约束驱动的 AI 原理图/PCB 工作流，覆盖 RF 与电源设计�
 6 寄存器 RV32E 处理器核（FPGA + sky130 ASIC）与 SERV 对比，附 -mnano GCC 工具链
 > 热点推荐于 2026-11-30
 > 收录日期：2026-11-30
+
+---
+
+#### [Tomosawa/MYNOVA-RFC-V2](https://github.com/Tomosawa/MYNOVA-RFC-V2)
+`★10 · 🔥 热点推荐`
+开源手持射频硬件：分析、复制与发射 RF 信号，含固件与原理图，业余无线电与遥控器研究用
+> 收录日期：2026-12-02
 
 ---
 
