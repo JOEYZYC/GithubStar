@@ -1289,6 +1289,23 @@ OVERRIDES: dict[str, str] = {
     "neat-symposium/neat-open-hardware-challenge": "硬件设计与 EDA",
     # 硬件设计与 EDA（FPGA 上的 IA-32 PC 平台，Verilog/FPGA 整机，与 fire_core_nano 同口径）
     "nand2mario/z86_pc": "硬件设计与 EDA",
+    # ---- 2026-12-03 ----
+    # 嵌入式与单片机（3D 打印机托盘监控，本地 MQTT，与 klipper/Prusa 生态同口径）
+    "rolottr/bambu-bar": "嵌入式与单片机",
+    # 嵌入式与单片机（Prusa Connect 的 Home Assistant 集成，打印生态口径）
+    "prusa3d/prusa-connect-homeassistant": "嵌入式与单片机",
+    # 嵌入式与单片机（Metalio E-INK4 Plus 阅读固件，与 CloudZao/Metalio-E-INK4-Plus 同口径）
+    "chopper1026/mogo-e4p": "嵌入式与单片机",
+    # 嵌入式与单片机（nRF52 模拟 BLE 外设，与 peripheral-pretender 同口径）
+    "Jackv-makes/nRF52-PoGoPP-Emu": "嵌入式与单片机",
+    # 嵌入式与单片机（Realtek PON SoC 的 U-Boot 移植，bootloader 口径）
+    "lyq1996/rtl9617c-uboot": "嵌入式与单片机",
+    # 嵌入式与单片机（SOEM 的 EtherCAT 主站，与 ethercat_driver_ros2 同口径）
+    "NutHero/SimpleCAT-EtherCAT-MasterV1.0.0": "嵌入式与单片机",
+    # 硬件设计与 EDA（手持示波表的上位机，与 Fyfar/openosc-panel 同口径）
+    "fletto2/zoyi_gui": "硬件设计与 EDA",
+    # 无线通信与感知（ADS-B 接收 + AR 叠加，与其它 ADS-B 接收件同口径）
+    "yd1ruh/ar-dsb": "无线通信与感知",
 }
 
 UNCLASSIFIED = "待归类"

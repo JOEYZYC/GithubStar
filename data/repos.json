@@ -10695,7 +10695,14 @@
    "added_at": "2026-12-03",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "UTAustinCEMGroup/AustinCEMBenchmarks",
@@ -12080,7 +12087,14 @@
    "added_at": "2026-12-03",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "Yellowbooker/Microwave-Filter-Synthesis",
@@ -19923,6 +19937,27 @@
    ]
   },
   {
+   "full_name": "rolottr/bambu-bar",
+   "url": "https://github.com/rolottr/bambu-bar",
+   "description": "Bambu Lab 3D 打印机托盘监控：进度、耗材、喷嘴温度，覆盖 macOS/Windows/Linux 桌面，本地 MQTT 直连",
+   "language": "",
+   "stars": 252,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "David-OConnor/stm32-hal",
    "url": "https://github.com/David-OConnor/stm32-hal",
    "description": "STM32 的 Rust 高层硬件抽象层",
@@ -25099,7 +25134,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "mark-belbin/motor-controller",
@@ -26296,6 +26338,27 @@
    ]
   },
   {
+   "full_name": "prusa3d/prusa-connect-homeassistant",
+   "url": "https://github.com/prusa3d/prusa-connect-homeassistant",
+   "description": "Prusa 3D 打印机的 Home Assistant 集成，接自托管 Prusa Connect 取打印状态",
+   "language": "",
+   "stars": 35,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "Spectrewolf777/Stm32l4-Watch",
    "url": "https://github.com/Spectrewolf777/Stm32l4-Watch",
    "description": "基于 STM32L4P5 与 tinyusb 的开源智能手表（开发中）",
@@ -26958,7 +27021,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "austintgriffith/picowallet",
@@ -29465,6 +29535,27 @@
    ]
   },
   {
+   "full_name": "lyq1996/rtl9617c-uboot",
+   "url": "https://github.com/lyq1996/rtl9617c-uboot",
+   "description": "Realtek RTL9617C（Taurus）PON SoC 的 U-Boot bootloader 移植",
+   "language": "",
+   "stars": 18,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "alexex1993/mcu-skills",
    "url": "https://github.com/alexex1993/mcu-skills",
    "description": "面向 MCU 开发的 Claude Code 技能包",
@@ -30126,7 +30217,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "chibios-upstream/chibios",
@@ -30877,6 +30975,27 @@
    ]
   },
   {
+   "full_name": "Jackv-makes/nRF52-PoGoPP-Emu",
+   "url": "https://github.com/Jackv-makes/nRF52-PoGoPP-Emu",
+   "description": "在 nRF52 上模拟 Pokémon GO Plus+ 外设，复刻 BLE 配对与交互协议",
+   "language": "",
+   "stars": 14,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "sixblade325/WaterHand-Processor-Development-Skills",
    "url": "https://github.com/sixblade325/WaterHand-Processor-Development-Skills",
    "description": "Chisel/RISC-V 处理器开发技能集：微架构、RTL 验证、Vivado 时序分析与 FPGA 优化",
@@ -31371,7 +31490,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "kavishka-dot/vulcan-os",
@@ -31931,7 +32057,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "Andymas82/QianNiao-FH8616-Camera-Research",
@@ -31945,7 +32078,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "EIC-UESTC/aCoral",
@@ -32504,7 +32644,14 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "Tito1337/matter-reflex",
@@ -32518,7 +32665,35 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "full_name": "chopper1026/mogo-e4p",
+   "url": "https://github.com/chopper1026/mogo-e4p",
+   "description": "为 Metalio E-INK4 Plus 电子纸阅读器写的固件：EPUB/TXT、自定义排版、无线传书",
+   "language": "",
+   "stars": 11,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "caesar-empereur/esp32p4-2inch-amoled-lvgl",
@@ -33341,7 +33516,35 @@
    "added_at": "2026-12-03",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
+   "full_name": "NutHero/SimpleCAT-EtherCAT-MasterV1.0.0",
+   "url": "https://github.com/NutHero/SimpleCAT-EtherCAT-MasterV1.0.0",
+   "description": "基于 SOEM 的轻量 EtherCAT 主站，Visual Studio 工程",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "hqy123-git/rk3568-lvgl-project",
@@ -36809,6 +37012,27 @@
    ]
   },
   {
+   "full_name": "fletto2/zoyi_gui",
+   "url": "https://github.com/fletto2/zoyi_gui",
+   "description": "ZOYI ZT703S / ZT706S 手持示波器与万用表的桌面上位机，通过 SCPI 读取仪器波形，配合 OpenOSC 固件",
+   "language": "",
+   "stars": 189,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "hdl4fpga/hdl4fpga",
    "url": "https://github.com/hdl4fpga/hdl4fpga",
    "description": "面向 FPGA 的 VHDL 库，含示波器/仪器类 IP",
@@ -39909,7 +40133,14 @@
    "added_at": "2026-12-03",
    "category": "硬件设计与 EDA",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
   },
   {
    "full_name": "piyushbag/awesome-pcb-workflow",
@@ -45938,6 +46169,27 @@
    ]
   },
   {
+   "full_name": "yd1ruh/ar-dsb",
+   "url": "https://github.com/yd1ruh/ar-dsb",
+   "description": "ADS-B 航空目标的增强现实显示，把无线接收机解出的航班叠加到实景",
+   "language": "",
+   "stars": 15,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-03",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-03"
+   ]
+  },
+  {
    "full_name": "loganzarov-alt/D325f-SDR",
    "url": "https://github.com/loganzarov-alt/D325f-SDR",
    "description": "把一部 LG 安卓手机改造成宽带 SDR 接收机：root + 改调制解调器固件取基带 I/Q，借用蓝牙射频当本振，可收短波",
@@ -46761,7 +47013,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 315303,
+   "stars": 315302,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -46922,7 +47174,7 @@
    "url": "https://github.com/github/spec-kit",
    "description": "💫 Toolkit to help you get started with SDD or any other process!",
    "language": "Python",
-   "stars": 153505,
+   "stars": 153506,
    "topics": [
     "ai",
     "copilot",
@@ -46943,7 +47195,7 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 151564,
+   "stars": 151565,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -47163,7 +47415,7 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 102534,
+   "stars": 102535,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -47277,7 +47529,7 @@
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 87343,
+   "stars": 87344,
    "topics": [
     "agent-orchestration",
     "agents",
@@ -47511,7 +47763,7 @@
    "url": "https://github.com/emilkowalski/skills",
    "description": "Skills for Designers and Engineers.",
    "language": "Markdown",
-   "stars": 62186,
+   "stars": 62187,
    "topics": [
     "agent-skills",
     "animation",
@@ -47660,7 +47912,7 @@
    "url": "https://github.com/lightpanda-io/browser",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "language": "Zig",
-   "stars": 42845,
+   "stars": 42846,
    "topics": [
     "browser",
     "browser-automation",
@@ -47682,7 +47934,7 @@
    "url": "https://github.com/can1357/oh-my-pi",
    "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
    "language": "TypeScript",
-   "stars": 40389,
+   "stars": 40390,
    "topics": [
     "ai-agent",
     "ai-coding-agent",
@@ -47774,7 +48026,7 @@
    "url": "https://github.com/h4ckf0r0day/obscura",
    "description": "The headless browser for AI agents and web scraping",
    "language": "Rust",
-   "stars": 38669,
+   "stars": 38670,
    "topics": [
     "antidetect",
     "antidetect-browser",
@@ -48250,7 +48502,7 @@
    "url": "https://github.com/ai-openshell/openshell",
    "description": "OpenShell is the safe, private runtime for autonomous AI agents.",
    "language": "Rust",
-   "stars": 22152,
+   "stars": 22153,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -48339,7 +48591,7 @@
    "url": "https://github.com/openai/math",
    "description": "",
    "language": "Lean",
-   "stars": 18757,
+   "stars": 18758,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -48496,7 +48748,7 @@
    "url": "https://github.com/janestreet/agent_skills",
    "description": "Agent skills",
    "language": "",
-   "stars": 14133,
+   "stars": 14135,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -50667,7 +50919,7 @@
    "url": "https://github.com/Graphify-Labs/graphify",
    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
    "language": "Python",
-   "stars": 156307,
+   "stars": 156308,
    "topics": [
     "ai-agents",
     "antigravity",
@@ -50829,7 +51081,7 @@
    "url": "https://github.com/HKUDS/DeepTutor",
    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
    "language": "Python",
-   "stars": 65164,
+   "stars": 65165,
    "topics": [
     "ai-agents",
     "ai-tutor",
@@ -50995,7 +51247,7 @@
    "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
    "description": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
    "language": "Python",
-   "stars": 6600,
+   "stars": 6601,
    "topics": [
     "automation",
     "claude",
@@ -53635,7 +53887,7 @@
    "url": "https://github.com/subframe7536/maple-font",
    "description": "Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项",
    "language": "Python",
-   "stars": 30028,
+   "stars": 30029,
    "topics": [
     "coding-font",
     "font",
@@ -54417,118 +54669,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "rolottr/bambu-bar",
-   "url": "https://github.com/rolottr/bambu-bar",
-   "description": "Bambu Lab 3D 打印机托盘监控：进度、耗材、喷嘴温度，覆盖 macOS/Windows/Linux 桌面，本地 MQTT 直连",
-   "language": "",
-   "stars": 252,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "fletto2/zoyi_gui",
-   "url": "https://github.com/fletto2/zoyi_gui",
-   "description": "ZOYI ZT703S / ZT706S 手持示波器与万用表的桌面上位机，通过 SCPI 读取仪器波形，配合 OpenOSC 固件",
-   "language": "",
-   "stars": 189,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "prusa3d/prusa-connect-homeassistant",
-   "url": "https://github.com/prusa3d/prusa-connect-homeassistant",
-   "description": "Prusa 3D 打印机的 Home Assistant 集成，接自托管 Prusa Connect 取打印状态",
-   "language": "",
-   "stars": 35,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "lyq1996/rtl9617c-uboot",
-   "url": "https://github.com/lyq1996/rtl9617c-uboot",
-   "description": "Realtek RTL9617C（Taurus）PON SoC 的 U-Boot bootloader 移植",
-   "language": "",
-   "stars": 18,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "yd1ruh/ar-dsb",
-   "url": "https://github.com/yd1ruh/ar-dsb",
-   "description": "ADS-B 航空目标的增强现实显示，把无线接收机解出的航班叠加到实景",
-   "language": "",
-   "stars": 15,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "Jackv-makes/nRF52-PoGoPP-Emu",
-   "url": "https://github.com/Jackv-makes/nRF52-PoGoPP-Emu",
-   "description": "在 nRF52 上模拟 Pokémon GO Plus+ 外设，复刻 BLE 配对与交互协议",
-   "language": "",
-   "stars": 14,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "chopper1026/mogo-e4p",
-   "url": "https://github.com/chopper1026/mogo-e4p",
-   "description": "为 Metalio E-INK4 Plus 电子纸阅读器写的固件：EPUB/TXT、自定义排版、无线传书",
-   "language": "",
-   "stars": 11,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "NutHero/SimpleCAT-EtherCAT-MasterV1.0.0",
-   "url": "https://github.com/NutHero/SimpleCAT-EtherCAT-MasterV1.0.0",
-   "description": "基于 SOEM 的轻量 EtherCAT 主站，Visual Studio 工程",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-03",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]

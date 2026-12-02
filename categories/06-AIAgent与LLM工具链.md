@@ -12,7 +12,7 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 ---
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-`★315,303 · JavaScript · ⭐ 已 star`
+`★315,302 · JavaScript · ⭐ 已 star`
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 > 收录日期：2026-09-13
 
@@ -70,14 +70,14 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 ---
 
 #### [github/spec-kit](https://github.com/github/spec-kit)
-`★153,505 · Python · ⭐ 已 star`
+`★153,506 · Python · ⭐ 已 star`
 💫 Toolkit to help you get started with SDD or any other process!
 > 收录日期：2026-09-13
 
 ---
 
 #### [stablyai/orca](https://github.com/stablyai/orca)
-`★151,564 · TypeScript · ⭐ 已 star`
+`★151,565 · TypeScript · ⭐ 已 star`
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 > 收录日期：2026-09-13
 
@@ -145,7 +145,7 @@ AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 ---
 
 #### [tt-a1i/archify](https://github.com/tt-a1i/archify)
-`★102,534 · JavaScript · ⭐ 已 star`
+`★102,535 · JavaScript · ⭐ 已 star`
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 > 收录日期：2026-10-01
 
@@ -176,7 +176,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 ---
 
 #### [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-`★87,343 · TypeScript · ⭐ 已 star`
+`★87,344 · TypeScript · ⭐ 已 star`
 The best way to control Claude Code, Codex and more from any computer or phone
 > 收录日期：2026-12-02
 
@@ -252,7 +252,7 @@ Universal memory layer，为 AI Agent 提供持久记忆基础设施
 ---
 
 #### [emilkowalski/skills](https://github.com/emilkowalski/skills)
-`★62,186 · Markdown · ⭐ 已 star`
+`★62,187 · Markdown · ⭐ 已 star`
 Skills for Designers and Engineers.
 > 收录日期：2026-09-13
 
@@ -303,14 +303,14 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 ---
 
 #### [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
-`★42,845 · Zig · ⭐ 已 star`
+`★42,846 · Zig · ⭐ 已 star`
 Lightpanda: the headless browser designed for AI and automation
 > 收录日期：2026-09-13
 
 ---
 
 #### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-`★40,389 · TypeScript · ⭐ 已 star`
+`★40,390 · TypeScript · ⭐ 已 star`
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 > 收录日期：2026-09-13
 
@@ -341,7 +341,7 @@ Lightpanda: the headless browser designed for AI and automation
 ---
 
 #### [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
-`★38,669 · Rust · ⭐ 已 star`
+`★38,670 · Rust · ⭐ 已 star`
 The headless browser for AI agents and web scraping
 > 收录日期：2026-09-13
 
@@ -506,7 +506,7 @@ Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成
 ---
 
 #### [ai-openshell/openshell](https://github.com/ai-openshell/openshell)
-`★22,152 · Rust · ⭐ 已 star`
+`★22,153 · Rust · ⭐ 已 star`
 OpenShell is the safe, private runtime for autonomous AI agents.
 > 收录日期：2026-11-21
 
@@ -544,7 +544,7 @@ Allen AI 的 PDF 线性化工具包，把文档转成适合 LLM 数据集与训�
 ---
 
 #### [openai/math](https://github.com/openai/math)
-`★18,757 · Lean · ⭐ 已 star`
+`★18,758 · Lean · ⭐ 已 star`
 > 收录日期：2026-10-08
 
 ---
@@ -604,7 +604,7 @@ The open, self-hostable alternative to closed AI bots. Production-ready, fully c
 ---
 
 #### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-`★14,133 · ⭐ 已 star`
+`★14,135 · ⭐ 已 star`
 Agent skills
 > 收录日期：2026-12-03
 

@@ -1,6 +1,6 @@
 # 硬件设计与 EDA
 
-> 共 334 个项目 · 数据更新时间 2026-12-03 · [返回总览](../README.md)
+> 共 335 个项目 · 数据更新时间 2026-12-03 · [返回总览](../README.md)
 
 ---
 
@@ -1151,6 +1151,14 @@ Nordic 全系列芯片 KiCad 元件库
 用开源硬件做的无线热像仪，用于监测轮胎温度分布
 > 热点推荐于 2026-09-17
 > 收录日期：2026-09-17
+
+---
+
+#### [fletto2/zoyi_gui](https://github.com/fletto2/zoyi_gui)
+`★189 · ⭐🔥 已 star + 热点推荐`
+ZOYI ZT703S / ZT706S 手持示波器与万用表的桌面上位机，通过 SCPI 读取仪器波形，配合 OpenOSC 固件
+> 热点推荐于 2026-12-03
+> 收录日期：2026-12-03
 
 ---
 
@@ -2327,8 +2335,9 @@ APB4 从设备的 GPIO 控制器与定时器子系统，SystemVerilog RTL
 ---
 
 #### [percyff-go/ai4fpv](https://github.com/percyff-go/ai4fpv)
-`★16 · 🔥 热点推荐`
+`★16 · ⭐🔥 已 star + 热点推荐`
 基于 OSS CAD Suite 的 RTL 形式验证 MCP 服务器，配套 agent 技能
+> 热点推荐于 2026-12-03
 > 收录日期：2026-12-03
 
 ---
