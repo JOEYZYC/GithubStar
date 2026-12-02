@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 333 个项目 · 数据更新时间 2026-12-02 · [返回总览](../README.md)
+> 共 334 个项目 · 数据更新时间 2026-12-03 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★35,950 · C++ · ⭐ 已 star`
+`★35,984 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,481 · Rust · ⭐ 已 star`
+`★19,634 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,375 · Rust · ⭐ 已 star`
+`★4,393 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,561 · Python · ⭐ 已 star`
+`★3,572 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,232 · C++ · ⭐ 已 star`
+`★3,236 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -311,7 +311,7 @@ CHIPS Alliance 的 SystemVerilog 工具套件，含解析器、Linter、格式�
 ---
 
 #### [Bastardkb/Charybdis](https://github.com/Bastardkb/Charybdis)
-`★1,878 · ⭐ 已 star`
+`★1,880 · ⭐ 已 star`
 > 收录日期：2026-10-28
 
 ---
@@ -413,7 +413,7 @@ AI coding agent skills for KiCad electronics design. Works with Claude Code and 
 ---
 
 #### [GEIGEIGEIST/KLOR](https://github.com/GEIGEIGEIST/KLOR)
-`★1,214 · ⭐ 已 star`
+`★1,216 · ⭐ 已 star`
 KLOR is 36-42 keys column-staggered split keyboard. It supports a per key RGB matrix, encoders, OLED displays, haptic feedback, audio, a Pixart Paw3204 trackball and four different layouts, through brake off parts.
 > 收录日期：2026-10-28
 
@@ -627,6 +627,13 @@ AI 辅助 KiCad PCB 设计的 Rust 单二进制 MCP 插件（原理图/布线/DR
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★663 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [copperheadhq/copperhead](https://github.com/copperheadhq/copperhead)
 `★627 · ⭐🔥 已 star + 热点推荐`
 「电路板界的 Cursor」：AI agent 直接读写 KiCad 仓库，从需求生成原理图、布局、Gerber 与固件骨架
@@ -762,13 +769,6 @@ Rust 写的 VHDL 语言服务器与分析库，提供跳转、补全与 lint
 
 ---
 
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★495 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
-
----
-
 #### [diodeinc/pcb](https://github.com/diodeinc/pcb)
 `★473 · ⭐🔥 已 star + 热点推荐`
 Diode 公司的 PCB 设计与制造工具链，提供版图、BOM 与打样流程的代码化支持
@@ -794,7 +794,7 @@ KiCad 自动布线工具集，Python + Rust 实现
 ---
 
 #### [BackplaneWorks/kistack](https://github.com/BackplaneWorks/kistack)
-`★435 · Python · ⭐ 已 star`
+`★436 · Python · ⭐ 已 star`
 KiStack is a HUMAN WRITTEN bunch of skills for KiCad
 > 收录日期：2026-10-27
 
@@ -2323,6 +2323,13 @@ APB4 从设备的 GPIO 控制器与定时器子系统，SystemVerilog RTL
 参数化同步 FIFO 的 SystemVerilog RTL IP，基于环形缓冲
 > 热点推荐于 2026-11-27
 > 收录日期：2026-11-27
+
+---
+
+#### [percyff-go/ai4fpv](https://github.com/percyff-go/ai4fpv)
+`★16 · 🔥 热点推荐`
+基于 OSS CAD Suite 的 RTL 形式验证 MCP 服务器，配套 agent 技能
+> 收录日期：2026-12-03
 
 ---
 

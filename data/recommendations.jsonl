@@ -2356,3 +2356,23 @@
 {"url": "https://github.com/Tomosawa/MYNOVA-RFC-V2", "stars": 10, "desc": "开源手持射频硬件：分析、复制与发射 RF 信号，含固件与原理图，业余无线电与遥控器研究用", "date": "2026-12-02"}
 {"url": "https://github.com/sozden/QMXPan", "stars": 10, "desc": "给 QRP Labs QMX/QMX+ 做的低成本频谱扩展板，跑在 Waveshare ESP32-S3 触摸屏上（Rust + ESP-IDF），业余无线电", "date": "2026-12-02"}
 {"url": "https://github.com/circuitlab-app/circuitlab", "stars": 10, "desc": "开源 3D 电子电路仿真器：支持 Arduino、ESP32、树莓派，搭好电路即可实时仿真运行", "date": "2026-12-02"}
+{"url": "https://github.com/rolottr/bambu-bar", "stars": 252, "desc": "Bambu Lab 3D 打印机托盘监控：进度、耗材、喷嘴温度，覆盖 macOS/Windows/Linux 桌面，本地 MQTT 直连", "date": "2026-12-03"}
+{"url": "https://github.com/fletto2/zoyi_gui", "stars": 189, "desc": "ZOYI ZT703S / ZT706S 手持示波器与万用表的桌面上位机，通过 SCPI 读取仪器波形，配合 OpenOSC 固件", "date": "2026-12-03"}
+{"url": "https://github.com/Power-Whittle/PowerWhittle", "stars": 44, "desc": "Rust 写的 2D/3D CNC 数控刀路设计与加工软件（Vectric Aspire 风格），直接导出 G-code", "date": "2026-12-03"}
+{"url": "https://github.com/NVIDIA/cuRF", "stars": 37, "desc": "NVIDIA 的 CUDA 雷达信号处理库与回波仿真器，可生成雷达训练数据", "date": "2026-12-03"}
+{"url": "https://github.com/prusa3d/prusa-connect-homeassistant", "stars": 35, "desc": "Prusa 3D 打印机的 Home Assistant 集成，接自托管 Prusa Connect 取打印状态", "date": "2026-12-03"}
+{"url": "https://github.com/iampaulc/open-camera-firmware", "stars": 30, "desc": "松下 Lumix 与徕卡相机的通用 firmware 逆向/魔改工具包，覆盖 30 多款机型（MT1993 平台）", "date": "2026-12-03"}
+{"url": "https://github.com/lyq1996/rtl9617c-uboot", "stars": 18, "desc": "Realtek RTL9617C（Taurus）PON SoC 的 U-Boot bootloader 移植", "date": "2026-12-03"}
+{"url": "https://github.com/percyff-go/ai4fpv", "stars": 16, "desc": "基于 OSS CAD Suite 的 RTL 形式验证 MCP 服务器，配套 agent 技能", "date": "2026-12-03"}
+{"url": "https://github.com/toolpath/chatter", "stars": 16, "desc": "局域网内监控 CNC 数控机床：运行状态、程序、主轴负载、报警与文件传输", "date": "2026-12-03"}
+{"url": "https://github.com/ismael-figueiredo/cnc-simulator", "stars": 15, "desc": "开源 CNC 仿真器，无机床也能练 G-code：车床/加工中心、Fanuc 与 Mitsubishi 控制器", "date": "2026-12-03"}
+{"url": "https://github.com/yd1ruh/ar-dsb", "stars": 15, "desc": "ADS-B 航空目标的增强现实显示，把无线接收机解出的航班叠加到实景", "date": "2026-12-03"}
+{"url": "https://github.com/Jackv-makes/nRF52-PoGoPP-Emu", "stars": 14, "desc": "在 nRF52 上模拟 Pokémon GO Plus+ 外设，复刻 BLE 配对与交互协议", "date": "2026-12-03"}
+{"url": "https://github.com/LAUWIJ/CNC-Monitoring", "stars": 13, "desc": "FANUC、SINUMERIK、HEIDENHAIN 数控机床的监控面板", "date": "2026-12-03"}
+{"url": "https://github.com/sveggeth/creality-touchscreen-klipper", "stars": 12, "desc": "Ender S1 Pro 触摸屏的 KlipperScreen 插件，跑在 Klipper 固件上", "date": "2026-12-03"}
+{"url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research", "stars": 12, "desc": "6 美元 Wi-Fi PTZ 摄像头的逆向：RTSP/ONVIF、嵌入式 Linux、固件提取与本地控制", "date": "2026-12-03"}
+{"url": "https://github.com/Nimrasol/KlipperSnapmakerJ1", "stars": 11, "desc": "Snapmaker J1 IDEX 3D 打印机的 Klipper 固件移植，替换原 Marlin", "date": "2026-12-03"}
+{"url": "https://github.com/chopper1026/mogo-e4p", "stars": 11, "desc": "为 Metalio E-INK4 Plus 电子纸阅读器写的固件：EPUB/TXT、自定义排版、无线传书", "date": "2026-12-03"}
+{"url": "https://github.com/Tito1337/matter-reflex", "stars": 11, "desc": "用 Thread 连接的 ESP32-C6 让 Matter 按键在 Home Assistant 掉线时仍可用，嵌入式固件侧兜底", "date": "2026-12-03"}
+{"url": "https://github.com/NutHero/SimpleCAT-EtherCAT-MasterV1.0.0", "stars": 10, "desc": "基于 SOEM 的轻量 EtherCAT 主站，Visual Studio 工程", "date": "2026-12-03"}
+{"url": "https://github.com/ducati1198/WM_Ultra_Vanilla_Klipper", "stars": 10, "desc": "让 WonderMaker ZR Ultra-S/Ultra 跑原版 Klipper 与 Moonraker，附现成配置与宏", "date": "2026-12-03"}
