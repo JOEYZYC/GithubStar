@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 335 个项目 · 数据更新时间 2026-12-03 · [返回总览](../README.md)
+> 共 337 个项目 · 数据更新时间 2026-12-04 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★35,984 · C++ · ⭐ 已 star`
+`★36,027 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,634 · Rust · ⭐ 已 star`
+`★19,735 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,393 · Rust · ⭐ 已 star`
+`★4,412 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,572 · Python · ⭐ 已 star`
+`★3,585 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,236 · C++ · ⭐ 已 star`
+`★3,240 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -311,7 +311,7 @@ CHIPS Alliance 的 SystemVerilog 工具套件，含解析器、Linter、格式�
 ---
 
 #### [Bastardkb/Charybdis](https://github.com/Bastardkb/Charybdis)
-`★1,880 · ⭐ 已 star`
+`★1,881 · ⭐ 已 star`
 > 收录日期：2026-10-28
 
 ---
@@ -539,6 +539,13 @@ Z80 开源硅实现：目标是做出流片验证、引脚兼容的经典 Z80 �
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★764 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [Green-bms/SmartBMS](https://github.com/Green-bms/SmartBMS)
 `★751 · ⭐🔥 已 star + 热点推荐`
 开源智能电池管理系统，支持多化学体系与 CAN/RS485 通信，含开源硬件
@@ -624,13 +631,6 @@ AI 辅助 KiCad PCB 设计的 Rust 单二进制 MCP 插件（原理图/布线/DR
 中文社区维护的 Altium Designer 元件库，含常用器件封装与原理图符号，PCB 设计即取即用
 > 热点推荐于 2026-10-07
 > 收录日期：2026-10-07
-
----
-
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★663 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
 
 ---
 
@@ -913,7 +913,7 @@ eFPGA 生成器与配套 CAD 工具链
 ---
 
 #### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
-`★296 · C++ · ⭐ 已 star`
+`★299 · C++ · ⭐ 已 star`
 > 收录日期：2026-09-13
 
 ---
@@ -1648,6 +1648,13 @@ MCP server that lets any AI app design real, orderable KiCad boards: schematic, 
 
 ---
 
+#### [jlcjak/sonic_camera](https://github.com/jlcjak/sonic_camera)
+`★61 · 🔥 热点推荐`
+开源硬件 64 通道超声声学相机（BOM 约 100 美元）：148.6 mm 斐波那契螺旋 MEMS 麦克风阵列 + Cyclone IV E FPGA 波束成形，KiCad 原理图与 Gerber 全开源
+> 收录日期：2026-12-04
+
+---
+
 #### [cormoran/dya-dash-keyboard](https://github.com/cormoran/dya-dash-keyboard)
 `★58 · C · ⭐ 已 star`
 DYA Dash portable wireless split keyboard with 25mm trackball
@@ -1728,8 +1735,8 @@ Alientek DM40 万用表/示波器/信号发生器的开源固件与仪器工具�
 ---
 
 #### [drewsum/KiPI](https://github.com/drewsum/KiPI)
-`★50 · ⭐🔥 已 star + 热点推荐`
-开源电源完整性（PI）分析工具：配合 KiCad 检查板级供电网络，硬件设计验证环节
+`★50 · Python · ⭐🔥 已 star + 热点推荐`
+Free, open source power integrity analysis
 > 热点推荐于 2026-10-16
 > 收录日期：2026-10-16
 
@@ -2523,6 +2530,13 @@ MiSTer 与 SoCKit 上的 CPS3 街机核心（Verilog，GPL-3.0）
 为 KiCad PCB 布局微调的 Qwen2.5-Coder-32B（SFT + GRPO）：布局规划、布线策略与 23 块板的基准
 > 热点推荐于 2026-11-18
 > 收录日期：2026-11-18
+
+---
+
+#### [mealycpp/verilog-600](https://github.com/mealycpp/verilog-600)
+`★12 · 🔥 热点推荐`
+600 道数字电路 Verilog 设计练习题（含逐题讲解）：看电路图写代码、看波形判断逻辑，适合 RTL 入门自测
+> 收录日期：2026-12-04
 
 ---
 

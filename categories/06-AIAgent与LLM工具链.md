@@ -1,18 +1,18 @@
 # AI Agent 与 LLM 工具链
 
-> 共 182 个项目 · 数据更新时间 2026-12-03 · [返回总览](../README.md)
+> 共 182 个项目 · 数据更新时间 2026-12-04 · [返回总览](../README.md)
 
 ---
 
 #### [openclaw/openclaw](https://github.com/openclaw/openclaw)
-`★395,580 · TypeScript · ⭐ 已 star`
+`★395,622 · TypeScript · ⭐ 已 star`
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 > 收录日期：2026-09-13
 
 ---
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-`★315,302 · JavaScript · ⭐ 已 star`
+`★315,903 · JavaScript · ⭐ 已 star`
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 > 收录日期：2026-09-13
 
@@ -27,7 +27,7 @@ An agentic skills framework & software development methodology that works.
 ---
 
 #### [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
-`★290,159 · TypeScript · ⭐ 已 star`
+`★290,592 · TypeScript · ⭐ 已 star`
 DeepSeek Harness: Everything is a Plugin.
 > 收录日期：2026-10-01
 
@@ -42,43 +42,43 @@ Skills for Real Engineers. Straight from my .agents directory.
 ---
 
 #### [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
-`★238,067 · ⭐ 已 star`
+`★238,297 · ⭐ 已 star`
 A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 > 收录日期：2026-09-13
 
 ---
 
 #### [anomalyco/opencode](https://github.com/anomalyco/opencode)
-`★230,682 · TypeScript · ⭐ 已 star`
+`★230,877 · TypeScript · ⭐ 已 star`
 The open source coding agent.
 > 收录日期：2026-09-13
 
 ---
 
 #### [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-`★172,794 · Shell · ⭐ 已 star`
+`★172,971 · Shell · ⭐ 已 star`
 A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 > 收录日期：2026-09-13
 
 ---
 
 #### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-`★157,600 · Python · ⭐ 已 star`
+`★158,183 · Python · ⭐ 已 star`
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 > 收录日期：2026-09-13
 
 ---
 
-#### [github/spec-kit](https://github.com/github/spec-kit)
-`★153,506 · Python · ⭐ 已 star`
-💫 Toolkit to help you get started with SDD or any other process!
+#### [stablyai/orca](https://github.com/stablyai/orca)
+`★154,154 · TypeScript · ⭐ 已 star`
+Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 > 收录日期：2026-09-13
 
 ---
 
-#### [stablyai/orca](https://github.com/stablyai/orca)
-`★151,565 · TypeScript · ⭐ 已 star`
-Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+#### [github/spec-kit](https://github.com/github/spec-kit)
+`★153,682 · Python · ⭐ 已 star`
+💫 Toolkit to help you get started with SDD or any other process!
 > 收录日期：2026-09-13
 
 ---
@@ -100,7 +100,7 @@ Claude Code is an agentic coding tool that lives in your terminal, understands y
 ---
 
 #### [garrytan/gstack](https://github.com/garrytan/gstack)
-`★143,278 · TypeScript · ⭐ 已 star`
+`★143,384 · TypeScript · ⭐ 已 star`
 Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 > 收录日期：2026-10-13
 
@@ -115,7 +115,7 @@ OpenAI 官方终端编码 agent，Rust 实现，当日涨星 172★
 ---
 
 #### [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-`★120,957 · Rust · ⭐ 已 star`
+`★121,539 · Rust · ⭐ 已 star`
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 ---
 
 #### [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
-`★107,680 · Python · ⭐ 已 star`
+`★107,857 · Python · ⭐ 已 star`
 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 > 收录日期：2026-09-13
 
 ---
 
 #### [tt-a1i/archify](https://github.com/tt-a1i/archify)
-`★102,535 · JavaScript · ⭐ 已 star`
+`★102,939 · JavaScript · ⭐ 已 star`
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 > 收录日期：2026-10-01
 
@@ -176,7 +176,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 ---
 
 #### [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-`★87,344 · TypeScript · ⭐ 已 star`
+`★88,481 · TypeScript · ⭐ 已 star`
 The best way to control Claude Code, Codex and more from any computer or phone
 > 收录日期：2026-12-02
 
@@ -215,14 +215,14 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 ---
 
 #### [blader/humanizer](https://github.com/blader/humanizer)
-`★76,291 · Python · ⭐ 已 star`
+`★76,707 · Python · ⭐ 已 star`
 Agent skill that removes signs of AI-generated writing from text
 > 收录日期：2026-09-29
 
 ---
 
 #### [cline/cline](https://github.com/cline/cline)
-`★72,039 · TypeScript · ⭐ 已 star`
+`★72,052 · TypeScript · ⭐ 已 star`
 Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 > 收录日期：2026-09-13
 
@@ -237,7 +237,7 @@ Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
 ---
 
 #### [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-`★71,294 · TypeScript · ⭐ 已 star`
+`★71,313 · TypeScript · ⭐ 已 star`
 OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 > 收录日期：2026-09-13
 
@@ -252,21 +252,21 @@ Universal memory layer，为 AI Agent 提供持久记忆基础设施
 ---
 
 #### [emilkowalski/skills](https://github.com/emilkowalski/skills)
-`★62,187 · Markdown · ⭐ 已 star`
+`★62,491 · Markdown · ⭐ 已 star`
 Skills for Designers and Engineers.
 > 收录日期：2026-09-13
 
 ---
 
 #### [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
-`★55,915 · Python · ⭐ 已 star`
+`★56,046 · Python · ⭐ 已 star`
 符合nature论文学术表达和科研绘图的Skill
 > 收录日期：2026-09-13
 
 ---
 
 #### [tldraw/tldraw](https://github.com/tldraw/tldraw)
-`★51,704 · TypeScript · ⭐ 已 star`
+`★51,717 · TypeScript · ⭐ 已 star`
 Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.
 > 收录日期：2026-09-19
 
@@ -281,14 +281,14 @@ Build infinite canvas apps in React with the tldraw SDK. World's best, top-most 
 ---
 
 #### [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph)
-`★45,729 · Python · ⭐ 已 star`
+`★45,784 · Python · ⭐ 已 star`
 Build resilient agents.
 > 收录日期：2026-09-13
 
 ---
 
 #### [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
-`★45,631 · PowerShell · ⭐ 已 star`
+`★45,701 · PowerShell · ⭐ 已 star`
 Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端
 > 收录日期：2026-09-13
 
@@ -303,14 +303,14 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 ---
 
 #### [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
-`★42,846 · Zig · ⭐ 已 star`
+`★42,869 · Zig · ⭐ 已 star`
 Lightpanda: the headless browser designed for AI and automation
 > 收录日期：2026-09-13
 
 ---
 
 #### [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
-`★40,390 · TypeScript · ⭐ 已 star`
+`★40,466 · TypeScript · ⭐ 已 star`
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 > 收录日期：2026-09-13
 
@@ -341,7 +341,7 @@ Lightpanda: the headless browser designed for AI and automation
 ---
 
 #### [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
-`★38,670 · Rust · ⭐ 已 star`
+`★38,781 · Rust · ⭐ 已 star`
 The headless browser for AI agents and web scraping
 > 收录日期：2026-09-13
 
@@ -356,7 +356,7 @@ The headless browser for AI agents and web scraping
 ---
 
 #### [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
-`★37,735 · ⭐ 已 star`
+`★37,762 · ⭐ 已 star`
 A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 > 收录日期：2026-09-13
 
@@ -379,14 +379,14 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 ---
 
 #### [trycua/cua](https://github.com/trycua/cua)
-`★33,792 · Rust · ⭐ 已 star`
+`★34,015 · Rust · ⭐ 已 star`
 Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 > 收录日期：2026-09-30
 
 ---
 
 #### [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
-`★33,736 · C# · ⭐ 已 star`
+`★33,760 · C# · ⭐ 已 star`
 OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
 > 收录日期：2026-10-04
 
@@ -409,7 +409,7 @@ OfficeCLI is the first and best Office suite  purpose-built for AI agents to rea
 ---
 
 #### [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
-`★31,098 · TypeScript · ⭐ 已 star`
+`★31,104 · TypeScript · ⭐ 已 star`
 An open-source AI coding agent that lives in your terminal.
 > 收录日期：2026-09-13
 
@@ -440,14 +440,14 @@ An open-source AI coding agent that lives in your terminal.
 ---
 
 #### [virattt/dexter](https://github.com/virattt/dexter)
-`★28,057 · TypeScript · ⭐ 已 star`
+`★28,059 · TypeScript · ⭐ 已 star`
 An autonomous agent for deep financial research
 > 收录日期：2026-09-13
 
 ---
 
 #### [humanlayer/12-factor-agents](https://github.com/humanlayer/12-factor-agents)
-`★27,529 · TypeScript · ⭐ 已 star`
+`★27,546 · TypeScript · ⭐ 已 star`
 What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
 > 收录日期：2026-09-13
 
@@ -470,21 +470,21 @@ What are the principles we can use to build LLM-powered software that is actuall
 ---
 
 #### [a2aproject/A2A](https://github.com/a2aproject/A2A)
-`★26,794 · Shell · ⭐ 已 star`
+`★26,815 · Shell · ⭐ 已 star`
 Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
 > 收录日期：2026-12-03
 
 ---
 
 #### [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
-`★25,038 · TypeScript · ⭐ 已 star`
+`★25,095 · TypeScript · ⭐ 已 star`
 Towards a More Autonomous Agent System
 > 收录日期：2026-11-01
 
 ---
 
 #### [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)
-`★24,835 · Python · ⭐ 已 star`
+`★24,848 · Python · ⭐ 已 star`
 Fastest and cheapest web agent
 > 收录日期：2026-09-20
 
@@ -499,14 +499,14 @@ AI 编码 agent 的上下文窗口优化：工具输出沙箱化（降 98%）、
 ---
 
 #### [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)
-`★24,240 · Python · ⭐ 已 star`
+`★24,312 · Python · ⭐ 已 star`
 Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 > 收录日期：2026-09-25
 
 ---
 
 #### [ai-openshell/openshell](https://github.com/ai-openshell/openshell)
-`★22,153 · Rust · ⭐ 已 star`
+`★22,193 · Rust · ⭐ 已 star`
 OpenShell is the safe, private runtime for autonomous AI agents.
 > 收录日期：2026-11-21
 
@@ -544,7 +544,7 @@ Allen AI 的 PDF 线性化工具包，把文档转成适合 LLM 数据集与训�
 ---
 
 #### [openai/math](https://github.com/openai/math)
-`★18,758 · Lean · ⭐ 已 star`
+`★18,790 · Lean · ⭐ 已 star`
 > 收录日期：2026-10-08
 
 ---
@@ -574,7 +574,7 @@ AI agent 的记忆层，用单文件无服务器形态替代复杂 RAG 管线
 ---
 
 #### [yc-software/qm](https://github.com/yc-software/qm)
-`★16,181 · TypeScript · ⭐ 已 star`
+`★16,209 · TypeScript · ⭐ 已 star`
 Multiplayer agent harness for teams
 > 收录日期：2026-09-13
 
@@ -596,17 +596,17 @@ Obsidian 内的 AI 助手集成，把 LLM 直接放进笔记工作流
 
 ---
 
-#### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
-`★14,531 · TypeScript · ⭐ 已 star`
-The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
-> 收录日期：2026-12-02
+#### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+`★15,260 · ⭐ 已 star`
+Agent skills
+> 收录日期：2026-12-03
 
 ---
 
-#### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-`★14,135 · ⭐ 已 star`
-Agent skills
-> 收录日期：2026-12-03
+#### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
+`★14,618 · TypeScript · ⭐ 已 star`
+The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+> 收录日期：2026-12-02
 
 ---
 
@@ -627,7 +627,7 @@ Cloudflare 出品的多阶段代码/系统安全审计 agent skill，输出机�
 ---
 
 #### [openchamber/openchamber](https://github.com/openchamber/openchamber)
-`★13,482 · TypeScript · ⭐ 已 star`
+`★13,498 · TypeScript · ⭐ 已 star`
 Agentic Development Environment based on OpenCode AI agent
 > 收录日期：2026-09-13
 
@@ -640,7 +640,7 @@ Agentic Development Environment based on OpenCode AI agent
 ---
 
 #### [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode)
-`★11,184 · JavaScript · ⭐ 已 star`
+`★11,192 · JavaScript · ⭐ 已 star`
 A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai
 > 收录日期：2026-12-01
 
@@ -663,7 +663,7 @@ A curated list of awesome plugins, themes, agents, projects, and resources for h
 ---
 
 #### [alvinunreal/oh-my-opencode-slim](https://github.com/alvinunreal/oh-my-opencode-slim)
-`★10,433 · TypeScript · ⭐ 已 star`
+`★10,439 · TypeScript · ⭐ 已 star`
 Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
 > 收录日期：2026-09-29
 
@@ -678,28 +678,28 @@ Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate t
 ---
 
 #### [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)
-`★10,260 · Python · ⭐ 已 star`
+`★10,289 · Python · ⭐ 已 star`
 The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!
 > 收录日期：2026-09-22
 
 ---
 
 #### [cloudflare/computer](https://github.com/cloudflare/computer)
-`★9,993 · TypeScript · ⭐ 已 star`
+`★9,996 · TypeScript · ⭐ 已 star`
 Give your agent a computer 👾
 > 收录日期：2026-09-13
 
 ---
 
 #### [modem-dev/hunk](https://github.com/modem-dev/hunk)
-`★9,944 · TypeScript · ⭐ 已 star`
+`★9,952 · TypeScript · ⭐ 已 star`
 Review-first terminal diff viewer for agentic coders
 > 收录日期：2026-09-13
 
 ---
 
 #### [anomalyco/hex](https://github.com/anomalyco/hex)
-`★9,463 · Rust · ⭐ 已 star`
+`★9,555 · Rust · ⭐ 已 star`
 Local voice dictation for mac, windows and linux
 > 收录日期：2026-11-05
 
@@ -722,14 +722,14 @@ Reverse engineer anything with agents, from app behavior down to native binaries
 ---
 
 #### [bojieli/ai-infra-book](https://github.com/bojieli/ai-infra-book)
-`★8,532 · Python · ⭐ 已 star`
+`★8,556 · Python · ⭐ 已 star`
 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验
 > 收录日期：2026-09-15
 
 ---
 
 #### [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail)
-`★8,525 · TypeScript · ⭐ 已 star`
+`★8,545 · TypeScript · ⭐ 已 star`
 ThinkRail is the agentic IDE that gets better every time you use it
 > 收录日期：2026-10-21
 
@@ -743,18 +743,18 @@ Windows 上的计算机操作 MCP 服务器，让 AI 代理直接操控桌面应
 
 ---
 
+#### [apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin)
+`★8,218 · Python · ⭐ 已 star`
+AI-Powered Dark Web OSINT Tool
+> 收录日期：2026-09-13
+
+---
+
 #### [pacifio/atlas](https://github.com/pacifio/atlas)
 `★8,205 · ⭐🔥 已 star + 热点推荐`
 面向 coding agent 的源码控制：多 agent 改动集中追踪与查询，把 MCP 与 skills 纳入版本管理（Rust，Apache-2.0）
 > 热点推荐于 2026-09-29
 > 收录日期：2026-09-29
-
----
-
-#### [apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin)
-`★8,197 · Python · ⭐ 已 star`
-AI-Powered Dark Web OSINT Tool
-> 收录日期：2026-09-13
 
 ---
 
@@ -895,7 +895,7 @@ OpenKB：开源 LLM 知识库，探索 LLM 原生组织个人知识的结构
 ---
 
 #### [nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver)
-`★4,605 · Rust · ⭐ 已 star`
+`★4,616 · Rust · ⭐ 已 star`
 Metal driver for NVIDIA GeForce cards on macOS Sequoia
 > 收录日期：2026-10-08
 
@@ -909,7 +909,7 @@ OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、
 ---
 
 #### [Tarquinen/opencode-dynamic-context-pruning](https://github.com/Tarquinen/opencode-dynamic-context-pruning)
-`★4,554 · TypeScript · ⭐ 已 star`
+`★4,557 · TypeScript · ⭐ 已 star`
 Dynamic context pruning plugin for OpenCode - intelligently manages conversation context to optimize token usage
 > 收录日期：2026-09-21
 
@@ -923,7 +923,7 @@ Dynamic context pruning plugin for OpenCode - intelligently manages conversation
 ---
 
 #### [bostrot/wslmanager](https://github.com/bostrot/wslmanager)
-`★4,080 · Dart · ⭐ 已 star`
+`★4,083 · Dart · ⭐ 已 star`
 GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.
 > 收录日期：2026-10-15
 
@@ -953,7 +953,7 @@ J-Space Cognition Suite V3.7 - AI cognitive-enhancement Skills based on Anthropi
 ---
 
 #### [Tiger3807861189/J-Space-Cognition-Suite](https://github.com/Tiger3807861189/J-Space-Cognition-Suite)
-`★2,951 · Python · ⭐ 已 star`
+`★2,953 · Python · ⭐ 已 star`
 J-Space Cognition Suite — a model-agnostic inference-time control suite for deep reasoning, long-horizon work, verification, and recovery. Based on Anthropic's J-space global workspace research.
 > 收录日期：2026-09-14
 
@@ -968,7 +968,7 @@ Agent Substrate 核心运行时，agent 的基础设施层
 ---
 
 #### [duty1g/x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server)
-`★2,941 · Zig · ⭐ 已 star`
+`★2,943 · Zig · ⭐ 已 star`
 x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros
 > 收录日期：2026-09-13
 
@@ -1023,7 +1023,7 @@ Uber 开源的企业级 AI agent 安全框架，含可观测性、安全基准�
 ---
 
 #### [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp)
-`★1,720 · Python · ⭐ 已 star`
+`★1,725 · Python · ⭐ 已 star`
 Official Hex-Rays IDA MCP Server.
 > 收录日期：2026-11-01
 
@@ -1066,7 +1066,7 @@ AI 原生知识库（Evernote 替代），原生支持 MCP，可零成本跑在 
 ---
 
 #### [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything)
-`★1,224 · HTML · ⭐ 已 star`
+`★1,229 · HTML · ⭐ 已 star`
 RSI-Anything: Unlocking Recursive Self-Improvement with World Models
 > 收录日期：2026-10-13
 
@@ -1150,7 +1150,7 @@ Obsidian 库交互式图谱社区插件，把 vault 的笔记网络可视化，�
 ---
 
 #### [shinpr/mcp-image](https://github.com/shinpr/mcp-image)
-`★197 · TypeScript · ⭐ 已 star`
+`★199 · TypeScript · ⭐ 已 star`
 MCP server for AI image generation and editing with automatic prompt optimization and quality presets. Supports Nano Banana (Gemini), OpenAI GPT Image, and BytePlus Seedream.
 > 收录日期：2026-09-13
 
@@ -1197,7 +1197,7 @@ MCP server for AI image generation and editing with automatic prompt optimizatio
 ---
 
 #### [EdwinZhanCN/obsidian-icap-agent](https://github.com/EdwinZhanCN/obsidian-icap-agent)
-`★115 · TypeScript · ⭐ 已 star`
+`★117 · TypeScript · ⭐ 已 star`
 Learn inside your Obsidian notes — contextual explanations, recall with feedback and in-document requests, powered by your own Pi agent.
 > 收录日期：2026-11-11
 

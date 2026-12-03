@@ -2,8 +2,8 @@
 
 个人 GitHub 项目雷达 —— 把「已 star 的项目」和「每日热点检索推荐的项目」分类归档，便于检索与回顾。
 
-- 数据更新时间：**2026-12-03**
-- 收录总数：**2599** 个仓库（⭐ 已 star 244 个、🔥 热点推荐 2355 个）
+- 数据更新时间：**2026-12-04**
+- 收录总数：**2619** 个仓库（⭐ 已 star 244 个、🔥 热点推荐 2375 个）
 - 数据源：[`data/repos.json`](data/repos.json)（单一事实源）；每日热点推荐记录在 [`data/recommendations.jsonl`](data/recommendations.jsonl)
 - 维护方式：Hermes Agent 每日热点任务自动同步（GitHub search → 分类归档 → 提交推送）
 
@@ -12,14 +12,15 @@
 | 分类 | 数量 | 说明 |
 | --- | ---: | --- |
 | [飞控与无人机](categories/01-飞控与无人机.md) | 368 | PX4 / ArduPilot / 飞控板卡 / 无人机导航与仿真 |
-| [电磁仿真与超表面](categories/02-电磁仿真与超表面.md) | 252 | FDTD / CST / 超表面与电磁材料设计 |
-| [嵌入式与单片机](categories/03-嵌入式与单片机.md) | 993 | RTOS、MCU 生态、LVGL、MicroPython、调试与仿真工具 |
-| [硬件设计与 EDA](categories/04-硬件设计与EDA.md) | 335 | KiCad / EDA / CAD / PCB / FPGA 设计流程 |
-| [无线通信与感知](categories/05-无线通信与感知.md) | 287 | WiFi CSI、无线链路、IMU、GNSS 等感知与通信 |
+| [电磁仿真与超表面](categories/02-电磁仿真与超表面.md) | 255 | FDTD / CST / 超表面与电磁材料设计 |
+| [嵌入式与单片机](categories/03-嵌入式与单片机.md) | 1004 | RTOS、MCU 生态、LVGL、MicroPython、调试与仿真工具 |
+| [硬件设计与 EDA](categories/04-硬件设计与EDA.md) | 337 | KiCad / EDA / CAD / PCB / FPGA 设计流程 |
+| [无线通信与感知](categories/05-无线通信与感知.md) | 290 | WiFi CSI、无线链路、IMU、GNSS 等感知与通信 |
 | [AI Agent 与 LLM 工具链](categories/06-AIAgent与LLM工具链.md) | 182 | 编码 Agent、Skills、MCP、浏览器与自动化 |
 | [知识管理与笔记](categories/07-知识管理与笔记.md) | 33 | Obsidian、知识图谱、RAG、教程与书籍 |
 | [AI 模型与视觉](categories/08-AI模型与视觉.md) | 99 | 语音、视觉、模型训练 / 压缩 / 推理 |
 | [开发工具与系统资源](categories/09-开发工具与系统资源.md) | 50 | 系统工具、字体、容器、资源清单等 |
+| [待归类](categories/10-待归类.md) | 1 | 尚未归入上述分类的项目 |
 
 ## 目录结构
 

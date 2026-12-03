@@ -1,102 +1,102 @@
 [
  {
-  "url": "https://github.com/rolottr/bambu-bar",
-  "stars": 252,
-  "desc": "Bambu Lab 3D 打印机托盘监控：进度、耗材、喷嘴温度，覆盖 macOS/Windows/Linux 桌面，本地 MQTT 直连"
+  "url": "https://github.com/jlcjak/sonic_camera",
+  "stars": 61,
+  "desc": "开源硬件 64 通道超声声学相机（BOM 约 100 美元）：148.6 mm 斐波那契螺旋 MEMS 麦克风阵列 + Cyclone IV E FPGA 波束成形，KiCad 原理图与 Gerber 全开源"
  },
  {
-  "url": "https://github.com/fletto2/zoyi_gui",
-  "stars": 189,
-  "desc": "ZOYI ZT703S / ZT706S 手持示波器与万用表的桌面上位机，通过 SCPI 读取仪器波形，配合 OpenOSC 固件"
+  "url": "https://github.com/Sudhakaran7/esp32-wifi-radar",
+  "stars": 43,
+  "desc": "用一块 ESP32-C3 读路由器 WiFi CSI，80–100 次/秒采样 64 个子载波，实现穿墙人体感知与静止存在检测（无线感知、无摄像头），附浏览器 3D 可视化"
  },
  {
-  "url": "https://github.com/Power-Whittle/PowerWhittle",
-  "stars": 44,
-  "desc": "Rust 写的 2D/3D CNC 数控刀路设计与加工软件（Vectric Aspire 风格），直接导出 G-code"
+  "url": "https://github.com/pxcm/SampleBoot",
+  "stars": 39,
+  "desc": "Akai MPC Sample 采样器的一卡多系统启动选择器：开机旋转编码器切换原厂固件、Melodee、SampQOL 等自定义系统（嵌入式 Linux 引导固件）"
  },
  {
-  "url": "https://github.com/NVIDIA/cuRF",
-  "stars": 37,
-  "desc": "NVIDIA 的 CUDA 雷达信号处理库与回波仿真器，可生成雷达训练数据"
+  "url": "https://github.com/samerps/KiTherm",
+  "stars": 26,
+  "desc": "把 KiCad PCB 直接做三维热仿真：由版图与叠层生成网格，求解稳态/瞬态温度场，评估器件布局的散热与热耦合"
  },
  {
-  "url": "https://github.com/prusa3d/prusa-connect-homeassistant",
-  "stars": 35,
-  "desc": "Prusa 3D 打印机的 Home Assistant 集成，接自托管 Prusa Connect 取打印状态"
+  "url": "https://github.com/freelender/frost-gp5",
+  "stars": 25,
+  "desc": "Valeton GP-5 吉他效果器的自定义固件 Frost：重写嵌入式音频 DSP 与效果链信号处理"
  },
  {
-  "url": "https://github.com/iampaulc/open-camera-firmware",
-  "stars": 30,
-  "desc": "松下 Lumix 与徕卡相机的通用 firmware 逆向/魔改工具包，覆盖 30 多款机型（MT1993 平台）"
+  "url": "https://github.com/scerstt/PlayRX",
+  "stars": 21,
+  "desc": "用 USB WiFi 网卡做低延迟 FPV 模拟接收机（Windows/Linux/macOS）：把普通无线网卡变成穿越机图传接收端"
  },
  {
-  "url": "https://github.com/lyq1996/rtl9617c-uboot",
+  "url": "https://github.com/decoryah/Arcade-Atomiswave_MiSTer",
+  "stars": 19,
+  "desc": "MiSTer FPGA 平台的 Sammy Atomiswave 街机核心：SystemVerilog/Verilog 实现，含 Cyclone V 时序约束与 Verilator 仿真"
+ },
+ {
+  "url": "https://github.com/crysister/rtl9617c-immortalwrt",
   "stars": 18,
-  "desc": "Realtek RTL9617C（Taurus）PON SoC 的 U-Boot bootloader 移植"
+  "desc": "Realtek RTL9617C（Taurus）PON SoC 的 ImmortalWrt 移植：内核 6.18 目标与驱动、解耦的 LuCI 软件包源（嵌入式路由与光网络固件）"
  },
  {
-  "url": "https://github.com/percyff-go/ai4fpv",
-  "stars": 16,
-  "desc": "基于 OSS CAD Suite 的 RTL 形式验证 MCP 服务器，配套 agent 技能"
+  "url": "https://github.com/bertel2020/HA-Device-Proxy",
+  "stars": 18,
+  "desc": "Home Assistant 插件：把一个串口/USB 设备（Modbus TCP/RTU、RS485、1-Wire、EnOcean 现场总线）同时共享给多个程序，充当 Modbus 代理与 ser2net"
  },
  {
-  "url": "https://github.com/toolpath/chatter",
-  "stars": 16,
-  "desc": "局域网内监控 CNC 数控机床：运行状态、程序、主轴负载、报警与文件传输"
+  "url": "https://github.com/FlyFish-go/IPQ50XX-Uboot",
+  "stars": 18,
+  "desc": "给高通 IPQ50xx 路由器换一个好用的 U-Boot 引导固件：网页救砖、仿原厂双系统、写入前逐项校验（嵌入式 Linux）"
  },
  {
-  "url": "https://github.com/ismael-figueiredo/cnc-simulator",
+  "url": "https://github.com/alphafox02/thaumas",
   "stars": 15,
-  "desc": "开源 CNC 仿真器，无机床也能练 G-code：车床/加工中心、Fanuc 与 Mitsubishi 控制器"
+  "desc": "独立式 Iridium ACARS 接收机，面向 Pluto 系列 SDR 软件无线电：离线解调铱星下行信号"
  },
  {
-  "url": "https://github.com/yd1ruh/ar-dsb",
+  "url": "https://github.com/rolanddd-hu/BreakoutCNC",
   "stars": 15,
-  "desc": "ADS-B 航空目标的增强现实显示，把无线接收机解出的航班叠加到实景"
+  "desc": "免费开源数控（CNC）控制软件，支持铣床/雕刻机/等离子与激光切割，Mach3 的替代方案"
  },
  {
-  "url": "https://github.com/Jackv-makes/nRF52-PoGoPP-Emu",
+  "url": "https://github.com/mjonuschat/wobblescope",
   "stars": 14,
-  "desc": "在 nRF52 上模拟 Pokémon GO Plus+ 外设，复刻 BLE 配对与交互协议"
+  "desc": "Klipper 3D 打印机的共振测试与分析服务：由加速度计数据自动识别共振频率并生成 input shaper 整定建议"
  },
  {
-  "url": "https://github.com/LAUWIJ/CNC-Monitoring",
+  "url": "https://github.com/baes-cloud/ha-rmm-replay",
   "stars": 13,
-  "desc": "FANUC、SINUMERIK、HEIDENHAIN 数控机床的监控面板"
+  "desc": "Home Assistant 的毫米波雷达（LD2450）空间活动记录与回放：连续 24–48 小时记录人体感知轨迹并支持时间轴回放"
  },
  {
-  "url": "https://github.com/sveggeth/creality-touchscreen-klipper",
+  "url": "https://github.com/bve/OpenOSC-RetroGo",
+  "stars": 13,
+  "desc": "把开源示波器固件 OpenOSC 与 Retro-Go 模拟器合体的固件（ZT703S / ZT706S 示波表，STM32H7）：一台手持示波表兼复古游戏机"
+ },
+ {
+  "url": "https://github.com/mealycpp/verilog-600",
   "stars": 12,
-  "desc": "Ender S1 Pro 触摸屏的 KlipperScreen 插件，跑在 Klipper 固件上"
+  "desc": "600 道数字电路 Verilog 设计练习题（含逐题讲解）：看电路图写代码、看波形判断逻辑，适合 RTL 入门自测"
  },
  {
-  "url": "https://github.com/Andymas82/QianNiao-FH8616-Camera-Research",
-  "stars": 12,
-  "desc": "6 美元 Wi-Fi PTZ 摄像头的逆向：RTSP/ONVIF、嵌入式 Linux、固件提取与本地控制"
- },
- {
-  "url": "https://github.com/Nimrasol/KlipperSnapmakerJ1",
+  "url": "https://github.com/mahmutbegovic/cpp-embedded-guidelines",
   "stars": 11,
-  "desc": "Snapmaker J1 IDEX 3D 打印机的 Klipper 固件移植，替换原 Marlin"
+  "desc": "面向单片机固件的 C++ 编码规范（开发者与 AI 编码助手共用）：嵌入式 C++ 最佳实践"
  },
  {
-  "url": "https://github.com/chopper1026/mogo-e4p",
+  "url": "https://github.com/hyoseokp/SPECTRA-RCWA",
   "stars": 11,
-  "desc": "为 Metalio E-INK4 Plus 电子纸阅读器写的固件：EPUB/TXT、自定义排版、无线传书"
+  "desc": "面向超表面/超材料设计的可微 GPU RCWA 电磁仿真求解器（PyTorch）：免特征分解傅里叶模态法 + 伴随梯度，单卡 0.25 s 完成 144 次带梯度求解，支持逆向设计"
  },
  {
-  "url": "https://github.com/Tito1337/matter-reflex",
-  "stars": 11,
-  "desc": "用 Thread 连接的 ESP32-C6 让 Matter 按键在 Home Assistant 掉线时仍可用，嵌入式固件侧兜底"
- },
- {
-  "url": "https://github.com/NutHero/SimpleCAT-EtherCAT-MasterV1.0.0",
+  "url": "https://github.com/bzr2915/clay",
   "stars": 10,
-  "desc": "基于 SOEM 的轻量 EtherCAT 主站，Visual Studio 工程"
+  "desc": "开源 EDA 工具：意图驱动的模拟电路编译器 + C++20 布局布线（PnR）引擎，面向 SKY130 / GF180MCU 开源工艺，从电路意图直接生成 GDSII（ASP-DAC '27）"
  },
  {
-  "url": "https://github.com/ducati1198/WM_Ultra_Vanilla_Klipper",
+  "url": "https://github.com/freegroup/CncCraft",
   "stars": 10,
-  "desc": "让 WonderMaker ZR Ultra-S/Ultra 跑原版 Klipper 与 Moonraker，附现成配置与宏"
+  "desc": "Rust/egui 写的开源数控（CNC）设计与加工软件：画图形 → 生成刀路 → 三维预览 → 导出 G-code"
  }
 ]
