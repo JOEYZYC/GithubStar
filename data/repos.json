@@ -11279,20 +11279,6 @@
    ]
   },
   {
-   "full_name": "samerps/KiTherm",
-   "url": "https://github.com/samerps/KiTherm",
-   "description": "把 KiCad PCB 直接做三维热仿真：由版图与叠层生成网格，求解稳态/瞬态温度场，评估器件布局的散热与热耦合",
-   "language": "",
-   "stars": 26,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-04",
-   "category": "电磁仿真与超表面",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "Lex669/LumericalFDTD-skill",
    "url": "https://github.com/Lex669/LumericalFDTD-skill",
    "description": "Lumerical FDTD 自动化仿真 skill",
@@ -11753,20 +11739,6 @@
    "hot_dates": [
     "2026-10-14"
    ]
-  },
-  {
-   "full_name": "decoryah/Arcade-Atomiswave_MiSTer",
-   "url": "https://github.com/decoryah/Arcade-Atomiswave_MiSTer",
-   "description": "MiSTer FPGA 平台的 Sammy Atomiswave 街机核心：SystemVerilog/Verilog 实现，含 Cyclone V 时序约束与 Verilator 仿真",
-   "language": "",
-   "stars": 19,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-04",
-   "category": "电磁仿真与超表面",
-   "applicable": "",
-   "note": ""
   },
   {
    "full_name": "zhaosih/ChatEM",
@@ -12577,7 +12549,14 @@
    "added_at": "2026-12-04",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "eye1patch/merlin",
@@ -25260,7 +25239,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "fotonik-sk/stm32n6-speech-recognition",
@@ -25682,7 +25668,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "lvgl/lvgl_project_creator",
@@ -27818,7 +27811,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "ruvnet/rvcsi",
@@ -29651,7 +29651,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "FlyFish-go/IPQ50XX-Uboot",
@@ -29665,7 +29672,35 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
+  },
+  {
+   "full_name": "bertel2020/HA-Device-Proxy",
+   "url": "https://github.com/bertel2020/HA-Device-Proxy",
+   "description": "Home Assistant 插件：把一个串口/USB 设备（Modbus TCP/RTU、RS485、1-Wire、EnOcean 现场总线）同时共享给多个程序，充当 Modbus 代理与 ser2net",
+   "language": "",
+   "stars": 18,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-04",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "alexex1993/mcu-skills",
@@ -30749,7 +30784,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "cytstudiooo/cytstudio",
@@ -31133,7 +31175,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "sixblade325/WaterHand-Processor-Development-Skills",
@@ -31651,7 +31700,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "kavishka-dot/vulcan-os",
@@ -32861,7 +32917,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "caesar-empereur/esp32p4-2inch-amoled-lvgl",
@@ -33715,20 +33778,6 @@
    ]
   },
   {
-   "full_name": "bzr2915/clay",
-   "url": "https://github.com/bzr2915/clay",
-   "description": "开源 EDA 工具：意图驱动的模拟电路编译器 + C++20 布局布线（PnR）引擎，面向 SKY130 / GF180MCU 开源工艺，从电路意图直接生成 GDSII（ASP-DAC '27）",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-04",
-   "category": "嵌入式与单片机",
-   "applicable": "",
-   "note": ""
-  },
-  {
    "full_name": "freegroup/CncCraft",
    "url": "https://github.com/freegroup/CncCraft",
    "description": "Rust/egui 写的开源数控（CNC）设计与加工软件：画图形 → 生成刀路 → 三维预览 → 导出 G-code",
@@ -33740,7 +33789,14 @@
    "added_at": "2026-12-04",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "hqy123-git/rk3568-lvgl-project",
@@ -38539,7 +38595,14 @@
    "added_at": "2026-12-04",
    "category": "硬件设计与 EDA",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "cormoran/dya-dash-keyboard",
@@ -39503,6 +39566,27 @@
    ]
   },
   {
+   "full_name": "samerps/KiTherm",
+   "url": "https://github.com/samerps/KiTherm",
+   "description": "把 KiCad PCB 直接做三维热仿真：由版图与叠层生成网格，求解稳态/瞬态温度场，评估器件布局的散热与热耦合",
+   "language": "",
+   "stars": 26,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-04",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
+  },
+  {
    "full_name": "balmerdx/BalmerDX_VNA",
    "url": "https://github.com/balmerdx/BalmerDX_VNA",
    "description": "10kHz 至 180MHz 矢量网络分析仪硬件项目",
@@ -39899,6 +39983,27 @@
    ],
    "hot_dates": [
     "2026-11-30"
+   ]
+  },
+  {
+   "full_name": "decoryah/Arcade-Atomiswave_MiSTer",
+   "url": "https://github.com/decoryah/Arcade-Atomiswave_MiSTer",
+   "description": "MiSTer FPGA 平台的 Sammy Atomiswave 街机核心：SystemVerilog/Verilog 实现，含 Cyclone V 时序约束与 Verilator 仿真",
+   "language": "",
+   "stars": 19,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-04",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
    ]
   },
   {
@@ -40858,7 +40963,14 @@
    "added_at": "2026-12-04",
    "category": "硬件设计与 EDA",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "ckflight/RF_SIGNAL_GENERATOR_HARDWARE",
@@ -40942,6 +41054,27 @@
    ],
    "hot_dates": [
     "2026-11-27"
+   ]
+  },
+  {
+   "full_name": "bzr2915/clay",
+   "url": "https://github.com/bzr2915/clay",
+   "description": "开源 EDA 工具：意图驱动的模拟电路编译器 + C++20 布局布线（PnR）引擎，面向 SKY130 / GF180MCU 开源工艺，从电路意图直接生成 GDSII（ASP-DAC '27）",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-04",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
    ]
   },
   {
@@ -45890,7 +46023,14 @@
    "added_at": "2026-12-04",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "GREAT-ISAC/CSI-MAE",
@@ -46450,7 +46590,14 @@
    "added_at": "2026-12-04",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "loganzarov-alt/D325f-SDR",
@@ -46674,7 +46821,14 @@
    "added_at": "2026-12-04",
    "category": "无线通信与感知",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-04"
+   ]
   },
   {
    "full_name": "KI3P/VWS-SDR",
@@ -47290,7 +47444,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 315903,
+   "stars": 315904,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -47451,7 +47605,7 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 154154,
+   "stars": 154155,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -47658,7 +47812,7 @@
    "url": "https://github.com/D4Vinci/Scrapling",
    "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
    "language": "Python",
-   "stars": 107857,
+   "stars": 107858,
    "topics": [
     "ai",
     "ai-scraping",
@@ -47692,7 +47846,7 @@
    "url": "https://github.com/tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 102939,
+   "stars": 102941,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -47806,7 +47960,7 @@
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 88481,
+   "stars": 88482,
    "topics": [
     "agent-orchestration",
     "agents",
@@ -47929,7 +48083,7 @@
    "url": "https://github.com/blader/humanizer",
    "description": "Agent skill that removes signs of AI-generated writing from text",
    "language": "Python",
-   "stars": 76707,
+   "stars": 76709,
    "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -48189,7 +48343,7 @@
    "url": "https://github.com/lightpanda-io/browser",
    "description": "Lightpanda: the headless browser designed for AI and automation",
    "language": "Zig",
-   "stars": 42869,
+   "stars": 42870,
    "topics": [
     "browser",
     "browser-automation",
@@ -49004,7 +49158,7 @@
    "url": "https://github.com/janestreet/agent_skills",
    "description": "Agent skills",
    "language": "",
-   "stars": 15260,
+   "stars": 15261,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -54946,20 +55100,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "bertel2020/HA-Device-Proxy",
-   "url": "https://github.com/bertel2020/HA-Device-Proxy",
-   "description": "Home Assistant 插件：把一个串口/USB 设备（Modbus TCP/RTU、RS485、1-Wire、EnOcean 现场总线）同时共享给多个程序，充当 Modbus 代理与 ser2net",
-   "language": "",
-   "stars": 18,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-04",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]

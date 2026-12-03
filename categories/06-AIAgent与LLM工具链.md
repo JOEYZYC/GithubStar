@@ -12,7 +12,7 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 ---
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-`★315,903 · JavaScript · ⭐ 已 star`
+`★315,904 · JavaScript · ⭐ 已 star`
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 > 收录日期：2026-09-13
 
@@ -70,7 +70,7 @@ An AI skill that provides design intelligence for building professional UI/UX ac
 ---
 
 #### [stablyai/orca](https://github.com/stablyai/orca)
-`★154,154 · TypeScript · ⭐ 已 star`
+`★154,155 · TypeScript · ⭐ 已 star`
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 ---
 
 #### [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)
-`★107,857 · Python · ⭐ 已 star`
+`★107,858 · Python · ⭐ 已 star`
 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 > 收录日期：2026-09-13
 
 ---
 
 #### [tt-a1i/archify](https://github.com/tt-a1i/archify)
-`★102,939 · JavaScript · ⭐ 已 star`
+`★102,941 · JavaScript · ⭐ 已 star`
 Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 > 收录日期：2026-10-01
 
@@ -176,7 +176,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 ---
 
 #### [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-`★88,481 · TypeScript · ⭐ 已 star`
+`★88,482 · TypeScript · ⭐ 已 star`
 The best way to control Claude Code, Codex and more from any computer or phone
 > 收录日期：2026-12-02
 
@@ -215,7 +215,7 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 ---
 
 #### [blader/humanizer](https://github.com/blader/humanizer)
-`★76,707 · Python · ⭐ 已 star`
+`★76,709 · Python · ⭐ 已 star`
 Agent skill that removes signs of AI-generated writing from text
 > 收录日期：2026-09-29
 
@@ -303,7 +303,7 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 ---
 
 #### [lightpanda-io/browser](https://github.com/lightpanda-io/browser)
-`★42,869 · Zig · ⭐ 已 star`
+`★42,870 · Zig · ⭐ 已 star`
 Lightpanda: the headless browser designed for AI and automation
 > 收录日期：2026-09-13
 
@@ -597,7 +597,7 @@ Obsidian 内的 AI 助手集成，把 LLM 直接放进笔记工作流
 ---
 
 #### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-`★15,260 · ⭐ 已 star`
+`★15,261 · ⭐ 已 star`
 Agent skills
 > 收录日期：2026-12-03
 

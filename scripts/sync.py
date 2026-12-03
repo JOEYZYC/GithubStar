@@ -1306,6 +1306,15 @@ OVERRIDES: dict[str, str] = {
     "fletto2/zoyi_gui": "硬件设计与 EDA",
     # 无线通信与感知（ADS-B 接收 + AR 叠加，与其它 ADS-B 接收件同口径）
     "yd1ruh/ar-dsb": "无线通信与感知",
+    # ---- 2026-12-04 ----
+    # 嵌入式与单片机（Modbus/serial 工业总线代理，description 无规则词会落待归类；与 Serial-Studio 同口径）
+    "bertel2020/HA-Device-Proxy": "嵌入式与单片机",
+    # 硬件设计与 EDA（KiCad PCB 三维热仿真，被「仿真」误进电磁仿真）
+    "samerps/KiTherm": "硬件设计与 EDA",
+    # 硬件设计与 EDA（MiSTer FPGA 街机核心，SystemVerilog/HDL 口径，被「仿真」误进电磁仿真）
+    "decoryah/Arcade-Atomiswave_MiSTer": "硬件设计与 EDA",
+    # 硬件设计与 EDA（模拟电路编译器 + 版图 PnR 引擎，EDA 口径）
+    "bzr2915/clay": "硬件设计与 EDA",
 }
 
 UNCLASSIFIED = "待归类"

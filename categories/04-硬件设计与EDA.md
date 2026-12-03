@@ -1,6 +1,6 @@
 # 硬件设计与 EDA
 
-> 共 337 个项目 · 数据更新时间 2026-12-04 · [返回总览](../README.md)
+> 共 340 个项目 · 数据更新时间 2026-12-04 · [返回总览](../README.md)
 
 ---
 
@@ -1649,8 +1649,9 @@ MCP server that lets any AI app design real, orderable KiCad boards: schematic, 
 ---
 
 #### [jlcjak/sonic_camera](https://github.com/jlcjak/sonic_camera)
-`★61 · 🔥 热点推荐`
+`★61 · ⭐🔥 已 star + 热点推荐`
 开源硬件 64 通道超声声学相机（BOM 约 100 美元）：148.6 mm 斐波那契螺旋 MEMS 麦克风阵列 + Cyclone IV E FPGA 波束成形，KiCad 原理图与 Gerber 全开源
+> 热点推荐于 2026-12-04
 > 收录日期：2026-12-04
 
 ---
@@ -2021,6 +2022,14 @@ Windows 洞洞板/万用板布局工具：先排电路走线与焊盘再动手�
 
 ---
 
+#### [samerps/KiTherm](https://github.com/samerps/KiTherm)
+`★26 · ⭐🔥 已 star + 热点推荐`
+把 KiCad PCB 直接做三维热仿真：由版图与叠层生成网格，求解稳态/瞬态温度场，评估器件布局的散热与热耦合
+> 热点推荐于 2026-12-04
+> 收录日期：2026-12-04
+
+---
+
 #### [balmerdx/BalmerDX_VNA](https://github.com/balmerdx/BalmerDX_VNA)
 `★26 · ⭐🔥 已 star + 热点推荐`
 10kHz 至 180MHz 矢量网络分析仪硬件项目
@@ -2170,6 +2179,14 @@ Sipeed SLogic16U3 USB3 逻辑分析仪的 LiteX FPGA gateware 与工具（仪器
 ZOYI ZT703S/ZT706S 示波器的浏览器控制面板（OpenOSC 固件）：波形、信号源与伯德图
 > 热点推荐于 2026-11-30
 > 收录日期：2026-11-30
+
+---
+
+#### [decoryah/Arcade-Atomiswave_MiSTer](https://github.com/decoryah/Arcade-Atomiswave_MiSTer)
+`★19 · ⭐🔥 已 star + 热点推荐`
+MiSTer FPGA 平台的 Sammy Atomiswave 街机核心：SystemVerilog/Verilog 实现，含 Cyclone V 时序约束与 Verilator 仿真
+> 热点推荐于 2026-12-04
+> 收录日期：2026-12-04
 
 ---
 
@@ -2534,8 +2551,9 @@ MiSTer 与 SoCKit 上的 CPS3 街机核心（Verilog，GPL-3.0）
 ---
 
 #### [mealycpp/verilog-600](https://github.com/mealycpp/verilog-600)
-`★12 · 🔥 热点推荐`
+`★12 · ⭐🔥 已 star + 热点推荐`
 600 道数字电路 Verilog 设计练习题（含逐题讲解）：看电路图写代码、看波形判断逻辑，适合 RTL 入门自测
+> 热点推荐于 2026-12-04
 > 收录日期：2026-12-04
 
 ---
@@ -2569,6 +2587,14 @@ GPU 加速的 GDSII / OASIS 版图查看器（C++ 编译为 WebAssembly），VS 
 开箱即用的 Verilog/SystemVerilog IDE：实时语法检查、综合与波形生成
 > 热点推荐于 2026-11-27
 > 收录日期：2026-11-27
+
+---
+
+#### [bzr2915/clay](https://github.com/bzr2915/clay)
+`★10 · ⭐🔥 已 star + 热点推荐`
+开源 EDA 工具：意图驱动的模拟电路编译器 + C++20 布局布线（PnR）引擎，面向 SKY130 / GF180MCU 开源工艺，从电路意图直接生成 GDSII（ASP-DAC '27）
+> 热点推荐于 2026-12-04
+> 收录日期：2026-12-04
 
 ---
 
