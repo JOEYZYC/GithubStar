@@ -1,18 +1,18 @@
 # 硬件设计与 EDA
 
-> 共 340 个项目 · 数据更新时间 2026-12-04 · [返回总览](../README.md)
+> 共 340 个项目 · 数据更新时间 2026-12-05 · [返回总览](../README.md)
 
 ---
 
 #### [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD)
-`★36,027 · C++ · ⭐ 已 star`
+`★36,083 · C++ · ⭐ 已 star`
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 > 收录日期：2026-09-27
 
 ---
 
 #### [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft)
-`★19,735 · Rust · ⭐ 已 star`
+`★19,871 · Rust · ⭐ 已 star`
 SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.
 > 收录日期：2026-10-17
 
@@ -75,7 +75,7 @@ KiCad/Altium 交互式网页 BOM，手工贴装时高亮板面元件位置
 ---
 
 #### [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio)
-`★4,412 · Rust · ⭐ 已 star`
+`★4,424 · Rust · ⭐ 已 star`
 A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering
 > 收录日期：2026-09-13
 
@@ -138,14 +138,14 @@ Icarus Verilog 开源仿真器，轻量、跨平台，适合教学与小规模 R
 ---
 
 #### [neka-nat/freecad-mcp](https://github.com/neka-nat/freecad-mcp)
-`★3,585 · Python · ⭐ 已 star`
+`★3,599 · Python · ⭐ 已 star`
 FreeCAD MCP(Model Context Protocol) server
 > 收录日期：2026-09-27
 
 ---
 
 #### [Open-Cascade-SAS/OCCT](https://github.com/Open-Cascade-SAS/OCCT)
-`★3,240 · C++ · ⭐ 已 star`
+`★3,243 · C++ · ⭐ 已 star`
 OCCT is an open-source software development platform for 3D CAD, CAM, CAE.
 > 收录日期：2026-09-13
 
@@ -311,7 +311,7 @@ CHIPS Alliance 的 SystemVerilog 工具套件，含解析器、Linter、格式�
 ---
 
 #### [Bastardkb/Charybdis](https://github.com/Bastardkb/Charybdis)
-`★1,881 · ⭐ 已 star`
+`★1,882 · ⭐ 已 star`
 > 收录日期：2026-10-28
 
 ---
@@ -515,6 +515,13 @@ KiCad/STEP 电路板查看器与硬件开发工具，可交给 AI 代理做确�
 
 ---
 
+#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
+`★823 · C · ⭐ 已 star`
+USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
+> 收录日期：2026-11-12
+
+---
+
 #### [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent)
 `★814 · ⭐🔥 已 star + 热点推荐`
 嘉立创 EDA 专业版自动化：typed 原理图/PCB 动作，CLI、Agent Skill、stdio MCP 三种接入，让 AI 直接画板
@@ -536,13 +543,6 @@ KiCad/STEP 电路板查看器与硬件开发工具，可交给 AI 代理做确�
 Z80 开源硅实现：目标是做出流片验证、引脚兼容的经典 Z80 替代品，观察开源 CPU 从 HDL 到硅的全流程
 > 热点推荐于 2026-10-04
 > 收录日期：2026-10-04
-
----
-
-#### [RemiFM/USB-LiDAR-VL53L9](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-`★764 · C · ⭐ 已 star`
-USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) & 6-axis IMU
-> 收录日期：2026-11-12
 
 ---
 
@@ -650,18 +650,18 @@ KiCad 插件与资源精选清单
 
 ---
 
+#### [mercedes-benz/ardep](https://github.com/mercedes-benz/ardep)
+`★593 · C · ⭐ 已 star`
+Software and Hardware Production Files of the Automotive Rapid DEvelopment Platform (ARDEP)
+> 收录日期：2026-09-13
+
+---
+
 #### [8bitworkshop/8bitworkshop](https://github.com/8bitworkshop/8bitworkshop)
 `★592 · ⭐🔥 已 star + 热点推荐`
 浏览器里的 8 位机与 Verilog 开发 IDE，可直接编写、仿真复古硬件与 FPGA 逻辑
 > 热点推荐于 2026-11-05
 > 收录日期：2026-11-05
-
----
-
-#### [mercedes-benz/ardep](https://github.com/mercedes-benz/ardep)
-`★592 · C · ⭐ 已 star`
-Software and Hardware Production Files of the Automotive Rapid DEvelopment Platform (ARDEP)
-> 收录日期：2026-09-13
 
 ---
 
@@ -794,7 +794,7 @@ KiCad 自动布线工具集，Python + Rust 实现
 ---
 
 #### [BackplaneWorks/kistack](https://github.com/BackplaneWorks/kistack)
-`★436 · Python · ⭐ 已 star`
+`★438 · Python · ⭐ 已 star`
 KiStack is a HUMAN WRITTEN bunch of skills for KiCad
 > 收录日期：2026-10-27
 
@@ -904,17 +904,17 @@ eFPGA 生成器与配套 CAD 工具链
 
 ---
 
+#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
+`★300 · C++ · ⭐ 已 star`
+> 收录日期：2026-09-13
+
+---
+
 #### [mflowgen/mflowgen](https://github.com/mflowgen/mflowgen)
 `★299 · ⭐🔥 已 star + 热点推荐`
 模块化 ASIC/FPGA 流程生成器
 > 热点推荐于 2026-10-05
 > 收录日期：2026-10-05
-
----
-
-#### [sl4v3k/Shapr3d_crack](https://github.com/sl4v3k/Shapr3d_crack)
-`★299 · C++ · ⭐ 已 star`
-> 收录日期：2026-09-13
 
 ---
 

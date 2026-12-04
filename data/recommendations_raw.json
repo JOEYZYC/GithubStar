@@ -1,102 +1,102 @@
 [
  {
-  "url": "https://github.com/jlcjak/sonic_camera",
-  "stars": 61,
-  "desc": "开源硬件 64 通道超声声学相机（BOM 约 100 美元）：148.6 mm 斐波那契螺旋 MEMS 麦克风阵列 + Cyclone IV E FPGA 波束成形，KiCad 原理图与 Gerber 全开源"
+  "url": "https://github.com/sunsky007007-tech/sky-memo",
+  "stars": 149,
+  "desc": "ESP32-S3 电子纸口袋语音笔记固件：按住 BOOT 说话，录音上传阿里云百炼 ASR 转写并自动分类成日历/待办/笔记存 SD 卡，本地网页查看、可语音问答"
  },
  {
-  "url": "https://github.com/Sudhakaran7/esp32-wifi-radar",
-  "stars": 43,
-  "desc": "用一块 ESP32-C3 读路由器 WiFi CSI，80–100 次/秒采样 64 个子载波，实现穿墙人体感知与静止存在检测（无线感知、无摄像头），附浏览器 3D 可视化"
+  "url": "https://github.com/yes999zc/home-mate",
+  "stars": 130,
+  "desc": "纯 Rust 边缘语音大脑（小瑞 Home Mate）：语音运行时直接跑进 ARM64 智能音箱（Echo Dot 2 / 小米 LX06），并作 Linux、ESP32-S3 屏与安卓网关的多网关中枢（嵌入式本地 AI）"
  },
  {
-  "url": "https://github.com/pxcm/SampleBoot",
-  "stars": 39,
-  "desc": "Akai MPC Sample 采样器的一卡多系统启动选择器：开机旋转编码器切换原厂固件、Melodee、SampQOL 等自定义系统（嵌入式 Linux 引导固件）"
+  "url": "https://github.com/arwidcool/BetterSPICE",
+  "stars": 101,
+  "desc": "开源电路仿真器（Rust + Tauri）：边画原理图边实时仿真，导线显示实时电压，SPICE 分析结果与 ngspice 对齐；可导入 KiCad / EasyEDA / LTspice，跑在 Windows/macOS/Linux 与浏览器"
  },
  {
-  "url": "https://github.com/samerps/KiTherm",
+  "url": "https://github.com/josusanmartin/wirelingo",
+  "stars": 34,
+  "desc": "可编程协议仿真 ASIC（Tiny Tapeout 流片，IHP SG13CMOS5L 芯片），Jane Street ASIC 竞赛作品：用 RTL 实现硬件协议收发仿真"
+ },
+ {
+  "url": "https://github.com/HenrikBiscuit/lindby-velua-rf-bridge",
+  "stars": 32,
+  "desc": "逆向 Lindby Velua 2.4 GHz 灯具遥控协议：ESP32 + CC2500 发射机复现，并完整记录「丢失前导码」的调试过程（射频 / 无线）"
+ },
+ {
+  "url": "https://github.com/brentius/asiclib",
+  "stars": 27,
+  "desc": "开源 ASIC 形式化验证工具库（Python + Lean）：把 Yosys 展开的 Verilog/SystemVerilog 转换成逐步硬件模型，用 SAT 与 IC3 模型检查器证明 RTL 与网表等价"
+ },
+ {
+  "url": "https://github.com/baykalsarioglu/eeenhub-open-labs",
   "stars": 26,
-  "desc": "把 KiCad PCB 直接做三维热仿真：由版图与叠层生成网格，求解稳态/瞬态温度场，评估器件布局的散热与热耦合"
+  "desc": "浏览器内的电气工程开放实验平台：VLSI Studio（CMOS 版图、开源 PDK、LVS/ECO、SPICE、RF/噪声）与 EM Studio（WebGL2 电磁仿真、FDTD/FEM）"
  },
  {
-  "url": "https://github.com/freelender/frost-gp5",
-  "stars": 25,
-  "desc": "Valeton GP-5 吉他效果器的自定义固件 Frost：重写嵌入式音频 DSP 与效果链信号处理"
+  "url": "https://github.com/lyq1996/rtl9617c-openwrt",
+  "stars": 26,
+  "desc": "Realtek RTL9617C（Taurus）PON 光网络 SoC 芯片的 OpenWrt 完整移植：Linux 6.18 内核目标与驱动、可写文件系统与包管理（嵌入式路由固件）"
  },
  {
-  "url": "https://github.com/scerstt/PlayRX",
+  "url": "https://github.com/crysister/rtl9617c-packages",
+  "stars": 24,
+  "desc": "OpenWrt / ImmortalWrt 的 RTL9617C LuCI 软件包源聚合：用 Git 子模块解耦各包，配套嵌入式路由固件"
+ },
+ {
+  "url": "https://github.com/v9x-labs/v90d",
+  "stars": 23,
+  "desc": "Grandstream HT802 的拨号服务器固件：真调制解调器从电话口拨入、从以太网口得到 PPP 上网（嵌入式网络固件，复古拨号玩法）"
+ },
+ {
+  "url": "https://github.com/Hercules-Zhaoziyi/mi8-dualboot-lab",
+  "stars": 22,
+  "desc": "小米 8（dipper）双系统启动实验：LVGL 启动菜单 UI、原生字库与 SVG 素材、UEFI/EDK2 固件组件与可复现实验文档（嵌入式）"
+ },
+ {
+  "url": "https://github.com/c1osed1/yandex-station-mini2-toolkit",
   "stars": 21,
-  "desc": "用 USB WiFi 网卡做低延迟 FPV 模拟接收机（Windows/Linux/macOS）：把普通无线网卡变成穿越机图传接收端"
+  "desc": "Yandex Station Mini 2（YNDX-00020）无线智能音箱工具箱：Root/ADB/SSH、AirPlay 与 fastfetch，预编译 armv7 二进制一键安装（嵌入式 Linux / Buildroot）"
  },
  {
-  "url": "https://github.com/decoryah/Arcade-Atomiswave_MiSTer",
-  "stars": 19,
-  "desc": "MiSTer FPGA 平台的 Sammy Atomiswave 街机核心：SystemVerilog/Verilog 实现，含 Cyclone V 时序约束与 Verilator 仿真"
+  "url": "https://github.com/Jack-bin183/openwrt-Mu5250",
+  "stars": 17,
+  "desc": "中兴 U60 Pro（骁龙 X75 + WCN7851）的 OpenWrt 25.12.6 单用户态无损接管：零刷写分区双系统切换、320×480 触控小屏 60 FPS 纯 C 渲染、5G 射频与频段锁定（嵌入式路由固件）"
  },
  {
-  "url": "https://github.com/crysister/rtl9617c-immortalwrt",
-  "stars": 18,
-  "desc": "Realtek RTL9617C（Taurus）PON SoC 的 ImmortalWrt 移植：内核 6.18 目标与驱动、解耦的 LuCI 软件包源（嵌入式路由与光网络固件）"
- },
- {
-  "url": "https://github.com/bertel2020/HA-Device-Proxy",
-  "stars": 18,
-  "desc": "Home Assistant 插件：把一个串口/USB 设备（Modbus TCP/RTU、RS485、1-Wire、EnOcean 现场总线）同时共享给多个程序，充当 Modbus 代理与 ser2net"
- },
- {
-  "url": "https://github.com/FlyFish-go/IPQ50XX-Uboot",
-  "stars": 18,
-  "desc": "给高通 IPQ50xx 路由器换一个好用的 U-Boot 引导固件：网页救砖、仿原厂双系统、写入前逐项校验（嵌入式 Linux）"
- },
- {
-  "url": "https://github.com/alphafox02/thaumas",
+  "url": "https://github.com/applefreak/wt41n0-buildroot",
   "stars": 15,
-  "desc": "独立式 Iridium ACARS 接收机，面向 Pluto 系列 SDR 软件无线电：离线解调铱星下行信号"
+  "desc": "为 Zebra WT41N0 腕戴工控终端做 Buildroot 嵌入式 Linux 移植，生成可刷写的固件镜像"
  },
  {
-  "url": "https://github.com/rolanddd-hu/BreakoutCNC",
-  "stars": 15,
-  "desc": "免费开源数控（CNC）控制软件，支持铣床/雕刻机/等离子与激光切割，Mach3 的替代方案"
- },
- {
-  "url": "https://github.com/mjonuschat/wobblescope",
+  "url": "https://github.com/mastomato/AlphaPi-OneS-4in1",
   "stars": 14,
-  "desc": "Klipper 3D 打印机的共振测试与分析服务：由加速度计数据自动识别共振频率并生成 input shaper 整定建议"
+  "desc": "ESP32-S2R2 小屏桌面一体机固件（160×128）：小智语音唤醒、四款离线小游戏、网络电台、计时/秒表/节拍器，带手机网页后台（约 5 合 1）"
  },
  {
-  "url": "https://github.com/baes-cloud/ha-rmm-replay",
+  "url": "https://github.com/Angrtoy/openwrt",
   "stars": 13,
-  "desc": "Home Assistant 的毫米波雷达（LD2450）空间活动记录与回放：连续 24–48 小时记录人体感知轨迹并支持时间轴回放"
+  "desc": "SoftBank Air 6（MediaTek T830 / MT6990）的 OpenWrt Linux 6.18.65 固件：Aurora 主题、EN/JA/ZH 自动 i18n、原生 V86.P56 5G 无线基带与零变砖 A/B OTA（嵌入式路由固件）"
  },
  {
-  "url": "https://github.com/bve/OpenOSC-RetroGo",
-  "stars": 13,
-  "desc": "把开源示波器固件 OpenOSC 与 Retro-Go 模拟器合体的固件（ZT703S / ZT706S 示波表，STM32H7）：一台手持示波表兼复古游戏机"
- },
- {
-  "url": "https://github.com/mealycpp/verilog-600",
+  "url": "https://github.com/PetervdPerk/Open-Ensemble",
   "stars": 12,
-  "desc": "600 道数字电路 Verilog 设计练习题（含逐题讲解）：看电路图写代码、看波形判断逻辑，适合 RTL 入门自测"
+  "desc": "ESP32-C5 开源接收机：用芯片无线电调试口读原始 IQ，复现三星 HW-Q990F 条形音响的 5.8 GHz RSL-SRD 后置音箱无线链路，让任意音箱变无线环绕，只收不发（射频 / 无线）"
  },
  {
-  "url": "https://github.com/mahmutbegovic/cpp-embedded-guidelines",
-  "stars": 11,
-  "desc": "面向单片机固件的 C++ 编码规范（开发者与 AI 编码助手共用）：嵌入式 C++ 最佳实践"
- },
- {
-  "url": "https://github.com/hyoseokp/SPECTRA-RCWA",
-  "stars": 11,
-  "desc": "面向超表面/超材料设计的可微 GPU RCWA 电磁仿真求解器（PyTorch）：免特征分解傅里叶模态法 + 伴随梯度，单卡 0.25 s 完成 144 次带梯度求解，支持逆向设计"
- },
- {
-  "url": "https://github.com/bzr2915/clay",
+  "url": "https://github.com/Sticky-OS/sticky-os",
   "stars": 10,
-  "desc": "开源 EDA 工具：意图驱动的模拟电路编译器 + C++20 布局布线（PnR）引擎，面向 SKY130 / GF180MCU 开源工艺，从电路意图直接生成 GDSII（ASP-DAC '27）"
+  "desc": "给磁性电子纸板（Seeed reTerminal Sticky / ESP32-S3 / 3.97 英寸墨水屏）的开源固件：时钟、天气、日历、笔记、相册、电子书与游戏"
  },
  {
-  "url": "https://github.com/freegroup/CncCraft",
+  "url": "https://github.com/sfortis/fp2-companion",
   "stars": 10,
-  "desc": "Rust/egui 写的开源数控（CNC）设计与加工软件：画图形 → 生成刀路 → 三维预览 → 导出 G-code"
+  "desc": "Home Assistant 的 Aqara FP2 毫米波雷达集成：设备设置、分区编辑器、备份与地图上的实时目标显示（毫米波传感器）"
+ },
+ {
+  "url": "https://github.com/imyhui/eink-qpoll-flash",
+  "stars": 10,
+  "desc": "给华为 552×768 四色墨水屏手机壳在非华为/已 Root 安卓上刷图：frida 注入 Q-Poll NCI 桥 + 标准 NFC 刷图 App（电子纸 / NFC）"
  }
 ]
