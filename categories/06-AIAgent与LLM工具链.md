@@ -12,7 +12,7 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 ---
 
 #### [affaan-m/ECC](https://github.com/affaan-m/ECC)
-`★316,573 · JavaScript · ⭐ 已 star`
+`★316,574 · JavaScript · ⭐ 已 star`
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 > 收录日期：2026-09-13
 
@@ -63,14 +63,14 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 ---
 
 #### [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-`★158,759 · Python · ⭐ 已 star`
+`★158,760 · Python · ⭐ 已 star`
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 > 收录日期：2026-09-13
 
 ---
 
 #### [stablyai/orca](https://github.com/stablyai/orca)
-`★156,411 · TypeScript · ⭐ 已 star`
+`★156,414 · TypeScript · ⭐ 已 star`
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 > 收录日期：2026-09-13
 
@@ -115,7 +115,7 @@ OpenAI 官方终端编码 agent，Rust 实现，当日涨星 172★
 ---
 
 #### [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
-`★122,043 · Rust · ⭐ 已 star`
+`★122,045 · Rust · ⭐ 已 star`
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 > 收录日期：2026-09-13
 
@@ -168,7 +168,7 @@ Turn any idea, plan, or codebase into an interactive diagram or one-page answer:
 ---
 
 #### [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-`★89,458 · TypeScript · ⭐ 已 star`
+`★89,459 · TypeScript · ⭐ 已 star`
 The best way to control Claude Code, Codex and more from any computer or phone
 > 收录日期：2026-12-02
 
@@ -544,7 +544,7 @@ Allen AI 的 PDF 线性化工具包，把文档转成适合 LLM 数据集与训�
 ---
 
 #### [openai/math](https://github.com/openai/math)
-`★18,812 · Lean · ⭐ 已 star`
+`★18,813 · Lean · ⭐ 已 star`
 > 收录日期：2026-10-08
 
 ---
@@ -589,7 +589,7 @@ Multiplayer agent harness for teams
 ---
 
 #### [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-`★16,001 · ⭐ 已 star`
+`★16,003 · ⭐ 已 star`
 Agent skills
 > 收录日期：2026-12-03
 
@@ -604,7 +604,7 @@ Obsidian 内的 AI 助手集成，把 LLM 直接放进笔记工作流
 ---
 
 #### [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)
-`★14,688 · TypeScript · ⭐ 已 star`
+`★14,689 · TypeScript · ⭐ 已 star`
 The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 > 收录日期：2026-12-02
 

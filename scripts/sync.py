@@ -89,6 +89,13 @@ RULES: dict[str, list[str]] = {
 
 # 人工校正：full_name -> 分类（优先级最高，用于规则误判的个案）
 OVERRIDES: dict[str, str] = {
+    # ---- 2026-12-05：本轮 20 条，待归类 3 条 ----
+    # 硬件设计与 EDA（ASIC/RTL 形式化验证工具，与 verilator/yosys/OpenROAD 同口径）
+    "brentius/asiclib": "硬件设计与 EDA",
+    # 无线通信与感知（Aqara FP2 毫米波雷达 HA 集成，雷达感知口径，与 mmWave/radar 同口径）
+    "sfortis/fp2-companion": "无线通信与感知",
+    # 嵌入式与单片机（电子纸/NFC 刷图工具，成品外设改造口径，与 e-paper/固件 同口径）
+    "imyhui/eink-qpoll-flash": "嵌入式与单片机",
     # ---- 2026-11-26：本轮 20 条，预判性写入 8 条 ----
     # 无线通信与感知（AirPods 头部姿态当鼠标，BLE HID 逆向 + IMU 口径）
     "starman-tech/Mousepods": "无线通信与感知",

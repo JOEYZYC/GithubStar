@@ -27,7 +27,7 @@
    "url": "https://github.com/ArduPilot/ardupilot",
    "description": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
    "language": "C++",
-   "stars": 16487,
+   "stars": 16488,
    "topics": [
     "arducopter",
     "ardupilot",
@@ -9393,7 +9393,14 @@
    "added_at": "2026-12-05",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "youxch/Inverse-design-of-metasurfaces",
@@ -10877,7 +10884,14 @@
    "added_at": "2026-12-05",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "milanofthe/rapidfem",
@@ -11318,7 +11332,14 @@
    "added_at": "2026-12-05",
    "category": "电磁仿真与超表面",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "Lex669/LumericalFDTD-skill",
@@ -21304,7 +21325,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "embassy-rs/stm32-data",
@@ -21738,7 +21766,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "ventZl/cmrx",
@@ -26965,7 +27000,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "artfulbytes/i_kept_coding_until_an_rtos_was_inevitable",
@@ -27735,7 +27777,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "Tuth/ob12-emu",
@@ -28035,7 +28084,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "notnameuse/embedded-debug-skill",
@@ -28343,7 +28399,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "MikeWuPing/UEFI_LVGL",
@@ -28588,7 +28651,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "Stevee87/Tactical-Radar-System-ESP32-P4",
@@ -28896,7 +28966,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "gbroeckling/esphome-devices",
@@ -30245,7 +30322,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "DangLamTung/ESP32_OSM_NAV",
@@ -30973,7 +31057,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "cytstudiooo/cytstudio",
@@ -31378,7 +31469,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "sixblade325/WaterHand-Processor-Development-Skills",
@@ -31917,7 +32015,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "kavishka-dot/vulcan-os",
@@ -32551,7 +32656,14 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "EIC-UESTC/aCoral",
@@ -34034,7 +34146,35 @@
    "added_at": "2026-12-05",
    "category": "嵌入式与单片机",
    "applicable": "",
-   "note": ""
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
+  },
+  {
+   "full_name": "imyhui/eink-qpoll-flash",
+   "url": "https://github.com/imyhui/eink-qpoll-flash",
+   "description": "给华为 552×768 四色墨水屏手机壳在非华为/已 Root 安卓上刷图：frida 注入 Q-Poll NCI 桥 + 标准 NFC 刷图 App（电子纸 / NFC）",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-05",
+   "category": "嵌入式与单片机",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
   },
   {
    "full_name": "hqy123-git/rk3568-lvgl-project",
@@ -39801,6 +39941,27 @@
    ],
    "hot_dates": [
     "2026-11-22"
+   ]
+  },
+  {
+   "full_name": "brentius/asiclib",
+   "url": "https://github.com/brentius/asiclib",
+   "description": "开源 ASIC 形式化验证工具库（Python + Lean）：把 Yosys 展开的 Verilog/SystemVerilog 转换成逐步硬件模型，用 SAT 与 IC3 模型检查器证明 RTL 与网表等价",
+   "language": "",
+   "stars": 27,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-05",
+   "category": "硬件设计与 EDA",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
    ]
   },
   {
@@ -47615,6 +47776,27 @@
    ]
   },
   {
+   "full_name": "sfortis/fp2-companion",
+   "url": "https://github.com/sfortis/fp2-companion",
+   "description": "Home Assistant 的 Aqara FP2 毫米波雷达集成：设备设置、分区编辑器、备份与地图上的实时目标显示（毫米波传感器）",
+   "language": "",
+   "stars": 10,
+   "topics": [],
+   "archived": false,
+   "source": "hot",
+   "added_at": "2026-12-05",
+   "category": "无线通信与感知",
+   "applicable": "",
+   "note": "",
+   "sources": [
+    "hot",
+    "star"
+   ],
+   "hot_dates": [
+    "2026-12-05"
+   ]
+  },
+  {
    "full_name": "BushlanovDev/ble-telemetry-lite",
    "url": "https://github.com/BushlanovDev/ble-telemetry-lite",
    "description": "通过 BLE 与 WebSocket 把 CRSF/ELRS 遥测从遥控器桥接出去的轻量方案",
@@ -47682,7 +47864,7 @@
    "url": "https://github.com/affaan-m/ECC",
    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
    "language": "JavaScript",
-   "stars": 316573,
+   "stars": 316574,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -47810,7 +47992,7 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "language": "Python",
-   "stars": 158759,
+   "stars": 158760,
    "topics": [
     "ai-skills",
     "antigravity",
@@ -47843,7 +48025,7 @@
    "url": "https://github.com/stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 156411,
+   "stars": 156414,
    "topics": [
     "agent-ide",
     "ai-agents",
@@ -47990,7 +48172,7 @@
    "url": "https://github.com/pbakaus/impeccable",
    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "language": "Rust",
-   "stars": 122043,
+   "stars": 122045,
    "topics": [
     "agent-skills",
     "ai",
@@ -48160,7 +48342,7 @@
    "url": "https://github.com/pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 89458,
+   "stars": 89459,
    "topics": [
     "agent-orchestration",
     "agents",
@@ -49260,7 +49442,7 @@
    "url": "https://github.com/openai/math",
    "description": "",
    "language": "Lean",
-   "stars": 18812,
+   "stars": 18813,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49375,7 +49557,7 @@
    "url": "https://github.com/janestreet/agent_skills",
    "description": "Agent skills",
    "language": "",
-   "stars": 16001,
+   "stars": 16003,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -49409,7 +49591,7 @@
    "url": "https://github.com/CopilotKit/OpenBot",
    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
    "language": "TypeScript",
-   "stars": 14688,
+   "stars": 14689,
    "topics": [
     "ag-ui",
     "agent-governance",
@@ -51977,7 +52159,7 @@
    "url": "https://github.com/buchidonggua/dg-ai-notes",
    "description": "",
    "language": "MDX",
-   "stars": 3805,
+   "stars": 3806,
    "topics": [
     "ai-agent",
     "learning-notes",
@@ -54735,7 +54917,7 @@
    "url": "https://github.com/vbskycn/iptv",
    "description": "iptv最新可用直播源,支持iptv4/iptv6双栈访问。直播电视系统，这里有折腾好的，直接下载用吧。直播电视app电视手机全部兼容。",
    "language": "HTML",
-   "stars": 11043,
+   "stars": 11044,
    "topics": [],
    "archived": false,
    "source": "star",
@@ -55338,48 +55520,6 @@
    "source": "star",
    "added_at": "2026-11-15",
    "category": "开发工具与系统资源",
-   "note": ""
-  },
-  {
-   "full_name": "brentius/asiclib",
-   "url": "https://github.com/brentius/asiclib",
-   "description": "开源 ASIC 形式化验证工具库（Python + Lean）：把 Yosys 展开的 Verilog/SystemVerilog 转换成逐步硬件模型，用 SAT 与 IC3 模型检查器证明 RTL 与网表等价",
-   "language": "",
-   "stars": 27,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-05",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "sfortis/fp2-companion",
-   "url": "https://github.com/sfortis/fp2-companion",
-   "description": "Home Assistant 的 Aqara FP2 毫米波雷达集成：设备设置、分区编辑器、备份与地图上的实时目标显示（毫米波传感器）",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-05",
-   "category": "待归类",
-   "applicable": "",
-   "note": ""
-  },
-  {
-   "full_name": "imyhui/eink-qpoll-flash",
-   "url": "https://github.com/imyhui/eink-qpoll-flash",
-   "description": "给华为 552×768 四色墨水屏手机壳在非华为/已 Root 安卓上刷图：frida 注入 Q-Poll NCI 桥 + 标准 NFC 刷图 App（电子纸 / NFC）",
-   "language": "",
-   "stars": 10,
-   "topics": [],
-   "archived": false,
-   "source": "hot",
-   "added_at": "2026-12-05",
-   "category": "待归类",
-   "applicable": "",
    "note": ""
   }
  ]
